@@ -1,0 +1,1601 @@
+report_id,receive_date,product,indication,reaction_reported,age_group,sex,serious,seriousness_criterion,outcome,reporter_type,district
+AE-26000,2026-02-25,Lomarex,Osteoarthritis pain,rash,18-30,M,No,,Recovered,Physician,Nashik
+AE-26001,2026-10-23,Tesorin,Allergic rhinitis,mouth dryness,31-45,M,No,,Recovered,Physician,Dharwad
+AE-26002,2025-11-20,Lomarex,Osteoarthritis pain,Dyspepsia,31-45,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26003,2026-10-23,Lomarex,Osteoarthritis pain,BP increased,61-75,F,No,,Recovered,Physician,Other
+AE-26004,2026-10-14,Lomarex,Osteoarthritis pain,Rash ,Unknown,F,No,,Recovered,Patient,Nashik
+AE-26005,2026-08-09,Velunex,Hypertension,fast heartbeat,61-75,F,No,,Recovered,Physician,Nashik
+AE-26006,2026-08-05,Dapralin,Type 2 diabetes,Rash,46-60,F,No,,Not recovered,Physician,Kolhapur
+AE-26007,2026-08-29,Lomarex,Osteoarthritis pain,Hypertension,61-75,F,No,,Recovered,Physician,Nashik
+AE-26008,2026-08-20,Velunex,Hypertension,threw up,18-30,M,No,,Recovering,Patient,Other
+AE-26009,2026-04-02,Velunex,Hypertension,Dizziness,31-45,F,No,,Recovering,Physician,Pune
+AE-26010,2025-12-06,Felbrona,Respiratory tract infection,abd pain,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-26011,2026-02-08,Velunex,Hypertension,allergic reaction,31-45,F,No,,Recovered,Nurse,Pune
+AE-26012,2025-11-26,Lomarex,Osteoarthritis pain,sleeplessness,61-75,M,No,,Recovering,Pharmacist,Kolhapur
+AE-26013,2026-01-04,Dapralin,Type 2 diabetes,weight gain,61-75,F,No,,Unknown,Physician,Kolhapur
+AE-26014,2026-02-15,Velunex,Hypertension,Palpitations,61-75,F,No,,Recovering,Physician,Other
+AE-26015,2025-11-13,Lomarex,Osteoarthritis pain,acidity,Unknown,F,No,,Recovered,Patient,Pune
+AE-26016,2026-07-23,Felbrona,Respiratory tract infection,bad taste in mouth,31-45,F,No,,Recovered,Physician,Dharwad
+AE-26017,2025-11-01,Corathin,Hypercholesterolaemia,Injection site reaction,46-60,Unknown,No,,Recovered,Pharmacist,Pune
+AE-26018,2025-12-01,Felbrona,Respiratory tract infection,heart racing,18-30,M,No,,Recovered,Pharmacist,Pune
+AE-26019,2026-07-20,Felbrona,Respiratory tract infection,Rash ,46-60,F,No,,Recovering,Pharmacist,Other
+AE-26020,2026-02-04,Lomarex,Osteoarthritis pain,Abdominal pain,18-30,Unknown,No,,Recovered,Pharmacist,Dharwad
+AE-26021,2026-03-04,Velunex,Hypertension,light headed,46-60,M,No,,Not recovered,Physician,Dharwad
+AE-26022,2025-12-05,Kymzora,Type 2 diabetes,Sexual dysfunction,18-30,F,No,,Recovering,Physician,Pune
+AE-26023,2026-04-29,Kymzora,Type 2 diabetes,Palpitations,46-60,M,No,,Recovering,Physician,Kolhapur
+AE-26024,2026-07-24,Kymzora,Type 2 diabetes,felt like vomiting,61-75,M,Yes,Hospitalisation,Not recovered,Patient,Belagavi
+AE-26025,2026-03-03,Kymzora,Type 2 diabetes,Nausea,75+,M,No,,Recovered,Pharmacist,Pune
+AE-26026,2026-10-06,Velunex,Hypertension,Tired,61-75,F,No,,Recovered,Patient,Pune
+AE-26027,2026-07-06,Lomarex,Osteoarthritis pain,Abdominal Pain,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-26028,2025-12-22,Felbrona,Respiratory tract infection,bad taste in mouth,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26029,2026-02-03,Dapralin,Type 2 diabetes,Weight increased,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26030,2026-07-05,Felbrona,Respiratory tract infection,tummy ache,18-30,M,No,,Recovering,Pharmacist,Other
+AE-26031,2026-10-22,Kymzora,Type 2 diabetes,Constipation,31-45,M,No,,Recovering,Patient,Pune
+AE-26032,2026-03-13,Kymzora,Type 2 diabetes,Dyspepsia,46-60,F,No,,Unknown,Physician,Belagavi
+AE-26033,2026-06-12,Velunex,Hypertension,Sexual dysfunction,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26034,2026-01-10,Kymzora,Type 2 diabetes,Decreased appetite,46-60,M,No,,Recovering,Physician,Dharwad
+AE-26035,2026-04-30,Corathin,Hypercholesterolaemia,Constipation,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26036,2026-04-08,Felbrona,Respiratory tract infection,Nausea,46-60,F,Yes,Hospitalisation,Unknown,Physician,Pune
+AE-26037,2026-01-27,Corathin,Hypercholesterolaemia,constipation,46-60,F,No,,Recovered,Patient,Nashik
+AE-26038,2026-01-22,Lomarex,Osteoarthritis pain,Nausea,46-60,F,No,,Recovering,Physician,Kolhapur
+AE-26039,2026-10-13,Velunex,Hypertension,Fatigue,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-26040,2026-09-09,Tesorin,Allergic rhinitis,Fatigue,Unknown,F,No,,Recovered,Patient,Pune
+AE-26041,2026-08-18,Ostiva,Depression,Hyponatremia,31-45,M,No,,Recovered,Physician,Dharwad
+AE-26042,2025-11-12,Felbrona,Respiratory tract infection,gained weight,46-60,F,No,,Recovering,Physician,Other
+AE-26043,2026-06-09,Kymzora,Type 2 diabetes,Acute pancreatitis,46-60,M,Yes,Medically important,Recovered,Pharmacist,Dharwad
+AE-26044,2025-12-22,Ostiva,Depression,headache,46-60,Unknown,No,,Unknown,Nurse,Other
+AE-26045,2026-02-26,Velunex,Hypertension,Dizziness,31-45,F,No,,Recovered,Physician,Other
+AE-26046,2026-09-14,Velunex,Hypertension,Dizziness,61-75,M,No,,Recovered,Pharmacist,Pune
+AE-26047,2026-01-07,Tesorin,Allergic rhinitis,fatigue,31-45,F,No,,Recovered,Patient,Other
+AE-26048,2026-08-15,Corathin,Hypercholesterolaemia,constipation,46-60,F,No,,Not recovered,Patient,Dharwad
+AE-26049,2026-02-13,Lomarex,Osteoarthritis pain,acidity,61-75,M,No,,Recovered,Patient,Pune
+AE-26050,2026-09-04,Felbrona,Respiratory tract infection,NAUSEA,46-60,F,No,,Unknown,Nurse,Other
+AE-26051,2026-02-03,Corathin,Hypercholesterolaemia,constipation,61-75,M,No,,Recovered,Pharmacist,Pune
+AE-26052,2026-06-20,Tesorin,Allergic rhinitis,mouth dryness,75+,F,No,,Recovered,Nurse,Pune
+AE-26053,2026-09-25,Dapralin,Type 2 diabetes,Rash ,46-60,F,No,,Recovered,Patient,Other
+AE-26054,2026-09-16,Kymzora,Type 2 diabetes,Rhabdomyolysis,31-45,M,Yes,Life-threatening,Unknown,Pharmacist,Other
+AE-26055,2025-12-19,Corathin,Hypercholesterolaemia,LFT abnormal,46-60,F,No,,Recovered,Patient,Other
+AE-26056,2026-01-09,Tesorin,Allergic rhinitis,injection site pain,46-60,F,No,,Not recovered,Patient,Other
+AE-26057,2026-07-07,Felbrona,Respiratory tract infection,BP increased,31-45,M,No,,Recovering,Patient,Other
+AE-26058,2026-08-23,Felbrona,Respiratory tract infection,Urticaria,46-60,F,No,,Recovering,Nurse,Pune
+AE-26059,2025-11-29,Felbrona,Respiratory tract infection,allergy,31-45,F,No,,Recovering,Physician,Belagavi
+AE-26060,2026-10-11,Kymzora,Type 2 diabetes,Vomiting,61-75,F,No,,Recovering,Physician,Belagavi
+AE-26061,2026-02-25,Velunex,Hypertension,blood pressure low,46-60,M,No,,Unknown,Physician,Dharwad
+AE-26062,2026-07-27,Dapralin,Type 2 diabetes,Hypoglycemia,61-75,M,No,,Recovering,Nurse,Dharwad
+AE-26063,2025-11-14,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,No,,Recovered,Physician,Other
+AE-26064,2026-09-11,Lomarex,Osteoarthritis pain,Rash,46-60,M,Yes,Hospitalisation,Recovered,Physician,Nashik
+AE-26065,2026-07-01,Tesorin,Allergic rhinitis,weakness,61-75,M,No,,Recovering,Patient,Pune
+AE-26066,2026-04-21,Velunex,Hypertension,palpitations,61-75,F,No,,Unknown,Physician,Belagavi
+AE-26067,2026-08-28,Corathin,Hypercholesterolaemia,Nausea,61-75,F,No,,Recovered,Physician,Nashik
+AE-26068,2025-11-16,Felbrona,Respiratory tract infection,skin rash,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26069,2026-08-25,Velunex,Hypertension,Syncope,Unknown,F,Yes,Medically important,Unknown,Nurse,Other
+AE-26070,2026-10-30,Velunex,Hypertension,vomiting,75+,F,No,,Not recovered,Patient,Other
+AE-26071,2026-09-10,Felbrona,Respiratory tract infection,Abdominal Pain,46-60,M,No,,Unknown,Patient,Pune
+AE-26072,2026-10-07,Corathin,Hypercholesterolaemia,NAUSEA,31-45,M,No,,Recovered,Patient,Kolhapur
+AE-26073,2026-05-30,Felbrona,Respiratory tract infection,skin rash,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-26074,2026-06-06,Velunex,Hypertension,allergic reaction,18-30,F,No,,Unknown,Physician,Belagavi
+AE-26075,2026-06-02,Ostiva,Depression,Head ache,75+,M,No,,Not recovered,Patient,Other
+AE-26076,2025-12-26,Tesorin,Allergic rhinitis,Head ache,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26077,2025-11-13,Dapralin,Type 2 diabetes,Hypoglycaemia,31-45,M,No,,Unknown,Pharmacist,Pune
+AE-26078,2026-02-27,Dapralin,Type 2 diabetes,dizziness,46-60,M,Yes,Life-threatening,Not recovered,Physician,Kolhapur
+AE-26079,2026-09-30,Ostiva,Depression,Sexual dysfunction,46-60,F,No,,Recovered,Physician,Dharwad
+AE-26080,2026-03-10,Ostiva,Depression,nausea,46-60,M,No,,Unknown,Physician,Other
+AE-26081,2026-07-23,Felbrona,Respiratory tract infection,queasy,31-45,M,No,,Unknown,Physician,Pune
+AE-26082,2026-03-22,Kymzora,Type 2 diabetes,hot flush,31-45,F,No,,Not recovered,Pharmacist,Belagavi
+AE-26083,2026-04-30,Felbrona,Respiratory tract infection,stomach pain,31-45,F,No,,Unknown,Patient,Nashik
+AE-26084,2026-03-25,Corathin,Hypercholesterolaemia,Myalgia,18-30,F,No,,Unknown,Pharmacist,Pune
+AE-26085,2026-08-02,Corathin,Hypercholesterolaemia,Gastrointestinal haemorrhage,31-45,Unknown,Yes,Hospitalisation,Recovering,Physician,Kolhapur
+AE-26086,2026-02-17,Ostiva,Depression,drowsiness,61-75,M,No,,Recovered,Physician,Other
+AE-26087,2026-01-29,Corathin,Hypercholesterolaemia,ALT increased,61-75,F,No,,Unknown,Physician,Pune
+AE-26088,2026-08-11,Corathin,Hypercholesterolaemia,Headache,31-45,F,No,,Recovered,Nurse,Pune
+AE-26089,2026-03-09,Tesorin,Allergic rhinitis,Fatigue,46-60,M,No,,Recovering,Nurse,Pune
+AE-26090,2026-02-09,Felbrona,Respiratory tract infection,LFT abnormal,31-45,Unknown,No,,Recovered,Physician,Nashik
+AE-26091,2026-10-28,Dapralin,Type 2 diabetes,Rash,31-45,M,No,,Recovering,Patient,Pune
+AE-26092,2026-07-27,Velunex,Hypertension,Headache,61-75,M,No,,Unknown,Pharmacist,Pune
+AE-26093,2025-11-18,Dapralin,Type 2 diabetes,felt like vomiting,18-30,M,No,,Recovered,Patient,Pune
+AE-26094,2026-07-27,Corathin,Hypercholesterolaemia,Constipation,18-30,M,No,,Recovered,Physician,Other
+AE-26095,2025-12-16,Kymzora,Type 2 diabetes,nausea,75+,M,No,,Recovering,Patient,Belagavi
+AE-26096,2026-10-04,Dapralin,Type 2 diabetes,Oedema,46-60,M,No,,Not recovered,Physician,Other
+AE-26097,2025-12-10,Kymzora,Type 2 diabetes,Arthralgia,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26098,2026-06-24,Dapralin,Type 2 diabetes,Weight increased,31-45,F,No,,Recovering,Physician,Pune
+AE-26099,2026-08-07,Ostiva,Depression,nausea,46-60,M,No,,Not recovered,Pharmacist,Nashik
+AE-26100,2026-03-06,Lomarex,Osteoarthritis pain,Nausea,18-30,M,No,,Unknown,Patient,Nashik
+AE-26101,2025-11-29,Corathin,Hypercholesterolaemia,head pain,61-75,M,No,,Recovered,Physician,Pune
+AE-26102,2026-10-07,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,F,No,,Recovered,Patient,Pune
+AE-26103,2026-05-04,Kymzora,Type 2 diabetes,indigestion,61-75,M,No,,Recovered,Patient,Other
+AE-26104,2026-10-24,Velunex,Hypertension,headache,18-30,M,No,,Recovered,Physician,Other
+AE-26105,2026-09-08,Dapralin,Type 2 diabetes,gained weight,61-75,F,No,,Recovering,Pharmacist,Pune
+AE-26106,2026-08-04,Corathin,Hypercholesterolaemia,rhabdomyolysis,61-75,M,Yes,Hospitalisation,Unknown,Physician,Other
+AE-26107,2026-02-08,Tesorin,Allergic rhinitis,Dry mouth,46-60,F,No,,Unknown,Pharmacist,Other
+AE-26108,2026-08-20,Dapralin,Type 2 diabetes,Nausea ,46-60,F,No,,Unknown,Physician,Other
+AE-26109,2026-02-12,Velunex,Hypertension,Head ache,46-60,F,No,,Recovered,Patient,Other
+AE-26110,2026-08-16,Dapralin,Type 2 diabetes,weight gain,31-45,M,No,,Recovering,Pharmacist,Kolhapur
+AE-26111,2026-03-30,Lomarex,Osteoarthritis pain,Oedema,46-60,M,No,,Recovered,Pharmacist,Pune
+AE-26112,2026-02-18,Kymzora,Type 2 diabetes,threw up,31-45,M,No,,Not recovered,Physician,Other
+AE-26113,2026-05-07,Kymzora,Type 2 diabetes,Injection Site Reaction,31-45,F,No,,Recovered,Physician,Pune
+AE-26114,2026-05-11,Kymzora,Type 2 diabetes,Edema,46-60,F,No,,Recovering,Pharmacist,Dharwad
+AE-26115,2026-04-23,Corathin,Hypercholesterolaemia,Nausea,31-45,M,No,,Recovered,Physician,Other
+AE-26116,2026-08-09,Ostiva,Depression,drowsiness,61-75,F,No,,Recovering,Patient,Other
+AE-26117,2026-08-15,Velunex,Hypertension,ankle swelling,31-45,F,No,,Recovering,Pharmacist,Other
+AE-26118,2026-08-15,Velunex,Hypertension,Dizzy,46-60,F,No,,Recovering,Physician,Nashik
+AE-26119,2025-12-14,Kymzora,Type 2 diabetes,Hypoglycaemia,46-60,M,No,,Not recovered,Physician,Pune
+AE-26120,2026-03-16,Ostiva,Depression,Insomnia,31-45,F,Yes,Hospitalisation,Recovering,Physician,Pune
+AE-26121,2026-02-02,Lomarex,Osteoarthritis pain,high BP,31-45,F,No,,Not recovered,Pharmacist,Other
+AE-26122,2026-09-25,Velunex,Hypertension,hot flush,46-60,M,No,,Recovered,Pharmacist,Pune
+AE-26123,2026-02-08,Dapralin,Type 2 diabetes,giddiness,31-45,F,No,,Recovered,Patient,Other
+AE-26124,2026-04-20,Velunex,Hypertension,Palpitations,31-45,F,No,,Not recovered,Physician,Pune
+AE-26125,2026-05-29,Corathin,Hypercholesterolaemia,NAUSEA,18-30,F,No,,Recovered,Physician,Pune
+AE-26126,2026-07-20,Velunex,Hypertension,low BP,Unknown,M,No,,Unknown,Physician,Nashik
+AE-26127,2025-11-27,Kymzora,Type 2 diabetes,emesis,61-75,F,No,,Recovered,Physician,Nashik
+AE-26128,2026-06-14,Dapralin,Type 2 diabetes,Rash,Unknown,F,No,,Recovered,Patient,Nashik
+AE-26129,2026-01-29,Velunex,Hypertension,HEADACHE,18-30,M,No,,Unknown,Pharmacist,Kolhapur
+AE-26130,2025-12-23,Lomarex,Osteoarthritis pain,LFT abnormal,75+,F,No,,Recovering,Patient,Belagavi
+AE-26131,2026-01-23,Lomarex,Osteoarthritis pain,tummy ache,75+,F,No,,Recovered,Pharmacist,Dharwad
+AE-26132,2025-12-19,Lomarex,Osteoarthritis pain,BP increased,46-60,F,No,,Unknown,Physician,Pune
+AE-26133,2026-06-19,Dapralin,Type 2 diabetes,nausea,46-60,M,Yes,Medically important,Recovering,Patient,Nashik
+AE-26134,2025-12-10,Kymzora,Type 2 diabetes,Hypoglycaemia,31-45,F,No,,Recovering,Physician,Other
+AE-26135,2026-09-23,Dapralin,Type 2 diabetes,Weight increased,46-60,M,No,,Recovering,Nurse,Dharwad
+AE-26136,2026-04-30,Kymzora,Type 2 diabetes,not hungry,46-60,F,No,,Not recovered,Patient,Other
+AE-26137,2026-09-11,Tesorin,Allergic rhinitis,Fatigue,61-75,M,Yes,Hospitalisation,Not recovered,Physician,Pune
+AE-26138,2025-12-06,Ostiva,Depression,Sexual dysfunction,46-60,F,No,,Recovered,Physician,Belagavi
+AE-26139,2025-11-21,Ostiva,Depression,Headache,61-75,M,No,,Recovering,Physician,Pune
+AE-26140,2025-11-05,Ostiva,Depression,Dizziness,18-30,M,No,,Recovered,Physician,Pune
+AE-26141,2026-10-31,Ostiva,Depression,sexual problems,31-45,M,No,,Recovering,Physician,Pune
+AE-26142,2026-02-24,Velunex,Hypertension,Fatigue,46-60,M,Yes,Medically important,Recovered,Physician,Other
+AE-26143,2025-12-26,Lomarex,Osteoarthritis pain,Edema,18-30,M,No,,Recovered,Patient,Kolhapur
+AE-26144,2026-03-29,Felbrona,Respiratory tract infection,Rash,61-75,M,No,,Unknown,Physician,Dharwad
+AE-26145,2026-07-27,Velunex,Hypertension,Acute pancreatitis,31-45,M,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-26146,2026-03-15,Tesorin,Allergic rhinitis,Dry Mouth,46-60,M,No,,Unknown,Physician,Pune
+AE-26147,2026-01-13,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Not recovered,Physician,Other
+AE-26148,2026-08-03,Felbrona,Respiratory tract infection,Injection Site Reaction,61-75,M,No,,Not recovered,Pharmacist,Dharwad
+AE-26149,2025-12-03,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,61-75,F,Yes,Hospitalisation,Recovering,Patient,Other
+AE-26150,2026-01-19,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,31-45,M,Yes,Hospitalisation,Recovered,Patient,Dharwad
+AE-26151,2025-11-29,Ostiva,Depression,Somnolence,18-30,Unknown,No,,Unknown,Physician,Belagavi
+AE-26152,2026-02-17,Tesorin,Allergic rhinitis,Head ache,46-60,F,No,,Recovering,Patient,Pune
+AE-26153,2026-04-21,Dapralin,Type 2 diabetes,skin rash,46-60,F,No,,Not recovered,Physician,Other
+AE-26154,2026-05-08,Velunex,Hypertension,fatigue,18-30,M,No,,Not recovered,Patient,Pune
+AE-26155,2026-05-10,Felbrona,Respiratory tract infection,Diarrhoea,75+,F,No,,Recovering,Physician,Dharwad
+AE-26156,2026-03-26,Dapralin,Type 2 diabetes,Hypoglycaemia,18-30,F,No,,Recovered,Pharmacist,Pune
+AE-26157,2026-08-31,Velunex,Hypertension,Decreased appetite,46-60,F,Yes,Hospitalisation,Recovered,Pharmacist,Other
+AE-26158,2026-03-04,Felbrona,Respiratory tract infection,Rhabdomyolysis,46-60,M,Yes,Life-threatening,Recovered,Physician,Dharwad
+AE-26159,2025-11-28,Ostiva,Depression,Insomnia,46-60,F,No,,Recovering,Pharmacist,Belagavi
+AE-26160,2026-03-27,Tesorin,Allergic rhinitis,muscle breakdown,31-45,M,Yes,Hospitalisation,Recovering,Patient,Dharwad
+AE-26161,2026-07-13,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,M,No,,Recovered,Physician,Other
+AE-26162,2026-10-04,Corathin,Hypercholesterolaemia,muscle breakdown,18-30,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26163,2026-01-13,Velunex,Hypertension,Dizziness,18-30,M,No,,Recovering,Nurse,Belagavi
+AE-26164,2026-01-27,Velunex,Hypertension,Peripheral edema,61-75,M,No,,Recovering,Pharmacist,Dharwad
+AE-26165,2025-12-07,Dapralin,Type 2 diabetes,Dizziness,18-30,M,No,,Recovering,Patient,Other
+AE-26166,2026-03-15,Kymzora,Type 2 diabetes,Nausea,46-60,F,No,,Recovering,Pharmacist,Pune
+AE-26167,2026-07-23,Tesorin,Allergic rhinitis,sleepy,46-60,F,No,,Not recovered,Patient,Other
+AE-26168,2026-03-30,Felbrona,Respiratory tract infection,bad taste in mouth,46-60,M,No,,Recovering,Pharmacist,Pune
+AE-26169,2026-07-07,Ostiva,Depression,Sexual dysfunction,46-60,F,No,,Recovered,Pharmacist,Belagavi
+AE-26170,2026-08-30,Lomarex,Osteoarthritis pain,swelling,61-75,M,No,,Recovered,Physician,Other
+AE-26171,2026-06-17,Corathin,Hypercholesterolaemia,weakness,46-60,F,No,,Recovered,Nurse,Dharwad
+AE-26172,2026-01-14,Corathin,Hypercholesterolaemia,Myalgia,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26173,2026-05-16,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,61-75,M,No,,Unknown,Pharmacist,Other
+AE-26174,2026-03-09,Lomarex,Osteoarthritis pain,red spots on skin,Unknown,M,No,,Recovered,Patient,Nashik
+AE-26175,2026-04-28,Ostiva,Depression,Headache,61-75,M,No,,Recovered,Physician,Dharwad
+AE-26176,2026-06-03,Corathin,Hypercholesterolaemia,Constipation,46-60,M,Yes,Medically important,Recovered,Physician,Dharwad
+AE-26177,2026-06-18,Velunex,Hypertension,Dizziness,46-60,F,No,,Recovered,Physician,Other
+AE-26178,2025-11-28,Velunex,Hypertension,Hyponatraemia,61-75,M,No,,Recovering,Pharmacist,Nashik
+AE-26179,2026-07-03,Lomarex,Osteoarthritis pain,GI bleed,18-30,F,Yes,Life-threatening,Recovered,Nurse,Belagavi
+AE-26180,2026-05-25,Felbrona,Respiratory tract infection,Urticaria,31-45,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26181,2026-02-25,Ostiva,Depression,headache,31-45,M,No,,Not recovered,Nurse,Nashik
+AE-26182,2026-03-31,Lomarex,Osteoarthritis pain,swelling,46-60,F,No,,Recovered,Physician,Other
+AE-26183,2026-09-20,Velunex,Hypertension,Injection Site Reaction,Unknown,F,No,,Unknown,Pharmacist,Belagavi
+AE-26184,2025-12-13,Felbrona,Respiratory tract infection,Diarrhoea,61-75,M,No,,Recovered,Patient,Kolhapur
+AE-26185,2026-09-15,Lomarex,Osteoarthritis pain,BP increased,46-60,M,No,,Recovered,Patient,Belagavi
+AE-26186,2026-09-17,Velunex,Hypertension,swollen feet,31-45,F,No,,Recovered,Physician,Pune
+AE-26187,2026-08-23,Kymzora,Type 2 diabetes,emesis,61-75,F,No,,Recovering,Pharmacist,Pune
+AE-26188,2026-07-28,Ostiva,Depression,sleepy,61-75,F,No,,Not recovered,Patient,Kolhapur
+AE-26189,2026-03-21,Corathin,Hypercholesterolaemia,Rhabdomyolysis,61-75,M,Yes,Life-threatening,Recovered,Pharmacist,Pune
+AE-26190,2026-05-16,Tesorin,Allergic rhinitis,Headache,31-45,M,Yes,Medically important,Recovered,Patient,Pune
+AE-26191,2025-11-08,Tesorin,Allergic rhinitis,diarrhoea,75+,F,No,,Recovering,Pharmacist,Other
+AE-26192,2026-03-10,Kymzora,Type 2 diabetes,redness at injection site,18-30,M,No,,Recovered,Physician,Pune
+AE-26193,2026-06-23,Tesorin,Allergic rhinitis,Headache,46-60,F,Yes,Hospitalisation,Recovering,Physician,Pune
+AE-26194,2026-01-06,Corathin,Hypercholesterolaemia,Flushing,Unknown,F,No,,Recovering,Physician,Other
+AE-26195,2026-05-12,Ostiva,Depression,Hyponatraemia,61-75,F,No,,Unknown,Physician,Pune
+AE-26196,2025-11-04,Kymzora,Type 2 diabetes,Vomiting,18-30,F,No,,Recovered,Pharmacist,Pune
+AE-26197,2026-09-09,Dapralin,Type 2 diabetes,dizziness,31-45,F,No,,Recovered,Patient,Pune
+AE-26198,2026-09-22,Tesorin,Allergic rhinitis,Tired,61-75,M,No,,Not recovered,Patient,Nashik
+AE-26199,2026-10-01,Lomarex,Osteoarthritis pain,Oedema,46-60,F,No,,Unknown,Physician,Other
+AE-26200,2026-08-03,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26201,2026-05-21,Ostiva,Depression,sleeplessness,31-45,M,No,,Not recovered,Physician,Other
+AE-26202,2026-05-21,Corathin,Hypercholesterolaemia,itching,61-75,F,No,,Recovering,Physician,Pune
+AE-26203,2025-12-13,Felbrona,Respiratory tract infection,skin rash,31-45,F,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-26204,2026-09-24,Felbrona,Respiratory tract infection,Diarrhoea,61-75,M,Yes,Life-threatening,Unknown,Pharmacist,Pune
+AE-26205,2026-08-02,Corathin,Hypercholesterolaemia,ALT increased,18-30,F,No,,Not recovered,Pharmacist,Dharwad
+AE-26206,2026-07-17,Ostiva,Depression,Somnolence,31-45,M,No,,Not recovered,Pharmacist,Pune
+AE-26207,2026-07-15,Dapralin,Type 2 diabetes,Hypoglycaemia,61-75,M,No,,Recovering,Pharmacist,Kolhapur
+AE-26208,2026-06-05,Felbrona,Respiratory tract infection,Abdominal pain,18-30,F,No,,Recovered,Patient,Other
+AE-26209,2026-04-01,Lomarex,Osteoarthritis pain,rash,18-30,M,No,,Recovered,Patient,Belagavi
+AE-26210,2026-09-19,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,46-60,F,Yes,Life-threatening,Recovered,Patient,Pune
+AE-26211,2025-12-05,Kymzora,Type 2 diabetes,PANCREATITIS,61-75,F,Yes,Hospitalisation,Unknown,Pharmacist,Nashik
+AE-26212,2026-01-03,Corathin,Hypercholesterolaemia,Myalgia,46-60,Unknown,No,,Recovering,Physician,Belagavi
+AE-26213,2026-02-18,Tesorin,Allergic rhinitis,Injection site reaction,18-30,M,No,,Recovering,Patient,Belagavi
+AE-26214,2026-08-16,Kymzora,Type 2 diabetes,heartburn,46-60,F,Yes,Life-threatening,Recovered,Pharmacist,Dharwad
+AE-26215,2026-10-24,Velunex,Hypertension,Dizziness,61-75,F,No,,Recovering,Physician,Pune
+AE-26216,2026-01-08,Velunex,Hypertension,Peripheral oedema,61-75,F,No,,Unknown,Physician,Dharwad
+AE-26217,2026-08-23,Lomarex,Osteoarthritis pain,Nausea ,31-45,F,No,,Recovered,Physician,Belagavi
+AE-26218,2026-09-23,Felbrona,Respiratory tract infection,diarrhoea,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26219,2026-09-29,Felbrona,Respiratory tract infection,Rash,31-45,F,No,,Recovered,Physician,Nashik
+AE-26220,2026-02-25,Velunex,Hypertension,face went red,31-45,Unknown,No,,Unknown,Physician,Pune
+AE-26221,2026-04-17,Tesorin,Allergic rhinitis,Headache,46-60,M,No,,Not recovered,Pharmacist,Pune
+AE-26222,2026-06-19,Tesorin,Allergic rhinitis,weakness,46-60,F,No,,Recovered,Physician,Dharwad
+AE-26223,2026-05-03,Dapralin,Type 2 diabetes,Rash,46-60,M,No,,Recovering,Pharmacist,Other
+AE-26224,2026-04-03,Kymzora,Type 2 diabetes,Diarrhoea,46-60,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26225,2026-02-27,Corathin,Hypercholesterolaemia,Rhabdomyolysis,46-60,M,Yes,Hospitalisation,Recovered,Pharmacist,Other
+AE-26226,2026-05-26,Felbrona,Respiratory tract infection,bad taste in mouth,75+,M,No,,Unknown,Pharmacist,Other
+AE-26227,2025-11-17,Kymzora,Type 2 diabetes,Decreased appetite,75+,F,No,,Recovering,Patient,Nashik
+AE-26228,2026-10-05,Corathin,Hypercholesterolaemia,Myalgia,46-60,M,No,,Unknown,Physician,Pune
+AE-26229,2026-09-17,Dapralin,Type 2 diabetes,Dizziness,46-60,F,No,,Recovered,Physician,Pune
+AE-26230,2026-01-16,Kymzora,Type 2 diabetes,low sugar,46-60,F,No,,Recovered,Nurse,Other
+AE-26231,2026-08-09,Kymzora,Type 2 diabetes,Decreased appetite,75+,M,No,,Recovered,Pharmacist,Dharwad
+AE-26232,2025-11-17,Lomarex,Osteoarthritis pain,Dyspepsia ,31-45,F,No,,Recovered,Pharmacist,Dharwad
+AE-26233,2026-02-23,Dapralin,Type 2 diabetes,gained weight,61-75,M,Yes,Medically important,Recovered,Patient,Pune
+AE-26234,2025-11-20,Dapralin,Type 2 diabetes,Dizziness,61-75,M,No,,Unknown,Physician,Other
+AE-26235,2026-06-30,Felbrona,Respiratory tract infection,Urticaria,46-60,F,No,,Unknown,Physician,Pune
+AE-26236,2026-09-20,Corathin,Hypercholesterolaemia,Rhabdomyolysis,31-45,F,Yes,Life-threatening,Recovering,Nurse,Nashik
+AE-26237,2026-10-22,Ostiva,Depression,insomnia,46-60,F,No,,Recovered,Patient,Other
+AE-26238,2026-04-28,Felbrona,Respiratory tract infection,Abdominal pain,46-60,M,No,,Recovered,Physician,Other
+AE-26239,2026-02-09,Felbrona,Respiratory tract infection,Rash,31-45,F,Yes,Life-threatening,Recovered,Patient,Dharwad
+AE-26240,2026-09-29,Kymzora,Type 2 diabetes,Pancreatitis,46-60,F,Yes,Hospitalisation,Recovered,Physician,Nashik
+AE-26241,2026-10-09,Kymzora,Type 2 diabetes,Diarrhoea,75+,F,Yes,Medically important,Recovering,Patient,Kolhapur
+AE-26242,2026-10-22,Velunex,Hypertension,Syncope,31-45,M,Yes,Medically important,Recovered,Physician,Nashik
+AE-26243,2026-10-05,Kymzora,Type 2 diabetes,not hungry,31-45,F,No,,Recovering,Patient,Dharwad
+AE-26244,2026-05-14,Velunex,Hypertension,Urticaria,18-30,M,No,,Recovered,Patient,Pune
+AE-26245,2026-10-08,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,31-45,M,No,,Recovered,Patient,Pune
+AE-26246,2026-07-06,Ostiva,Depression,headache,31-45,M,No,,Recovering,Pharmacist,Other
+AE-26247,2026-06-24,Velunex,Hypertension,face went red,61-75,F,No,,Recovered,Physician,Kolhapur
+AE-26248,2026-09-01,Corathin,Hypercholesterolaemia,Constipated,31-45,Unknown,Yes,Life-threatening,Recovered,Pharmacist,Pune
+AE-26249,2026-06-26,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,61-75,Unknown,No,,Recovering,Pharmacist,Pune
+AE-26250,2026-08-19,Ostiva,Depression,HEADACHE,31-45,F,No,,Unknown,Pharmacist,Nashik
+AE-26251,2026-08-16,Dapralin,Type 2 diabetes,Hypoglycaemia,31-45,M,No,,Not recovered,Nurse,Kolhapur
+AE-26252,2026-08-09,Lomarex,Osteoarthritis pain,Hyponatraemia,61-75,M,No,,Not recovered,Patient,Dharwad
+AE-26253,2026-02-23,Corathin,Hypercholesterolaemia,headache,31-45,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26254,2026-02-06,Kymzora,Type 2 diabetes,loss of appetite,46-60,F,No,,Recovered,Pharmacist,Nashik
+AE-26255,2026-08-10,Ostiva,Depression,Insomnia,46-60,F,No,,Recovering,Pharmacist,Pune
+AE-26256,2026-01-25,Kymzora,Type 2 diabetes,Injection Site Reaction,46-60,F,Yes,Life-threatening,Recovered,Pharmacist,Kolhapur
+AE-26257,2026-04-26,Velunex,Hypertension,dizziness,18-30,M,No,,Recovering,Pharmacist,Nashik
+AE-26258,2025-11-05,Lomarex,Osteoarthritis pain,acidity,31-45,F,No,,Not recovered,Physician,Kolhapur
+AE-26259,2026-01-21,Dapralin,Type 2 diabetes,felt like vomiting,31-45,M,No,,Recovering,Physician,Pune
+AE-26260,2026-08-01,Dapralin,Type 2 diabetes,Dizzy,61-75,F,No,,Recovered,Patient,Pune
+AE-26261,2026-09-04,Tesorin,Allergic rhinitis,Fatigue,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26262,2026-10-03,Corathin,Hypercholesterolaemia,Myalgia,75+,F,No,,Recovering,Physician,Belagavi
+AE-26263,2026-02-27,Felbrona,Respiratory tract infection,Hypersensitivity,61-75,M,No,,Recovering,Physician,Belagavi
+AE-26264,2026-03-26,Velunex,Hypertension,Palpitations,18-30,F,No,,Recovered,Pharmacist,Dharwad
+AE-26265,2026-04-22,Dapralin,Type 2 diabetes,Nausea,31-45,F,No,,Not recovered,Physician,Pune
+AE-26266,2026-08-05,Velunex,Hypertension,ankle swelling,46-60,Unknown,No,,Recovered,Physician,Dharwad
+AE-26267,2026-07-18,Kymzora,Type 2 diabetes,hypoglycaemia,46-60,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26268,2025-11-19,Velunex,Hypertension,Taste disturbance,31-45,M,No,,Recovering,Physician,Belagavi
+AE-26269,2026-06-05,Tesorin,Allergic rhinitis,drowsiness,18-30,F,No,,Recovered,Physician,Other
+AE-26270,2026-04-15,Ostiva,Depression,reduced libido,46-60,M,No,,Recovered,Nurse,Nashik
+AE-26271,2026-01-29,Dapralin,Type 2 diabetes,Vomiting,18-30,M,No,,Recovered,Pharmacist,Pune
+AE-26272,2026-05-07,Tesorin,Allergic rhinitis,sleepy,18-30,F,No,,Recovered,Pharmacist,Other
+AE-26273,2026-06-19,Kymzora,Type 2 diabetes,Hypoglycaemia,31-45,M,No,,Recovering,Physician,Pune
+AE-26274,2026-04-13,Tesorin,Allergic rhinitis,Headache,31-45,F,No,,Recovering,Pharmacist,Other
+AE-26275,2026-06-25,Lomarex,Osteoarthritis pain,Nausea,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26276,2026-05-14,Velunex,Hypertension,heart racing,61-75,M,No,,Recovered,Pharmacist,Dharwad
+AE-26277,2025-11-28,Tesorin,Allergic rhinitis,Headache,Unknown,F,No,,Recovered,Pharmacist,Other
+AE-26278,2026-04-12,Kymzora,Type 2 diabetes,Injection site reaction,46-60,F,No,,Recovering,Physician,Dharwad
+AE-26279,2026-02-09,Corathin,Hypercholesterolaemia,Constipation,46-60,M,No,,Not recovered,Patient,Dharwad
+AE-26280,2026-10-28,Kymzora,Type 2 diabetes,sugar dropped,18-30,M,No,,Recovered,Patient,Pune
+AE-26281,2026-04-18,Kymzora,Type 2 diabetes,Dyspepsia ,46-60,M,No,,Recovered,Pharmacist,Other
+AE-26282,2026-07-17,Corathin,Hypercholesterolaemia,Constipation,46-60,M,No,,Unknown,Patient,Belagavi
+AE-26283,2026-06-11,Dapralin,Type 2 diabetes,Nausea,18-30,F,No,,Unknown,Physician,Other
+AE-26284,2026-04-16,Felbrona,Respiratory tract infection,Abdominal pain,61-75,F,No,,Recovered,Patient,Pune
+AE-26285,2026-09-28,Lomarex,Osteoarthritis pain,Dyspepsia,75+,M,No,,Unknown,Physician,Nashik
+AE-26286,2026-07-31,Corathin,Hypercholesterolaemia,Taste disturbance,75+,M,No,,Not recovered,Patient,Kolhapur
+AE-26287,2026-09-13,Felbrona,Respiratory tract infection,queasy,31-45,M,No,,Recovering,Nurse,Dharwad
+AE-26288,2025-11-24,Felbrona,Respiratory tract infection,Hyponatremia,31-45,F,No,,Not recovered,Patient,Kolhapur
+AE-26289,2026-02-11,Felbrona,Respiratory tract infection,Taste disturbance,61-75,M,No,,Recovering,Physician,Dharwad
+AE-26290,2026-07-08,Velunex,Hypertension,weakness,75+,Unknown,No,,Not recovered,Pharmacist,Pune
+AE-26291,2026-09-14,Ostiva,Depression,light headed,18-30,F,No,,Recovered,Patient,Pune
+AE-26292,2026-02-04,Velunex,Hypertension,Dizziness,75+,F,No,,Recovered,Patient,Pune
+AE-26293,2026-01-08,Ostiva,Depression,Somnolence,46-60,F,Yes,Life-threatening,Recovering,Pharmacist,Pune
+AE-26294,2026-07-07,Dapralin,Type 2 diabetes,Hypoglycaemia,46-60,M,No,,Recovered,Patient,Kolhapur
+AE-26295,2026-09-18,Felbrona,Respiratory tract infection,itchy bumps,46-60,F,No,,Recovered,Physician,Pune
+AE-26296,2026-05-20,Corathin,Hypercholesterolaemia,pancreatitis,61-75,M,Yes,Medically important,Recovered,Nurse,Pune
+AE-26297,2025-11-30,Corathin,Hypercholesterolaemia,Myalgia,31-45,F,No,,Recovered,Physician,Pune
+AE-26298,2026-05-03,Dapralin,Type 2 diabetes,loss of appetite,46-60,F,No,,Recovering,Physician,Pune
+AE-26299,2026-06-05,Velunex,Hypertension,Head ache,61-75,M,No,,Recovered,Pharmacist,Pune
+AE-26300,2026-04-18,Lomarex,Osteoarthritis pain,Dyspepsia,31-45,F,Yes,Medically important,Recovering,Pharmacist,Belagavi
+AE-26301,2026-05-08,Ostiva,Depression,sexual problems,31-45,M,No,,Recovered,Physician,Dharwad
+AE-26302,2026-01-27,Ostiva,Depression,Hyponatraemia,46-60,F,No,,Recovered,Nurse,Other
+AE-26303,2026-04-18,Dapralin,Type 2 diabetes,Hypoglycaemia,Unknown,M,No,,Not recovered,Pharmacist,Pune
+AE-26304,2026-07-17,Ostiva,Depression,Sexual dysfunction,Unknown,M,No,,Recovered,Physician,Other
+AE-26305,2026-04-27,Felbrona,Respiratory tract infection,diarrhoea,46-60,F,No,,Recovered,Patient,Belagavi
+AE-26306,2026-05-20,Corathin,Hypercholesterolaemia,Nausea,31-45,F,No,,Not recovered,Patient,Nashik
+AE-26307,2026-01-28,Tesorin,Allergic rhinitis,Somnolence ,46-60,M,Yes,Medically important,Recovered,Physician,Pune
+AE-26308,2026-05-29,Dapralin,Type 2 diabetes,weight gain,46-60,M,No,,Recovering,Patient,Pune
+AE-26309,2025-11-20,Ostiva,Depression,allergy,31-45,M,No,,Not recovered,Physician,Kolhapur
+AE-26310,2026-06-07,Kymzora,Type 2 diabetes,queasy,46-60,M,No,,Recovering,Physician,Dharwad
+AE-26311,2026-03-26,Velunex,Hypertension,blood pressure low,61-75,F,No,,Recovered,Nurse,Other
+AE-26312,2026-06-10,Lomarex,Osteoarthritis pain,Rash,46-60,M,No,,Recovered,Patient,Other
+AE-26313,2025-11-21,Velunex,Hypertension,weakness,31-45,M,No,,Unknown,Patient,Nashik
+AE-26314,2025-12-08,Tesorin,Allergic rhinitis,sleepy,61-75,M,No,,Recovering,Physician,Belagavi
+AE-26315,2025-11-13,Lomarex,Osteoarthritis pain,Edema,31-45,F,No,,Recovered,Patient,Kolhapur
+AE-26316,2025-12-21,Ostiva,Depression,Somnolence,61-75,M,No,,Recovered,Physician,Other
+AE-26317,2026-02-02,Dapralin,Type 2 diabetes,Rash ,46-60,F,No,,Recovered,Physician,Belagavi
+AE-26318,2026-05-23,Kymzora,Type 2 diabetes,Acute pancreatitis,31-45,F,Yes,Hospitalisation,Recovered,Pharmacist,Other
+AE-26319,2026-10-07,Corathin,Hypercholesterolaemia,Myalgia,61-75,M,No,,Recovering,Physician,Pune
+AE-26320,2026-05-05,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,Unknown,M,Yes,Hospitalisation,Recovered,Pharmacist,Belagavi
+AE-26321,2025-11-12,Dapralin,Type 2 diabetes,weight gain,31-45,M,No,,Recovered,Physician,Nashik
+AE-26322,2026-04-09,Lomarex,Osteoarthritis pain,Hypertension,61-75,F,No,,Unknown,Pharmacist,Nashik
+AE-26323,2026-08-27,Kymzora,Type 2 diabetes,Hypersensitivity,46-60,Unknown,No,,Unknown,Pharmacist,Dharwad
+AE-26324,2025-12-01,Corathin,Hypercholesterolaemia,Arthralgia,Unknown,M,No,,Recovered,Pharmacist,Pune
+AE-26325,2026-01-29,Kymzora,Type 2 diabetes,Injection site reaction,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-26326,2026-10-06,Corathin,Hypercholesterolaemia,pruritus,31-45,M,No,,Recovering,Patient,Other
+AE-26327,2025-11-01,Ostiva,Depression,Somnolence,31-45,F,No,,Recovering,Patient,Pune
+AE-26328,2026-04-06,Corathin,Hypercholesterolaemia,Insomnia,46-60,F,No,,Recovered,Physician,Other
+AE-26329,2026-05-17,Kymzora,Type 2 diabetes,Diarrhoea,46-60,M,No,,Recovered,Pharmacist,Belagavi
+AE-26330,2026-03-25,Tesorin,Allergic rhinitis,mouth dryness,46-60,Unknown,No,,Recovering,Pharmacist,Kolhapur
+AE-26331,2026-04-05,Dapralin,Type 2 diabetes,weight gain,61-75,F,No,,Recovering,Physician,Other
+AE-26332,2026-06-03,Ostiva,Depression,Sexual dysfunction,46-60,F,No,,Recovered,Nurse,Nashik
+AE-26333,2026-05-09,Kymzora,Type 2 diabetes,Constipated,46-60,M,No,,Recovered,Physician,Pune
+AE-26334,2026-07-22,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,No,,Recovered,Physician,Pune
+AE-26335,2026-03-18,Ostiva,Depression,Insomnia,61-75,F,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26336,2025-11-24,Dapralin,Type 2 diabetes,dizziness,31-45,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26337,2026-04-22,Tesorin,Allergic rhinitis,stomach pain,61-75,M,No,,Unknown,Patient,Other
+AE-26338,2026-03-20,Felbrona,Respiratory tract infection,Hypersensitivity,31-45,F,No,,Unknown,Patient,Other
+AE-26339,2026-02-24,Lomarex,Osteoarthritis pain,acidity,31-45,F,No,,Recovered,Patient,Other
+AE-26340,2026-03-29,Corathin,Hypercholesterolaemia,drowsiness,Unknown,F,No,,Unknown,Patient,Pune
+AE-26341,2026-07-31,Felbrona,Respiratory tract infection,Nausea,31-45,Unknown,No,,Recovered,Physician,Kolhapur
+AE-26342,2026-07-17,Kymzora,Type 2 diabetes,loose motions,46-60,F,No,,Recovering,Physician,Pune
+AE-26343,2025-12-23,Velunex,Hypertension,ankle swelling,75+,F,No,,Recovered,Physician,Pune
+AE-26344,2026-10-11,Velunex,Hypertension,Headache,61-75,F,No,,Recovered,Physician,Pune
+AE-26345,2026-02-22,Dapralin,Type 2 diabetes,Dizziness,31-45,M,No,,Recovered,Physician,Pune
+AE-26346,2026-02-18,Velunex,Hypertension,head pain,75+,F,No,,Unknown,Nurse,Pune
+AE-26347,2025-12-02,Kymzora,Type 2 diabetes,Decreased appetite,46-60,Unknown,No,,Recovered,Physician,Dharwad
+AE-26348,2026-08-29,Velunex,Hypertension,ankle swelling,46-60,M,No,,Recovered,Physician,Nashik
+AE-26349,2026-06-09,Tesorin,Allergic rhinitis,Syncope,Unknown,F,Yes,Medically important,Recovered,Physician,Belagavi
+AE-26350,2026-02-22,Velunex,Hypertension,Headache,46-60,F,No,,Unknown,Physician,Other
+AE-26351,2026-06-10,Lomarex,Osteoarthritis pain,Oedema,18-30,F,No,,Recovered,Physician,Pune
+AE-26352,2026-01-11,Velunex,Hypertension,palpitations,46-60,M,No,,Not recovered,Pharmacist,Other
+AE-26353,2026-08-19,Dapralin,Type 2 diabetes,Nausea,61-75,F,No,,Recovering,Physician,Dharwad
+AE-26354,2026-09-07,Ostiva,Depression,head pain,46-60,F,No,,Unknown,Physician,Other
+AE-26355,2026-03-06,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,F,No,,Recovered,Physician,Belagavi
+AE-26356,2026-03-10,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,18-30,F,Yes,Hospitalisation,Recovering,Physician,Pune
+AE-26357,2025-12-01,Ostiva,Depression,nausea,31-45,F,No,,Recovering,Physician,Other
+AE-26358,2026-01-24,Corathin,Hypercholesterolaemia,Constipated,46-60,M,No,,Recovered,Physician,Kolhapur
+AE-26359,2026-07-07,Lomarex,Osteoarthritis pain,indigestion,75+,F,No,,Recovered,Patient,Dharwad
+AE-26360,2026-02-27,Felbrona,Respiratory tract infection,Decreased appetite,75+,F,No,,Recovering,Patient,Kolhapur
+AE-26361,2026-04-02,Ostiva,Depression,Insomnia,Unknown,M,No,,Recovered,Pharmacist,Pune
+AE-26362,2026-07-01,Ostiva,Depression,reduced libido,18-30,F,No,,Recovering,Pharmacist,Dharwad
+AE-26363,2026-01-28,Tesorin,Allergic rhinitis,constipation,75+,F,No,,Recovered,Physician,Nashik
+AE-26364,2026-07-31,Felbrona,Respiratory tract infection,Anaphylactic reaction,46-60,M,Yes,Hospitalisation,Unknown,Physician,Kolhapur
+AE-26365,2026-06-23,Lomarex,Osteoarthritis pain,indigestion,Unknown,M,No,,Recovered,Patient,Kolhapur
+AE-26366,2026-03-31,Ostiva,Depression,Headache,31-45,Unknown,No,,Recovered,Patient,Belagavi
+AE-26367,2026-01-25,Velunex,Hypertension,low BP,61-75,F,No,,Recovering,Physician,Belagavi
+AE-26368,2026-06-19,Velunex,Hypertension,fast heartbeat,46-60,M,No,,Recovered,Physician,Other
+AE-26369,2026-10-04,Corathin,Hypercholesterolaemia,Nausea,31-45,F,Yes,Life-threatening,Recovered,Physician,Pune
+AE-26370,2026-09-06,Felbrona,Respiratory tract infection,Rash ,18-30,F,No,,Unknown,Physician,Pune
+AE-26371,2026-03-15,Dapralin,Type 2 diabetes,Weight increased,18-30,F,No,,Recovering,Pharmacist,Pune
+AE-26372,2026-06-04,Dapralin,Type 2 diabetes,Rash,31-45,F,Yes,Medically important,Not recovered,Physician,Dharwad
+AE-26373,2026-02-25,Lomarex,Osteoarthritis pain,stomach pain,75+,F,No,,Recovering,Pharmacist,Belagavi
+AE-26374,2025-12-04,Lomarex,Osteoarthritis pain,acidity,61-75,M,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26375,2026-10-20,Ostiva,Depression,Pruritus,46-60,F,No,,Unknown,Pharmacist,Other
+AE-26376,2025-11-28,Kymzora,Type 2 diabetes,Vomitting,46-60,Unknown,No,,Recovering,Nurse,Other
+AE-26377,2026-06-11,Lomarex,Osteoarthritis pain,passed out,61-75,F,Yes,Medically important,Recovered,Pharmacist,Kolhapur
+AE-26378,2026-08-31,Kymzora,Type 2 diabetes,Injection Site Reaction,61-75,F,No,,Not recovered,Pharmacist,Other
+AE-26379,2026-10-16,Velunex,Hypertension,Peripheral edema,31-45,F,No,,Recovered,Patient,Pune
+AE-26380,2026-04-08,Corathin,Hypercholesterolaemia,joint pain,75+,M,No,,Recovered,Physician,Pune
+AE-26381,2025-12-14,Kymzora,Type 2 diabetes,NAUSEA,46-60,F,No,,Recovered,Patient,Dharwad
+AE-26382,2025-11-13,Corathin,Hypercholesterolaemia,joint pain,18-30,M,No,,Recovered,Physician,Other
+AE-26383,2026-02-21,Lomarex,Osteoarthritis pain,BP increased,61-75,F,No,,Recovering,Pharmacist,Belagavi
+AE-26384,2026-02-04,Dapralin,Type 2 diabetes,rash,61-75,M,No,,Recovered,Physician,Pune
+AE-26385,2026-10-15,Lomarex,Osteoarthritis pain,NAUSEA,46-60,F,No,,Recovered,Physician,Nashik
+AE-26386,2026-04-10,Kymzora,Type 2 diabetes,Taste disturbance,46-60,Unknown,No,,Not recovered,Pharmacist,Belagavi
+AE-26387,2025-12-31,Kymzora,Type 2 diabetes,loose motions,46-60,F,No,,Unknown,Physician,Pune
+AE-26388,2026-03-28,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Recovering,Physician,Pune
+AE-26389,2026-10-18,Velunex,Hypertension,head pain,31-45,F,No,,Unknown,Physician,Kolhapur
+AE-26390,2026-09-29,Velunex,Hypertension,Palpitations,61-75,M,No,,Recovered,Physician,Pune
+AE-26391,2026-09-10,Ostiva,Depression,Nausea,46-60,F,No,,Not recovered,Physician,Kolhapur
+AE-26392,2026-01-19,Kymzora,Type 2 diabetes,pancreas inflammation,46-60,F,Yes,Hospitalisation,Recovered,Physician,Other
+AE-26393,2026-01-18,Kymzora,Type 2 diabetes,Hepatic enzyme increased,61-75,F,No,,Recovering,Pharmacist,Pune
+AE-26394,2026-03-30,Tesorin,Allergic rhinitis,Fatigue,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26395,2026-02-03,Corathin,Hypercholesterolaemia,Headache,61-75,M,No,,Recovered,Patient,Kolhapur
+AE-26396,2026-08-10,Lomarex,Osteoarthritis pain,stomach pain,46-60,F,No,,Unknown,Patient,Nashik
+AE-26397,2026-10-05,Kymzora,Type 2 diabetes,Decreased appetite,46-60,M,Yes,Life-threatening,Recovered,Physician,Other
+AE-26398,2026-06-27,Tesorin,Allergic rhinitis,muscle aches,18-30,M,No,,Recovered,Physician,Other
+AE-26399,2026-06-30,Velunex,Hypertension,Headache,31-45,F,No,,Recovering,Pharmacist,Kolhapur
+AE-26400,2025-12-31,Dapralin,Type 2 diabetes,nausea,46-60,F,No,,Not recovered,Physician,Dharwad
+AE-26401,2026-01-08,Corathin,Hypercholesterolaemia,Nausea,31-45,F,No,,Recovered,Pharmacist,Dharwad
+AE-26402,2026-10-12,Felbrona,Respiratory tract infection,Diarrhea,31-45,M,No,,Recovering,Physician,Belagavi
+AE-26403,2026-01-13,Kymzora,Type 2 diabetes,Nausea,31-45,M,No,,Recovered,Patient,Nashik
+AE-26404,2026-01-25,Ostiva,Depression,Hyponatraemia,75+,F,No,,Recovering,Physician,Kolhapur
+AE-26405,2026-10-27,Velunex,Hypertension,Fatigue,31-45,F,No,,Recovered,Physician,Dharwad
+AE-26406,2025-12-31,Kymzora,Type 2 diabetes,Constipated,61-75,F,No,,Recovered,Patient,Belagavi
+AE-26407,2025-11-25,Velunex,Hypertension,Headache,Unknown,M,No,,Recovered,Pharmacist,Pune
+AE-26408,2026-10-25,Ostiva,Depression,drowsiness,Unknown,M,No,,Recovered,Pharmacist,Other
+AE-26409,2026-07-10,Tesorin,Allergic rhinitis,Somnolence ,46-60,F,No,,Recovering,Patient,Pune
+AE-26410,2025-12-28,Lomarex,Osteoarthritis pain,Dyspepsia,Unknown,F,No,,Unknown,Pharmacist,Nashik
+AE-26411,2026-06-20,Kymzora,Type 2 diabetes,NAUSEA,61-75,M,No,,Recovered,Physician,Pune
+AE-26412,2026-05-12,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,75+,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26413,2026-04-27,Ostiva,Depression,drowsiness,18-30,F,No,,Recovered,Nurse,Other
+AE-26414,2025-11-09,Kymzora,Type 2 diabetes,Injection site reaction,46-60,M,No,,Recovered,Physician,Other
+AE-26415,2026-09-20,Velunex,Hypertension,headache,18-30,M,No,,Recovered,Physician,Other
+AE-26416,2026-03-14,Lomarex,Osteoarthritis pain,felt like vomiting,18-30,F,Yes,Hospitalisation,Unknown,Patient,Pune
+AE-26417,2026-10-11,Lomarex,Osteoarthritis pain,rash,46-60,Unknown,No,,Recovered,Pharmacist,Pune
+AE-26418,2026-04-14,Kymzora,Type 2 diabetes,loss of appetite,46-60,M,No,,Recovered,Physician,Other
+AE-26419,2025-12-31,Felbrona,Respiratory tract infection,felt like vomiting,61-75,F,No,,Recovered,Pharmacist,Other
+AE-26420,2025-12-28,Dapralin,Type 2 diabetes,Dizzy,46-60,M,Yes,Hospitalisation,Not recovered,Physician,Kolhapur
+AE-26421,2026-04-02,Kymzora,Type 2 diabetes,Pancreatitis,61-75,M,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26422,2026-08-30,Kymzora,Type 2 diabetes,indigestion,75+,M,No,,Unknown,Nurse,Nashik
+AE-26423,2025-12-11,Dapralin,Type 2 diabetes,Weight increased,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-26424,2026-01-29,Corathin,Hypercholesterolaemia,LFT abnormal,75+,F,No,,Recovered,Physician,Pune
+AE-26425,2026-10-22,Tesorin,Allergic rhinitis,sleepy,46-60,F,No,,Unknown,Pharmacist,Belagavi
+AE-26426,2026-05-03,Dapralin,Type 2 diabetes,Hypoglycaemia,75+,F,No,,Unknown,Physician,Pune
+AE-26427,2026-03-05,Ostiva,Depression,low sodium,46-60,F,No,,Recovering,Physician,Pune
+AE-26428,2026-02-25,Felbrona,Respiratory tract infection,felt like vomiting,46-60,M,No,,Recovered,Physician,Pune
+AE-26429,2026-05-26,Kymzora,Type 2 diabetes,constipation,31-45,F,No,,Unknown,Patient,Other
+AE-26430,2026-03-03,Felbrona,Respiratory tract infection,Rash,18-30,F,Yes,Life-threatening,Recovering,Physician,Nashik
+AE-26431,2026-02-25,Dapralin,Type 2 diabetes,Dizziness,46-60,F,No,,Recovering,Physician,Pune
+AE-26432,2025-11-25,Velunex,Hypertension,Myalgia,18-30,M,Yes,Life-threatening,Recovered,Pharmacist,Dharwad
+AE-26433,2026-10-19,Felbrona,Respiratory tract infection,Urticaria,18-30,F,No,,Recovered,Physician,Pune
+AE-26434,2025-12-08,Kymzora,Type 2 diabetes,Nausea,31-45,M,No,,Recovered,Nurse,Other
+AE-26435,2026-08-05,Lomarex,Osteoarthritis pain,Insomnia,61-75,Unknown,No,,Recovered,Pharmacist,Pune
+AE-26436,2025-12-03,Lomarex,Osteoarthritis pain,acidity,61-75,M,No,,Not recovered,Pharmacist,Pune
+AE-26437,2025-11-04,Kymzora,Type 2 diabetes,Hypoglycemia,61-75,F,No,,Recovered,Pharmacist,Belagavi
+AE-26438,2026-01-26,Tesorin,Allergic rhinitis,Dry mouth,18-30,F,No,,Not recovered,Physician,Pune
+AE-26439,2026-03-12,Dapralin,Type 2 diabetes,gained weight,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26440,2026-02-07,Ostiva,Depression,giddiness,46-60,F,No,,Recovered,Nurse,Nashik
+AE-26441,2026-08-20,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,Yes,Medically important,Recovering,Patient,Pune
+AE-26442,2026-06-24,Dapralin,Type 2 diabetes,Rash,46-60,F,No,,Not recovered,Patient,Belagavi
+AE-26443,2026-04-12,Lomarex,Osteoarthritis pain,loose motions,31-45,Unknown,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26444,2026-04-16,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26445,2026-02-05,Felbrona,Respiratory tract infection,Dizziness,18-30,F,No,,Recovered,Nurse,Pune
+AE-26446,2025-11-20,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,Yes,Life-threatening,Unknown,Pharmacist,Dharwad
+AE-26447,2026-10-26,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,46-60,M,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26448,2026-01-15,Corathin,Hypercholesterolaemia,Nausea,31-45,M,No,,Recovered,Patient,Pune
+AE-26449,2026-10-18,Velunex,Hypertension,Hypotension,46-60,F,No,,Recovering,Pharmacist,Other
+AE-26450,2026-09-05,Felbrona,Respiratory tract infection,allergic reaction,46-60,M,No,,Recovered,Patient,Nashik
+AE-26451,2026-01-04,Kymzora,Type 2 diabetes,Constipation,18-30,F,No,,Recovering,Patient,Other
+AE-26452,2026-07-09,Felbrona,Respiratory tract infection,skin rash,75+,M,No,,Not recovered,Physician,Other
+AE-26453,2026-04-10,Kymzora,Type 2 diabetes,Vomiting,18-30,F,No,,Recovered,Nurse,Dharwad
+AE-26454,2026-02-19,Velunex,Hypertension,Dizziness,61-75,F,No,,Recovered,Patient,Other
+AE-26455,2025-12-17,Velunex,Hypertension,low BP,31-45,M,Yes,Hospitalisation,Unknown,Pharmacist,Other
+AE-26456,2026-08-07,Lomarex,Osteoarthritis pain,BP increased,61-75,F,Yes,Life-threatening,Not recovered,Physician,Pune
+AE-26457,2026-03-13,Kymzora,Type 2 diabetes,injection site pain,61-75,F,No,,Recovered,Nurse,Other
+AE-26458,2026-03-03,Felbrona,Respiratory tract infection,diarrhoea,46-60,F,Yes,Life-threatening,Not recovered,Pharmacist,Kolhapur
+AE-26459,2026-01-18,Lomarex,Osteoarthritis pain,high BP,61-75,M,No,,Recovered,Patient,Other
+AE-26460,2026-04-01,Kymzora,Type 2 diabetes,Syncope,46-60,F,Yes,Medically important,Not recovered,Pharmacist,Dharwad
+AE-26461,2026-07-23,Velunex,Hypertension,Fatigue,31-45,M,No,,Unknown,Pharmacist,Dharwad
+AE-26462,2025-12-04,Corathin,Hypercholesterolaemia,muscle pain,46-60,F,No,,Recovered,Patient,Pune
+AE-26463,2026-05-29,Velunex,Hypertension,fainted,46-60,F,Yes,Medically important,Unknown,Pharmacist,Dharwad
+AE-26464,2026-03-16,Dapralin,Type 2 diabetes,Nausea,31-45,Unknown,Yes,Life-threatening,Recovered,Physician,Kolhapur
+AE-26465,2026-01-13,Lomarex,Osteoarthritis pain,BP increased,61-75,F,No,,Recovered,Physician,Other
+AE-26466,2026-04-22,Ostiva,Depression,hot flush,46-60,F,No,,Unknown,Physician,Pune
+AE-26467,2026-08-21,Felbrona,Respiratory tract infection,Hypersensitivity,31-45,F,No,,Recovered,Pharmacist,Other
+AE-26468,2025-11-21,Ostiva,Depression,NAUSEA,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-26469,2026-08-22,Velunex,Hypertension,Syncope,46-60,F,Yes,Medically important,Recovered,Pharmacist,Belagavi
+AE-26470,2026-09-14,Velunex,Hypertension,Tired,46-60,M,No,,Recovered,Pharmacist,Other
+AE-26471,2026-01-08,Lomarex,Osteoarthritis pain,Hypertension,31-45,F,Yes,Medically important,Recovering,Patient,Nashik
+AE-26472,2026-02-14,Kymzora,Type 2 diabetes,Vomitting,46-60,M,No,,Recovering,Physician,Other
+AE-26473,2026-01-06,Dapralin,Type 2 diabetes,weight gain,31-45,F,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-26474,2026-10-22,Lomarex,Osteoarthritis pain,rash,61-75,F,No,,Unknown,Pharmacist,Kolhapur
+AE-26475,2026-07-26,Lomarex,Osteoarthritis pain,heartburn,46-60,M,No,,Recovered,Pharmacist,Dharwad
+AE-26476,2026-07-13,Felbrona,Respiratory tract infection,rhabdomyolysis,61-75,M,Yes,Hospitalisation,Unknown,Pharmacist,Pune
+AE-26477,2026-07-12,Corathin,Hypercholesterolaemia,muscle breakdown,46-60,M,Yes,Medically important,Recovered,Patient,Belagavi
+AE-26478,2026-08-14,Velunex,Hypertension,Headache,46-60,Unknown,No,,Recovered,Physician,Pune
+AE-26479,2026-01-06,Dapralin,Type 2 diabetes,light headed,46-60,M,No,,Recovered,Nurse,Pune
+AE-26480,2026-09-22,Tesorin,Allergic rhinitis,Hyponatraemia,31-45,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26481,2025-12-25,Kymzora,Type 2 diabetes,nausea,46-60,F,No,,Recovered,Patient,Dharwad
+AE-26482,2026-10-08,Felbrona,Respiratory tract infection,loose motions,46-60,M,No,,Not recovered,Nurse,Pune
+AE-26483,2026-08-31,Ostiva,Depression,Hyponatremia,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-26484,2026-05-19,Tesorin,Allergic rhinitis,hot flush,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26485,2026-09-17,Tesorin,Allergic rhinitis,severe allergic reaction,61-75,M,Yes,Medically important,Recovered,Patient,Other
+AE-26486,2026-07-04,Velunex,Hypertension,Peripheral oedema,18-30,Unknown,No,,Recovered,Nurse,Nashik
+AE-26487,2026-10-19,Velunex,Hypertension,Acute pancreatitis,31-45,F,Yes,Hospitalisation,Recovering,Physician,Nashik
+AE-26488,2026-02-21,Lomarex,Osteoarthritis pain,BP increased,31-45,F,No,,Recovered,Patient,Belagavi
+AE-26489,2026-07-12,Ostiva,Depression,Hyponatraemia,Unknown,M,No,,Recovered,Nurse,Pune
+AE-26490,2026-08-01,Ostiva,Depression,reduced libido,61-75,F,No,,Recovered,Pharmacist,Other
+AE-26491,2026-03-03,Felbrona,Respiratory tract infection,metallic taste,61-75,F,No,,Recovered,Physician,Pune
+AE-26492,2026-10-30,Velunex,Hypertension,Peripheral oedema,18-30,F,No,,Recovered,Physician,Pune
+AE-26493,2026-08-14,Velunex,Hypertension,blood pressure low,75+,M,No,,Recovered,Patient,Pune
+AE-26494,2026-03-01,Felbrona,Respiratory tract infection,metallic taste,18-30,F,No,,Recovered,Physician,Dharwad
+AE-26495,2025-12-27,Felbrona,Respiratory tract infection,Urticaria,61-75,Unknown,No,,Recovering,Physician,Other
+AE-26496,2026-05-17,Dapralin,Type 2 diabetes,weight gain,46-60,F,No,,Recovered,Patient,Other
+AE-26497,2026-09-05,Kymzora,Type 2 diabetes,Diarrhea,75+,F,No,,Recovered,Pharmacist,Belagavi
+AE-26498,2026-10-26,Lomarex,Osteoarthritis pain,felt like vomiting,18-30,M,No,,Not recovered,Patient,Nashik
+AE-26499,2026-03-06,Felbrona,Respiratory tract infection,Dyspepsia,61-75,F,No,,Recovered,Nurse,Nashik
+AE-26500,2026-08-20,Dapralin,Type 2 diabetes,Dizziness,61-75,F,No,,Unknown,Physician,Other
+AE-26501,2026-02-21,Kymzora,Type 2 diabetes,Nausea,61-75,M,No,,Recovered,Physician,Other
+AE-26502,2026-06-27,Ostiva,Depression,Nausea,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26503,2026-05-18,Lomarex,Osteoarthritis pain,Itchy skin,75+,F,No,,Not recovered,Pharmacist,Pune
+AE-26504,2026-10-09,Kymzora,Type 2 diabetes,Hypoglycaemia,46-60,F,No,,Recovered,Physician,Dharwad
+AE-26505,2026-04-29,Tesorin,Allergic rhinitis,Dry Mouth,31-45,Unknown,No,,Recovered,Physician,Nashik
+AE-26506,2026-01-02,Velunex,Hypertension,Flushing,61-75,M,No,,Recovering,Nurse,Other
+AE-26507,2026-07-30,Kymzora,Type 2 diabetes,felt like vomiting,31-45,F,No,,Recovered,Physician,Belagavi
+AE-26508,2026-10-16,Tesorin,Allergic rhinitis,muscle aches,46-60,M,No,,Recovering,Pharmacist,Other
+AE-26509,2026-06-26,Felbrona,Respiratory tract infection,metallic taste,18-30,M,No,,Recovered,Physician,Pune
+AE-26510,2026-04-20,Dapralin,Type 2 diabetes,felt like vomiting,46-60,F,No,,Recovered,Physician,Other
+AE-26511,2026-02-09,Kymzora,Type 2 diabetes,Acute pancreatitis,31-45,M,Yes,Hospitalisation,Recovered,Pharmacist,Dharwad
+AE-26512,2026-08-18,Ostiva,Depression,low sodium,Unknown,F,No,,Recovering,Physician,Pune
+AE-26513,2026-06-28,Dapralin,Type 2 diabetes,felt like vomiting,61-75,M,No,,Recovering,Patient,Pune
+AE-26514,2026-09-03,Velunex,Hypertension,Headache,61-75,F,No,,Recovered,Nurse,Belagavi
+AE-26515,2026-04-06,Lomarex,Osteoarthritis pain,Edema,46-60,F,No,,Recovered,Patient,Other
+AE-26516,2026-04-02,Corathin,Hypercholesterolaemia,Nausea,46-60,F,No,,Recovering,Patient,Pune
+AE-26517,2026-04-18,Felbrona,Respiratory tract infection,diarrhoea,46-60,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26518,2026-08-06,Kymzora,Type 2 diabetes,Hypoglycaemia,31-45,F,No,,Unknown,Patient,Nashik
+AE-26519,2026-09-09,Dapralin,Type 2 diabetes,felt like vomiting,61-75,M,No,,Not recovered,Pharmacist,Other
+AE-26520,2026-09-29,Lomarex,Osteoarthritis pain,Oedema,46-60,M,No,,Recovering,Physician,Pune
+AE-26521,2026-05-31,Dapralin,Type 2 diabetes,rash,31-45,M,No,,Recovering,Patient,Other
+AE-26522,2026-05-28,Kymzora,Type 2 diabetes,Injection site reaction,46-60,F,No,,Recovered,Pharmacist,Dharwad
+AE-26523,2026-07-07,Velunex,Hypertension,Peripheral oedema,61-75,M,No,,Unknown,Pharmacist,Pune
+AE-26524,2026-04-15,Ostiva,Depression,Sexual dysfunction,31-45,F,No,,Recovering,Pharmacist,Pune
+AE-26525,2026-01-16,Velunex,Hypertension,swollen feet,61-75,M,No,,Recovered,Physician,Pune
+AE-26526,2026-03-19,Kymzora,Type 2 diabetes,reduced libido,75+,F,No,,Recovering,Pharmacist,Nashik
+AE-26527,2026-01-19,Ostiva,Depression,NAUSEA,61-75,M,No,,Recovering,Patient,Pune
+AE-26528,2026-06-19,Lomarex,Osteoarthritis pain,rash,18-30,F,No,,Recovered,Physician,Other
+AE-26529,2026-05-31,Corathin,Hypercholesterolaemia,Arthralgia,18-30,M,No,,Recovered,Physician,Belagavi
+AE-26530,2026-04-29,Velunex,Hypertension,ankle swelling,31-45,F,No,,Recovering,Patient,Other
+AE-26531,2026-02-05,Dapralin,Type 2 diabetes,gained weight,46-60,M,No,,Recovered,Physician,Nashik
+AE-26532,2026-04-03,Corathin,Hypercholesterolaemia,muscle breakdown,31-45,F,Yes,Hospitalisation,Recovered,Patient,Dharwad
+AE-26533,2026-01-15,Lomarex,Osteoarthritis pain,heartburn,61-75,F,No,,Recovering,Physician,Pune
+AE-26534,2026-03-21,Dapralin,Type 2 diabetes,low sodium,46-60,M,No,,Recovering,Pharmacist,Pune
+AE-26535,2026-08-29,Ostiva,Depression,insomnia,31-45,M,No,,Unknown,Physician,Pune
+AE-26536,2026-05-05,Kymzora,Type 2 diabetes,Dyspepsia,46-60,F,No,,Recovered,Physician,Belagavi
+AE-26537,2026-08-28,Corathin,Hypercholesterolaemia,Headache,31-45,M,No,,Recovered,Physician,Pune
+AE-26538,2026-05-10,Ostiva,Depression,Somnolence,75+,F,No,,Recovered,Physician,Kolhapur
+AE-26539,2025-12-19,Ostiva,Depression,Dizziness,61-75,F,No,,Unknown,Patient,Pune
+AE-26540,2026-06-10,Dapralin,Type 2 diabetes,Dizzy,46-60,Unknown,No,,Recovering,Physician,Pune
+AE-26541,2026-08-18,Dapralin,Type 2 diabetes,rash,31-45,M,Yes,Hospitalisation,Recovered,Physician,Nashik
+AE-26542,2026-01-22,Velunex,Hypertension,palpitations,Unknown,Unknown,No,,Recovered,Patient,Pune
+AE-26543,2026-08-05,Dapralin,Type 2 diabetes,hypoglycaemia,46-60,F,No,,Recovering,Patient,Pune
+AE-26544,2026-10-28,Lomarex,Osteoarthritis pain,GI bleed,31-45,M,Yes,Hospitalisation,Recovered,Nurse,Pune
+AE-26545,2026-05-21,Corathin,Hypercholesterolaemia,Hypertension,61-75,M,No,,Unknown,Pharmacist,Kolhapur
+AE-26546,2026-08-29,Kymzora,Type 2 diabetes,Diarrhoea,18-30,M,No,,Recovering,Patient,Dharwad
+AE-26547,2025-11-21,Velunex,Hypertension,Flushing,18-30,F,No,,Recovering,Pharmacist,Other
+AE-26548,2026-06-08,Velunex,Hypertension,Dizziness,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-26549,2025-11-18,Ostiva,Depression,Myalgia,61-75,F,No,,Recovered,Patient,Pune
+AE-26550,2026-02-02,Corathin,Hypercholesterolaemia,Myalgia,31-45,M,No,,Not recovered,Physician,Other
+AE-26551,2026-06-17,Corathin,Hypercholesterolaemia,muscle breakdown,18-30,F,Yes,Medically important,Recovered,Pharmacist,Nashik
+AE-26552,2025-11-05,Ostiva,Depression,Insomnia,46-60,M,No,,Recovered,Physician,Pune
+AE-26553,2026-10-30,Felbrona,Respiratory tract infection,Hypertension,75+,M,No,,Unknown,Patient,Belagavi
+AE-26554,2026-10-08,Corathin,Hypercholesterolaemia,raised liver enzymes,Unknown,M,No,,Unknown,Physician,Nashik
+AE-26555,2026-03-08,Lomarex,Osteoarthritis pain,NAUSEA,46-60,M,No,,Recovering,Physician,Belagavi
+AE-26556,2026-02-16,Kymzora,Type 2 diabetes,acidity,46-60,F,No,,Unknown,Physician,Dharwad
+AE-26557,2026-08-13,Corathin,Hypercholesterolaemia,muscle breakdown,46-60,M,Yes,Life-threatening,Recovered,Physician,Nashik
+AE-26558,2026-08-18,Corathin,Hypercholesterolaemia,raised liver enzymes,Unknown,M,No,,Recovering,Physician,Pune
+AE-26559,2026-09-23,Lomarex,Osteoarthritis pain,Rash,46-60,F,No,,Unknown,Patient,Pune
+AE-26560,2026-02-27,Ostiva,Depression,giddiness,18-30,F,No,,Recovered,Patient,Other
+AE-26561,2025-11-25,Tesorin,Allergic rhinitis,sleepy,31-45,F,No,,Recovering,Patient,Pune
+AE-26562,2025-11-14,Dapralin,Type 2 diabetes,joint pain,31-45,F,No,,Recovered,Physician,Pune
+AE-26563,2026-06-14,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,Unknown,No,,Recovered,Physician,Other
+AE-26564,2026-05-03,Tesorin,Allergic rhinitis,headache,46-60,F,No,,Not recovered,Nurse,Other
+AE-26565,2025-12-30,Corathin,Hypercholesterolaemia,NAUSEA,18-30,M,No,,Recovered,Patient,Pune
+AE-26566,2026-01-02,Corathin,Hypercholesterolaemia,head pain,75+,M,Yes,Hospitalisation,Recovering,Physician,Dharwad
+AE-26567,2026-05-21,Ostiva,Depression,Hyponatraemia,31-45,M,No,,Recovering,Nurse,Nashik
+AE-26568,2026-10-30,Felbrona,Respiratory tract infection,Diarrhoea,18-30,F,No,,Unknown,Physician,Kolhapur
+AE-26569,2026-06-17,Velunex,Hypertension,palpitations,61-75,F,No,,Not recovered,Pharmacist,Belagavi
+AE-26570,2026-09-26,Dapralin,Type 2 diabetes,Hypoglycaemia,61-75,F,No,,Not recovered,Patient,Pune
+AE-26571,2026-01-10,Ostiva,Depression,Insomnia,61-75,M,No,,Unknown,Physician,Nashik
+AE-26572,2026-08-19,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Recovered,Patient,Pune
+AE-26573,2026-08-14,Velunex,Hypertension,loss of consciousness,31-45,F,Yes,Medically important,Recovered,Nurse,Dharwad
+AE-26574,2026-10-24,Ostiva,Depression,could not sleep,46-60,F,No,,Not recovered,Physician,Other
+AE-26575,2025-11-26,Kymzora,Type 2 diabetes,loose stools,31-45,M,No,,Unknown,Physician,Pune
+AE-26576,2025-12-20,Dapralin,Type 2 diabetes,Rash,31-45,M,No,,Unknown,Physician,Kolhapur
+AE-26577,2026-09-27,Kymzora,Type 2 diabetes,Pancreatitis,31-45,F,Yes,Life-threatening,Recovered,Pharmacist,Kolhapur
+AE-26578,2025-12-01,Kymzora,Type 2 diabetes,low sugar,31-45,M,No,,Not recovered,Physician,Dharwad
+AE-26579,2026-01-25,Dapralin,Type 2 diabetes,weight gain,46-60,M,No,,Recovering,Patient,Other
+AE-26580,2026-09-30,Felbrona,Respiratory tract infection,Urticaria,46-60,Unknown,No,,Recovered,Pharmacist,Other
+AE-26581,2025-12-02,Lomarex,Osteoarthritis pain,Rash ,31-45,F,No,,Recovering,Pharmacist,Nashik
+AE-26582,2026-04-18,Velunex,Hypertension,Tired,46-60,F,No,,Not recovered,Patient,Other
+AE-26583,2026-07-21,Dapralin,Type 2 diabetes,Arthralgia,46-60,F,No,,Unknown,Patient,Pune
+AE-26584,2026-09-17,Felbrona,Respiratory tract infection,Taste disturbance,18-30,M,No,,Not recovered,Patient,Pune
+AE-26585,2025-11-10,Kymzora,Type 2 diabetes,Nausea,31-45,M,No,,Recovered,Physician,Pune
+AE-26586,2025-11-11,Velunex,Hypertension,fast heartbeat,75+,F,Yes,Medically important,Recovering,Patient,Nashik
+AE-26587,2026-01-12,Corathin,Hypercholesterolaemia,Arthralgia,61-75,F,No,,Recovered,Physician,Belagavi
+AE-26588,2026-10-05,Felbrona,Respiratory tract infection,Hypersensitivity,31-45,M,No,,Recovering,Pharmacist,Other
+AE-26589,2026-10-06,Ostiva,Depression,Nausea,18-30,M,No,,Not recovered,Physician,Other
+AE-26590,2026-10-06,Velunex,Hypertension,tiredness,46-60,M,No,,Recovering,Physician,Pune
+AE-26591,2026-05-28,Dapralin,Type 2 diabetes,Hypoglycaemia,61-75,M,No,,Recovered,Physician,Other
+AE-26592,2026-07-20,Felbrona,Respiratory tract infection,metallic taste,18-30,M,No,,Recovered,Pharmacist,Other
+AE-26593,2025-12-10,Corathin,Hypercholesterolaemia,Constipation,31-45,F,No,,Recovering,Physician,Kolhapur
+AE-26594,2026-09-11,Tesorin,Allergic rhinitis,Dry Mouth,46-60,F,Yes,Life-threatening,Recovered,Physician,Belagavi
+AE-26595,2026-02-27,Corathin,Hypercholesterolaemia,Nausea,46-60,F,No,,Recovering,Physician,Pune
+AE-26596,2026-06-04,Kymzora,Type 2 diabetes,Vomiting,61-75,M,No,,Recovered,Patient,Dharwad
+AE-26597,2026-09-11,Kymzora,Type 2 diabetes,Decreased appetite,61-75,M,No,,Recovered,Physician,Dharwad
+AE-26598,2026-08-08,Dapralin,Type 2 diabetes,pancreatitis,46-60,F,Yes,Hospitalisation,Unknown,Patient,Dharwad
+AE-26599,2026-05-08,Kymzora,Type 2 diabetes,low sugar,46-60,F,No,,Recovered,Pharmacist,Nashik
+AE-26600,2026-05-19,Kymzora,Type 2 diabetes,Dyspepsia ,18-30,M,No,,Recovering,Physician,Pune
+AE-26601,2026-04-16,Corathin,Hypercholesterolaemia,Arthralgia,31-45,M,No,,Unknown,Patient,Other
+AE-26602,2026-07-22,Kymzora,Type 2 diabetes,Dyspepsia,46-60,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26603,2026-09-27,Tesorin,Allergic rhinitis,head pain,46-60,F,No,,Recovered,Physician,Belagavi
+AE-26604,2026-05-29,Corathin,Hypercholesterolaemia,Headache,75+,F,Yes,Hospitalisation,Unknown,Physician,Kolhapur
+AE-26605,2026-07-27,Lomarex,Osteoarthritis pain,Dyspepsia,46-60,F,No,,Not recovered,Physician,Pune
+AE-26606,2026-04-12,Dapralin,Type 2 diabetes,threw up,61-75,F,No,,Not recovered,Nurse,Pune
+AE-26607,2026-08-18,Dapralin,Type 2 diabetes,Rash,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-26608,2026-10-18,Ostiva,Depression,Insomnia,61-75,F,Yes,Medically important,Unknown,Physician,Pune
+AE-26609,2026-09-10,Dapralin,Type 2 diabetes,sugar dropped,31-45,M,No,,Recovered,Patient,Dharwad
+AE-26610,2026-03-14,Ostiva,Depression,Headache,61-75,M,No,,Unknown,Physician,Nashik
+AE-26611,2026-08-02,Kymzora,Type 2 diabetes,Decreased appetite,61-75,M,No,,Not recovered,Physician,Other
+AE-26612,2026-01-22,Lomarex,Osteoarthritis pain,abd pain,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26613,2026-01-08,Kymzora,Type 2 diabetes,queasy,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26614,2026-03-19,Velunex,Hypertension,ankle swelling,46-60,F,No,,Recovered,Patient,Kolhapur
+AE-26615,2026-09-22,Lomarex,Osteoarthritis pain,Abdominal pain,61-75,F,No,,Recovered,Physician,Pune
+AE-26616,2026-04-28,Dapralin,Type 2 diabetes,insomnia,46-60,F,No,,Recovered,Nurse,Belagavi
+AE-26617,2025-12-03,Tesorin,Allergic rhinitis,Urticaria,18-30,M,No,,Recovering,Patient,Pune
+AE-26618,2026-02-02,Ostiva,Depression,tiredness,75+,Unknown,No,,Not recovered,Pharmacist,Kolhapur
+AE-26619,2026-10-30,Velunex,Hypertension,face went red,18-30,M,No,,Recovering,Patient,Kolhapur
+AE-26620,2026-02-06,Kymzora,Type 2 diabetes,Urticaria,61-75,M,No,,Recovered,Physician,Kolhapur
+AE-26621,2026-10-27,Velunex,Hypertension,Hypotension,61-75,F,No,,Recovered,Patient,Dharwad
+AE-26622,2025-12-14,Velunex,Hypertension,palpitations,31-45,F,No,,Recovered,Pharmacist,Nashik
+AE-26623,2026-07-13,Felbrona,Respiratory tract infection,dry mouth,61-75,F,Yes,Hospitalisation,Recovering,Physician,Dharwad
+AE-26624,2026-02-24,Lomarex,Osteoarthritis pain,Rash,46-60,F,No,,Unknown,Physician,Kolhapur
+AE-26625,2025-12-22,Tesorin,Allergic rhinitis,headache,31-45,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26626,2026-02-12,Lomarex,Osteoarthritis pain,Nausea ,46-60,M,Yes,Hospitalisation,Recovering,Patient,Pune
+AE-26627,2026-10-06,Velunex,Hypertension,swollen feet,46-60,M,No,,Recovered,Physician,Pune
+AE-26628,2026-05-29,Lomarex,Osteoarthritis pain,Nausea,61-75,M,No,,Unknown,Pharmacist,Pune
+AE-26629,2026-05-28,Kymzora,Type 2 diabetes,Dyspepsia ,46-60,M,Yes,Hospitalisation,Recovered,Physician,Nashik
+AE-26630,2026-05-15,Felbrona,Respiratory tract infection,Taste disturbance,31-45,M,No,,Not recovered,Patient,Dharwad
+AE-26631,2026-04-26,Corathin,Hypercholesterolaemia,Rhabdomyolysis,75+,F,Yes,Life-threatening,Recovered,Physician,Dharwad
+AE-26632,2026-03-30,Tesorin,Allergic rhinitis,Somnolence,18-30,M,No,,Recovered,Physician,Nashik
+AE-26633,2025-12-19,Lomarex,Osteoarthritis pain,Hypertension,75+,F,No,,Recovered,Physician,Dharwad
+AE-26634,2026-07-01,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,75+,F,Yes,Medically important,Unknown,Nurse,Pune
+AE-26635,2026-03-20,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26636,2026-01-24,Dapralin,Type 2 diabetes,light headed,31-45,M,No,,Not recovered,Pharmacist,Pune
+AE-26637,2026-07-06,Kymzora,Type 2 diabetes,Diarrhoea,46-60,F,No,,Not recovered,Physician,Nashik
+AE-26638,2026-02-17,Lomarex,Osteoarthritis pain,fluid retention,18-30,F,No,,Recovering,Pharmacist,Belagavi
+AE-26639,2025-12-15,Felbrona,Respiratory tract infection,Hypersensitivity,18-30,F,No,,Recovered,Patient,Belagavi
+AE-26640,2025-12-16,Dapralin,Type 2 diabetes,Rash,18-30,M,No,,Recovered,Patient,Pune
+AE-26641,2026-05-26,Lomarex,Osteoarthritis pain,Nausea,18-30,F,No,,Unknown,Physician,Other
+AE-26642,2026-03-20,Corathin,Hypercholesterolaemia,Nausea,61-75,F,No,,Recovered,Patient,Nashik
+AE-26643,2026-05-03,Tesorin,Allergic rhinitis,Head ache,75+,F,No,,Unknown,Patient,Other
+AE-26644,2026-08-03,Ostiva,Depression,reduced libido,75+,F,No,,Recovered,Physician,Kolhapur
+AE-26645,2026-06-10,Dapralin,Type 2 diabetes,Pruritus,31-45,M,No,,Recovered,Physician,Pune
+AE-26646,2026-03-15,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Recovered,Physician,Other
+AE-26647,2026-05-12,Corathin,Hypercholesterolaemia,Arthralgia,75+,F,No,,Recovered,Patient,Other
+AE-26648,2026-10-20,Velunex,Hypertension,giddiness,61-75,F,No,,Unknown,Physician,Belagavi
+AE-26649,2026-04-07,Lomarex,Osteoarthritis pain,Dizziness,46-60,F,Yes,Life-threatening,Recovering,Physician,Dharwad
+AE-26650,2026-08-19,Dapralin,Type 2 diabetes,Dizzy,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-26651,2026-10-26,Kymzora,Type 2 diabetes,Vomitting,31-45,M,No,,Recovering,Physician,Other
+AE-26652,2026-08-10,Velunex,Hypertension,heart racing,61-75,F,No,,Recovered,Patient,Pune
+AE-26653,2026-04-22,Corathin,Hypercholesterolaemia,ALT increased,31-45,M,No,,Recovering,Patient,Dharwad
+AE-26654,2026-07-21,Felbrona,Respiratory tract infection,Hypersensitivity,61-75,F,No,,Unknown,Patient,Pune
+AE-26655,2026-03-26,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,75+,F,Yes,Hospitalisation,Unknown,Patient,Other
+AE-26656,2026-02-02,Felbrona,Respiratory tract infection,Taste disturbance,61-75,F,Yes,Hospitalisation,Not recovered,Pharmacist,Nashik
+AE-26657,2026-01-10,Kymzora,Type 2 diabetes,loose motions,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-26658,2026-01-10,Velunex,Hypertension,dizziness,18-30,M,No,,Recovering,Patient,Pune
+AE-26659,2026-09-30,Felbrona,Respiratory tract infection,Hypertension,18-30,F,No,,Recovered,Physician,Other
+AE-26660,2026-04-21,Tesorin,Allergic rhinitis,mouth dryness,46-60,M,Yes,Medically important,Recovered,Pharmacist,Dharwad
+AE-26661,2026-07-09,Corathin,Hypercholesterolaemia,Rhabdomyolysis,31-45,M,Yes,Medically important,Recovering,Physician,Kolhapur
+AE-26662,2026-01-09,Tesorin,Allergic rhinitis,Dry mouth,61-75,M,No,,Recovered,Physician,Dharwad
+AE-26663,2026-08-21,Dapralin,Type 2 diabetes,Nausea,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-26664,2026-06-10,Felbrona,Respiratory tract infection,Abdominal Pain,18-30,F,No,,Unknown,Patient,Other
+AE-26665,2026-08-03,Velunex,Hypertension,ankle swelling,Unknown,F,No,,Recovered,Physician,Other
+AE-26666,2025-12-30,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,M,No,,Recovering,Pharmacist,Belagavi
+AE-26667,2026-04-05,Lomarex,Osteoarthritis pain,Rash,61-75,F,No,,Recovered,Pharmacist,Belagavi
+AE-26668,2025-12-27,Lomarex,Osteoarthritis pain,nausea,31-45,F,No,,Recovered,Nurse,Nashik
+AE-26669,2026-04-10,Corathin,Hypercholesterolaemia,HEADACHE,18-30,F,No,,Recovered,Pharmacist,Dharwad
+AE-26670,2026-06-17,Kymzora,Type 2 diabetes,Rhabdomyolysis,18-30,F,Yes,Life-threatening,Recovered,Physician,Kolhapur
+AE-26671,2025-12-09,Kymzora,Type 2 diabetes,Injection site reaction,61-75,M,No,,Recovered,Physician,Nashik
+AE-26672,2026-09-03,Velunex,Hypertension,Vomitting,31-45,F,No,,Unknown,Patient,Pune
+AE-26673,2026-05-13,Tesorin,Allergic rhinitis,Dyspepsia,Unknown,F,No,,Recovered,Nurse,Other
+AE-26674,2025-12-16,Felbrona,Respiratory tract infection,Abdominal pain,18-30,F,No,,Recovering,Patient,Pune
+AE-26675,2025-12-27,Corathin,Hypercholesterolaemia,muscle breakdown,18-30,F,Yes,Hospitalisation,Recovering,Patient,Nashik
+AE-26676,2026-05-16,Velunex,Hypertension,Headache,18-30,F,No,,Recovering,Patient,Other
+AE-26677,2025-11-28,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-26678,2026-08-20,Lomarex,Osteoarthritis pain,Oedema,46-60,M,No,,Not recovered,Patient,Kolhapur
+AE-26679,2026-08-06,Felbrona,Respiratory tract infection,allergy,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26680,2026-10-07,Tesorin,Allergic rhinitis,head pain,18-30,F,No,,Recovered,Physician,Kolhapur
+AE-26681,2026-08-20,Felbrona,Respiratory tract infection,palpitations,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26682,2026-07-31,Corathin,Hypercholesterolaemia,Constipation,31-45,M,No,,Recovering,Physician,Other
+AE-26683,2025-11-20,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,46-60,M,Yes,Hospitalisation,Recovering,Physician,Belagavi
+AE-26684,2026-07-22,Corathin,Hypercholesterolaemia,raised liver enzymes,61-75,F,No,,Recovering,Patient,Nashik
+AE-26685,2026-10-16,Kymzora,Type 2 diabetes,Constipated,61-75,F,No,,Not recovered,Patient,Dharwad
+AE-26686,2026-09-04,Velunex,Hypertension,Tired,18-30,F,No,,Unknown,Physician,Nashik
+AE-26687,2026-01-15,Kymzora,Type 2 diabetes,Diarrhoea,31-45,F,No,,Recovered,Physician,Nashik
+AE-26688,2026-01-31,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26689,2025-12-30,Lomarex,Osteoarthritis pain,tummy ache,46-60,F,No,,Recovered,Physician,Pune
+AE-26690,2026-09-15,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,46-60,F,Yes,Medically important,Recovered,Physician,Belagavi
+AE-26691,2026-04-18,Corathin,Hypercholesterolaemia,Diarrhea,61-75,M,No,,Unknown,Nurse,Pune
+AE-26692,2026-06-19,Corathin,Hypercholesterolaemia,Myalgia,18-30,M,No,,Recovering,Pharmacist,Other
+AE-26693,2026-09-18,Dapralin,Type 2 diabetes,Edema,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-26694,2026-07-03,Lomarex,Osteoarthritis pain,Rash,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26695,2026-04-04,Felbrona,Respiratory tract infection,Arthralgia,61-75,F,No,,Recovered,Physician,Nashik
+AE-26696,2026-07-25,Velunex,Hypertension,Flushing,31-45,F,No,,Recovered,Patient,Kolhapur
+AE-26697,2026-08-13,Dapralin,Type 2 diabetes,rash,46-60,F,No,,Recovering,Physician,Other
+AE-26698,2025-12-27,Dapralin,Type 2 diabetes,light headed,61-75,F,No,,Unknown,Physician,Pune
+AE-26699,2026-05-09,Felbrona,Respiratory tract infection,Taste disturbance,31-45,F,No,,Recovered,Physician,Pune
+AE-26700,2026-06-05,Felbrona,Respiratory tract infection,Nausea ,31-45,F,No,,Recovered,Physician,Other
+AE-26701,2025-11-18,Lomarex,Osteoarthritis pain,rash,31-45,F,No,,Recovering,Physician,Nashik
+AE-26702,2026-09-17,Corathin,Hypercholesterolaemia,low sugar,75+,F,No,,Recovered,Patient,Other
+AE-26703,2026-08-15,Felbrona,Respiratory tract infection,diarrhoea,61-75,M,No,,Recovering,Nurse,Dharwad
+AE-26704,2026-03-07,Dapralin,Type 2 diabetes,weight gain,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-26705,2026-04-29,Tesorin,Allergic rhinitis,face went red,61-75,F,No,,Unknown,Pharmacist,Dharwad
+AE-26706,2026-01-17,Kymzora,Type 2 diabetes,heartburn,46-60,F,No,,Not recovered,Physician,Belagavi
+AE-26707,2025-12-29,Corathin,Hypercholesterolaemia,Dry mouth,18-30,F,No,,Recovered,Pharmacist,Nashik
+AE-26708,2025-11-17,Kymzora,Type 2 diabetes,Decreased appetite,46-60,F,No,,Unknown,Physician,Kolhapur
+AE-26709,2026-10-21,Felbrona,Respiratory tract infection,Urticaria,46-60,F,No,,Recovering,Pharmacist,Kolhapur
+AE-26710,2026-08-25,Velunex,Hypertension,Fatigue,61-75,M,No,,Not recovered,Physician,Pune
+AE-26711,2026-04-02,Tesorin,Allergic rhinitis,weakness,46-60,M,No,,Recovering,Physician,Nashik
+AE-26712,2026-06-12,Dapralin,Type 2 diabetes,Weight increased,61-75,F,No,,Recovering,Physician,Pune
+AE-26713,2026-04-18,Kymzora,Type 2 diabetes,Hypersensitivity,46-60,M,No,,Recovering,Physician,Pune
+AE-26714,2026-06-21,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,46-60,F,Yes,Hospitalisation,Recovering,Nurse,Pune
+AE-26715,2026-03-11,Kymzora,Type 2 diabetes,loss of appetite,31-45,M,No,,Recovering,Physician,Kolhapur
+AE-26716,2026-05-15,Felbrona,Respiratory tract infection,queasy,61-75,F,Yes,Hospitalisation,Recovered,Nurse,Other
+AE-26717,2026-06-28,Felbrona,Respiratory tract infection,threw up,46-60,Unknown,No,,Unknown,Physician,Other
+AE-26718,2026-04-02,Tesorin,Allergic rhinitis,Tired,18-30,F,Yes,Life-threatening,Recovering,Physician,Pune
+AE-26719,2025-11-22,Lomarex,Osteoarthritis pain,Nausea,46-60,F,No,,Recovered,Patient,Pune
+AE-26720,2026-09-28,Lomarex,Osteoarthritis pain,Rash,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-26721,2026-06-04,Kymzora,Type 2 diabetes,Constipation,75+,F,No,,Recovered,Physician,Other
+AE-26722,2026-08-07,Felbrona,Respiratory tract infection,loose motions,61-75,F,No,,Not recovered,Nurse,Nashik
+AE-26723,2026-05-22,Felbrona,Respiratory tract infection,itchy bumps,18-30,M,No,,Not recovered,Pharmacist,Pune
+AE-26724,2026-04-29,Kymzora,Type 2 diabetes,PANCREATITIS,31-45,F,Yes,Medically important,Recovered,Patient,Other
+AE-26725,2026-01-18,Kymzora,Type 2 diabetes,Diarrhoea,31-45,F,Yes,Hospitalisation,Recovering,Pharmacist,Pune
+AE-26726,2026-08-24,Velunex,Hypertension,face went red,31-45,F,No,,Unknown,Patient,Belagavi
+AE-26727,2026-10-16,Kymzora,Type 2 diabetes,Pancreatitis,31-45,F,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-26728,2026-07-11,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,Unknown,F,Yes,Life-threatening,Recovered,Pharmacist,Kolhapur
+AE-26729,2026-10-04,Lomarex,Osteoarthritis pain,queasy,46-60,F,No,,Recovering,Patient,Kolhapur
+AE-26730,2026-05-31,Corathin,Hypercholesterolaemia,Constipated,31-45,F,No,,Recovered,Nurse,Pune
+AE-26731,2026-06-30,Kymzora,Type 2 diabetes,Vomiting,Unknown,F,No,,Unknown,Pharmacist,Pune
+AE-26732,2026-06-18,Felbrona,Respiratory tract infection,Tired,46-60,M,No,,Recovering,Physician,Belagavi
+AE-26733,2026-05-11,Ostiva,Depression,Insomnia,31-45,F,No,,Recovered,Patient,Pune
+AE-26734,2026-01-14,Dapralin,Type 2 diabetes,light headed,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-26735,2026-02-04,Velunex,Hypertension,Dizzy,31-45,M,No,,Recovering,Physician,Kolhapur
+AE-26736,2026-08-12,Felbrona,Respiratory tract infection,Taste disturbance,18-30,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26737,2026-10-19,Kymzora,Type 2 diabetes,Pancreatitis,61-75,F,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-26738,2026-10-16,Velunex,Hypertension,Peripheral edema,31-45,F,No,,Not recovered,Patient,Nashik
+AE-26739,2026-07-08,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,F,No,,Unknown,Physician,Kolhapur
+AE-26740,2026-01-10,Velunex,Hypertension,fainted,31-45,F,Yes,Medically important,Fatal,Patient,Pune
+AE-26741,2026-06-30,Corathin,Hypercholesterolaemia,Myalgia,Unknown,M,No,,Recovering,Pharmacist,Pune
+AE-26742,2026-05-28,Corathin,Hypercholesterolaemia,muscle pain,18-30,M,No,,Recovering,Physician,Belagavi
+AE-26743,2026-09-06,Kymzora,Type 2 diabetes,gained weight,75+,M,Yes,Life-threatening,Recovering,Patient,Pune
+AE-26744,2025-11-23,Tesorin,Allergic rhinitis,Fatigue,46-60,M,No,,Unknown,Physician,Pune
+AE-26745,2026-03-19,Dapralin,Type 2 diabetes,Anaphylactic reaction,46-60,M,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-26746,2026-08-13,Ostiva,Depression,Insomnia,46-60,M,No,,Unknown,Physician,Pune
+AE-26747,2026-06-03,Felbrona,Respiratory tract infection,tummy ache,46-60,Unknown,No,,Recovered,Physician,Pune
+AE-26748,2025-12-30,Corathin,Hypercholesterolaemia,muscle breakdown,18-30,M,Yes,Hospitalisation,Recovered,Pharmacist,Dharwad
+AE-26749,2026-01-03,Kymzora,Type 2 diabetes,Hypoglycemia,61-75,M,Yes,Life-threatening,Recovering,Pharmacist,Other
+AE-26750,2026-07-19,Kymzora,Type 2 diabetes,vomiting,46-60,F,No,,Recovered,Patient,Kolhapur
+AE-26751,2025-12-27,Ostiva,Depression,Head ache,61-75,F,No,,Recovered,Nurse,Other
+AE-26752,2026-01-23,Lomarex,Osteoarthritis pain,Fatigue,61-75,F,No,,Recovered,Pharmacist,Dharwad
+AE-26753,2026-07-12,Dapralin,Type 2 diabetes,Nausea,31-45,F,No,,Recovering,Physician,Pune
+AE-26754,2026-10-05,Velunex,Hypertension,loss of consciousness,46-60,F,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-26755,2026-09-12,Dapralin,Type 2 diabetes,Hypoglycaemia,31-45,M,No,,Recovering,Physician,Nashik
+AE-26756,2026-01-17,Dapralin,Type 2 diabetes,sugar dropped,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-26757,2026-08-22,Corathin,Hypercholesterolaemia,Headache,31-45,M,No,,Recovered,Pharmacist,Belagavi
+AE-26758,2026-10-03,Felbrona,Respiratory tract infection,fatigue,31-45,F,No,,Recovering,Patient,Other
+AE-26759,2026-05-09,Corathin,Hypercholesterolaemia,Constipation,46-60,M,No,,Recovered,Nurse,Belagavi
+AE-26760,2026-01-04,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26761,2026-05-12,Lomarex,Osteoarthritis pain,Dyspepsia,46-60,M,No,,Recovering,Patient,Pune
+AE-26762,2026-01-18,Kymzora,Type 2 diabetes,injection site pain,46-60,M,No,,Recovering,Patient,Other
+AE-26763,2026-02-27,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,46-60,M,No,,Recovered,Patient,Pune
+AE-26764,2026-08-08,Kymzora,Type 2 diabetes,sugar dropped,46-60,F,No,,Recovered,Physician,Dharwad
+AE-26765,2026-07-28,Ostiva,Depression,low sodium,31-45,F,No,,Not recovered,Patient,Pune
+AE-26766,2026-01-30,Ostiva,Depression,constipation,75+,M,No,,Recovered,Physician,Pune
+AE-26767,2026-01-12,Velunex,Hypertension,low BP,18-30,F,No,,Unknown,Physician,Pune
+AE-26768,2026-07-01,Tesorin,Allergic rhinitis,head pain,61-75,F,Yes,Hospitalisation,Unknown,Patient,Other
+AE-26769,2025-12-07,Kymzora,Type 2 diabetes,Hypoglycaemia,61-75,M,No,,Unknown,Patient,Pune
+AE-26770,2026-02-23,Ostiva,Depression,felt like vomiting,Unknown,F,No,,Recovering,Patient,Pune
+AE-26771,2026-01-29,Lomarex,Osteoarthritis pain,Hypertension,31-45,M,No,,Unknown,Physician,Dharwad
+AE-26772,2026-06-23,Tesorin,Allergic rhinitis,Headache,61-75,F,No,,Recovered,Pharmacist,Belagavi
+AE-26773,2026-07-31,Ostiva,Depression,Sexual dysfunction,18-30,M,No,,Recovering,Patient,Belagavi
+AE-26774,2026-08-30,Tesorin,Allergic rhinitis,drowsiness,61-75,F,No,,Recovered,Pharmacist,Kolhapur
+AE-26775,2026-09-06,Ostiva,Depression,Insomnia,61-75,F,No,,Recovered,Patient,Dharwad
+AE-26776,2026-08-20,Lomarex,Osteoarthritis pain,Abdominal pain,18-30,F,No,,Unknown,Pharmacist,Dharwad
+AE-26777,2025-12-19,Corathin,Hypercholesterolaemia,Constipation,18-30,M,No,,Recovered,Physician,Other
+AE-26778,2026-04-13,Corathin,Hypercholesterolaemia,Head ache,46-60,F,No,,Recovered,Patient,Pune
+AE-26779,2026-10-06,Tesorin,Allergic rhinitis,pruritus,46-60,M,No,,Recovering,Patient,Other
+AE-26780,2026-03-19,Kymzora,Type 2 diabetes,Fatigue,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26781,2025-11-14,Tesorin,Allergic rhinitis,pancreatitis,61-75,F,Yes,Hospitalisation,Recovered,Physician,Other
+AE-26782,2026-10-07,Corathin,Hypercholesterolaemia,Hypotension,61-75,M,No,,Recovered,Pharmacist,Nashik
+AE-26783,2026-01-17,Velunex,Hypertension,Hypotension,46-60,M,No,,Recovered,Physician,Pune
+AE-26784,2026-07-18,Kymzora,Type 2 diabetes,Abdominal pain,31-45,M,No,,Not recovered,Patient,Pune
+AE-26785,2026-10-18,Corathin,Hypercholesterolaemia,raised liver enzymes,31-45,F,No,,Recovered,Physician,Pune
+AE-26786,2026-06-20,Velunex,Hypertension,giddiness,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-26787,2026-09-24,Velunex,Hypertension,fatigue,61-75,M,No,,Recovering,Patient,Kolhapur
+AE-26788,2026-10-13,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,No,,Not recovered,Patient,Pune
+AE-26789,2026-09-24,Corathin,Hypercholesterolaemia,Nausea,61-75,M,No,,Recovered,Physician,Other
+AE-26790,2026-05-06,Corathin,Hypercholesterolaemia,Constipated,46-60,M,No,,Recovering,Patient,Kolhapur
+AE-26791,2026-09-15,Kymzora,Type 2 diabetes,Hyponatraemia,46-60,F,No,,Recovering,Patient,Pune
+AE-26792,2026-10-16,Ostiva,Depression,sleepy,31-45,F,No,,Unknown,Pharmacist,Dharwad
+AE-26793,2026-05-08,Tesorin,Allergic rhinitis,Somnolence,46-60,M,No,,Not recovered,Nurse,Pune
+AE-26794,2026-10-14,Lomarex,Osteoarthritis pain,GI bleed,75+,F,Yes,Hospitalisation,Recovering,Physician,Belagavi
+AE-26795,2026-05-31,Felbrona,Respiratory tract infection,nausea,46-60,F,Yes,Hospitalisation,Recovered,Pharmacist,Nashik
+AE-26796,2025-12-15,Kymzora,Type 2 diabetes,nausea,18-30,Unknown,No,,Recovered,Physician,Kolhapur
+AE-26797,2026-03-06,Kymzora,Type 2 diabetes,Injection Site Reaction,75+,F,No,,Unknown,Patient,Pune
+AE-26798,2025-11-30,Ostiva,Depression,reduced libido,75+,M,No,,Recovered,Pharmacist,Nashik
+AE-26799,2026-06-18,Velunex,Hypertension,Headache,75+,M,No,,Recovering,Pharmacist,Belagavi
+AE-26800,2026-10-01,Lomarex,Osteoarthritis pain,sugar dropped,61-75,M,No,,Recovering,Patient,Nashik
+AE-26801,2026-04-26,Velunex,Hypertension,Flushing,46-60,M,No,,Recovered,Physician,Nashik
+AE-26802,2026-09-17,Felbrona,Respiratory tract infection,rash,31-45,F,No,,Recovered,Pharmacist,Dharwad
+AE-26803,2025-12-15,Velunex,Hypertension,Dizziness,75+,F,No,,Unknown,Pharmacist,Nashik
+AE-26804,2026-01-04,Felbrona,Respiratory tract infection,Diarrhoea,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-26805,2026-04-28,Lomarex,Osteoarthritis pain,Oedema,31-45,F,No,,Unknown,Pharmacist,Nashik
+AE-26806,2025-12-05,Velunex,Hypertension,swollen feet,46-60,F,No,,Recovered,Patient,Pune
+AE-26807,2026-07-31,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,75+,F,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-26808,2026-02-18,Corathin,Hypercholesterolaemia,Pruritus,75+,F,No,,Recovering,Nurse,Belagavi
+AE-26809,2026-01-26,Corathin,Hypercholesterolaemia,Myalgia,31-45,F,No,,Recovered,Pharmacist,Nashik
+AE-26810,2026-06-15,Velunex,Hypertension,low BP,18-30,F,No,,Recovered,Physician,Pune
+AE-26811,2026-04-09,Kymzora,Type 2 diabetes,Injection Site Reaction,18-30,M,No,,Recovering,Patient,Belagavi
+AE-26812,2026-05-28,Velunex,Hypertension,rash,46-60,F,No,,Not recovered,Patient,Belagavi
+AE-26813,2026-05-25,Velunex,Hypertension,Fatigue,31-45,F,No,,Unknown,Physician,Nashik
+AE-26814,2026-10-06,Felbrona,Respiratory tract infection,allergy,18-30,F,No,,Recovered,Nurse,Pune
+AE-26815,2026-06-07,Velunex,Hypertension,fatigue,75+,F,No,,Recovering,Pharmacist,Pune
+AE-26816,2026-02-07,Lomarex,Osteoarthritis pain,tummy ache,46-60,F,No,,Unknown,Pharmacist,Pune
+AE-26817,2026-10-31,Felbrona,Respiratory tract infection,bad taste in mouth,18-30,F,No,,Recovered,Physician,Kolhapur
+AE-26818,2026-08-07,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,Unknown,No,,Recovered,Physician,Belagavi
+AE-26819,2026-03-01,Felbrona,Respiratory tract infection,tummy ache,46-60,F,No,,Recovered,Patient,Pune
+AE-26820,2026-02-06,Felbrona,Respiratory tract infection,Abdominal pain,61-75,M,No,,Recovered,Physician,Dharwad
+AE-26821,2026-01-02,Tesorin,Allergic rhinitis,Taste disturbance,18-30,F,No,,Recovering,Nurse,Other
+AE-26822,2026-02-15,Velunex,Hypertension,light headed,Unknown,F,No,,Recovering,Physician,Belagavi
+AE-26823,2026-05-16,Ostiva,Depression,Somnolence,18-30,Unknown,No,,Recovered,Physician,Belagavi
+AE-26824,2026-04-07,Kymzora,Type 2 diabetes,Nausea,18-30,F,No,,Unknown,Physician,Other
+AE-26825,2026-05-23,Lomarex,Osteoarthritis pain,Nausea,31-45,M,No,,Recovered,Physician,Pune
+AE-26826,2026-10-30,Kymzora,Type 2 diabetes,Decreased Appetite,Unknown,M,No,,Recovered,Patient,Nashik
+AE-26827,2026-09-27,Velunex,Hypertension,Hypotension,31-45,F,No,,Recovering,Patient,Pune
+AE-26828,2026-03-02,Kymzora,Type 2 diabetes,loose motions,31-45,M,No,,Not recovered,Pharmacist,Pune
+AE-26829,2026-10-11,Lomarex,Osteoarthritis pain,acidity,75+,F,Yes,Medically important,Recovering,Physician,Belagavi
+AE-26830,2026-07-08,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Unknown,Physician,Kolhapur
+AE-26831,2026-09-16,Kymzora,Type 2 diabetes,vomiting,61-75,F,No,,Recovering,Pharmacist,Dharwad
+AE-26832,2025-11-17,Velunex,Hypertension,Peripheral edema,46-60,M,No,,Recovering,Nurse,Kolhapur
+AE-26833,2025-11-11,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,31-45,F,Yes,Hospitalisation,Recovered,Pharmacist,Nashik
+AE-26834,2026-05-14,Felbrona,Respiratory tract infection,Acute pancreatitis,31-45,M,Yes,Hospitalisation,Recovering,Patient,Dharwad
+AE-26835,2025-12-19,Dapralin,Type 2 diabetes,Rash,75+,F,No,,Recovered,Patient,Other
+AE-26836,2026-06-10,Ostiva,Depression,sleepy,Unknown,F,No,,Recovering,Physician,Nashik
+AE-26837,2026-03-13,Lomarex,Osteoarthritis pain,Abdominal pain,75+,F,No,,Recovered,Patient,Pune
+AE-26838,2026-03-05,Tesorin,Allergic rhinitis,Hypoglycemia,46-60,M,No,,Not recovered,Pharmacist,Dharwad
+AE-26839,2026-03-10,Felbrona,Respiratory tract infection,loss of appetite,75+,M,No,,Recovered,Pharmacist,Other
+AE-26840,2026-05-03,Lomarex,Osteoarthritis pain,NAUSEA,31-45,F,No,,Recovered,Pharmacist,Belagavi
+AE-26841,2026-06-25,Felbrona,Respiratory tract infection,Hypersensitivity,61-75,F,No,,Recovered,Patient,Nashik
+AE-26842,2026-10-15,Felbrona,Respiratory tract infection,sugar dropped,Unknown,M,No,,Recovered,Physician,Pune
+AE-26843,2026-05-24,Corathin,Hypercholesterolaemia,Constipation,31-45,F,No,,Recovered,Pharmacist,Other
+AE-26844,2025-11-06,Ostiva,Depression,Sexual dysfunction,61-75,M,No,,Recovering,Pharmacist,Kolhapur
+AE-26845,2026-03-06,Velunex,Hypertension,dizziness,31-45,F,No,,Recovered,Physician,Pune
+AE-26846,2026-10-15,Velunex,Hypertension,weakness,18-30,F,No,,Recovered,Patient,Other
+AE-26847,2026-09-02,Lomarex,Osteoarthritis pain,Dyspepsia,31-45,M,No,,Recovering,Patient,Pune
+AE-26848,2025-12-09,Kymzora,Type 2 diabetes,sugar dropped,61-75,F,No,,Unknown,Physician,Belagavi
+AE-26849,2026-02-25,Tesorin,Allergic rhinitis,Fatigue,46-60,M,No,,Unknown,Patient,Pune
+AE-26850,2026-09-20,Velunex,Hypertension,Dizzy,46-60,F,No,,Recovered,Physician,Pune
+AE-26851,2026-05-11,Kymzora,Type 2 diabetes,low sugar,31-45,M,No,,Recovering,Physician,Nashik
+AE-26852,2026-02-20,Kymzora,Type 2 diabetes,loose motions,18-30,F,No,,Recovered,Physician,Pune
+AE-26853,2026-07-11,Ostiva,Depression,Nausea,46-60,M,No,,Recovering,Pharmacist,Belagavi
+AE-26854,2025-11-03,Corathin,Hypercholesterolaemia,Arthralgia,46-60,M,No,,Recovered,Physician,Other
+AE-26855,2026-04-29,Kymzora,Type 2 diabetes,Hypoglycaemia,31-45,M,No,,Unknown,Pharmacist,Nashik
+AE-26856,2026-07-10,Ostiva,Depression,felt like vomiting,61-75,F,No,,Unknown,Patient,Pune
+AE-26857,2026-06-12,Felbrona,Respiratory tract infection,Rash,31-45,F,No,,Recovered,Physician,Pune
+AE-26858,2026-08-02,Dapralin,Type 2 diabetes,Weight increased,46-60,M,No,,Recovered,Pharmacist,Dharwad
+AE-26859,2026-01-04,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,M,No,,Recovered,Patient,Kolhapur
+AE-26860,2026-04-20,Dapralin,Type 2 diabetes,Weight increased,31-45,M,No,,Recovered,Physician,Pune
+AE-26861,2026-07-12,Felbrona,Respiratory tract infection,skin rash,46-60,M,No,,Not recovered,Patient,Pune
+AE-26862,2026-10-30,Felbrona,Respiratory tract infection,queasy,46-60,Unknown,No,,Recovered,Pharmacist,Other
+AE-26863,2026-07-16,Corathin,Hypercholesterolaemia,Constipated,61-75,F,No,,Unknown,Physician,Other
+AE-26864,2026-07-07,Kymzora,Type 2 diabetes,Constipation,75+,M,No,,Recovered,Physician,Dharwad
+AE-26865,2026-06-21,Dapralin,Type 2 diabetes,Rash,Unknown,F,No,,Recovered,Physician,Kolhapur
+AE-26866,2026-05-05,Felbrona,Respiratory tract infection,Urticaria,18-30,M,No,,Recovered,Nurse,Kolhapur
+AE-26867,2026-01-20,Corathin,Hypercholesterolaemia,muscle aches,31-45,M,No,,Recovered,Patient,Pune
+AE-26868,2026-06-12,Tesorin,Allergic rhinitis,dry mouth,18-30,M,No,,Recovered,Pharmacist,Pune
+AE-26869,2025-12-06,Dapralin,Type 2 diabetes,rash,61-75,M,No,,Recovering,Physician,Nashik
+AE-26870,2025-12-31,Kymzora,Type 2 diabetes,Hypoglycaemia,Unknown,M,No,,Recovering,Patient,Kolhapur
+AE-26871,2026-04-06,Tesorin,Allergic rhinitis,Fatigue,31-45,M,No,,Recovered,Patient,Pune
+AE-26872,2026-09-18,Velunex,Hypertension,palpitations,61-75,F,No,,Recovered,Physician,Pune
+AE-26873,2025-12-08,Tesorin,Allergic rhinitis,Somnolence,61-75,F,No,,Recovered,Physician,Other
+AE-26874,2026-05-29,Ostiva,Depression,sexual problems,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26875,2025-11-28,Velunex,Hypertension,tiredness,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26876,2026-07-30,Felbrona,Respiratory tract infection,stomach pain,31-45,M,No,,Recovering,Patient,Pune
+AE-26877,2026-03-07,Tesorin,Allergic rhinitis,Headache,46-60,F,No,,Recovering,Physician,Pune
+AE-26878,2026-06-07,Velunex,Hypertension,Arthralgia,31-45,F,No,,Unknown,Nurse,Pune
+AE-26879,2026-08-20,Corathin,Hypercholesterolaemia,Arthralgia,31-45,M,No,,Recovered,Nurse,Other
+AE-26880,2025-11-25,Velunex,Hypertension,Hypotension,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-26881,2026-08-22,Dapralin,Type 2 diabetes,Nausea,75+,F,No,,Recovered,Pharmacist,Pune
+AE-26882,2025-12-20,Ostiva,Depression,drowsiness,75+,F,No,,Recovered,Physician,Other
+AE-26883,2026-04-22,Velunex,Hypertension,Dizziness,31-45,F,No,,Not recovered,Pharmacist,Other
+AE-26884,2026-05-02,Felbrona,Respiratory tract infection,bad taste in mouth,46-60,M,No,,Recovering,Physician,Dharwad
+AE-26885,2026-09-12,Velunex,Hypertension,Syncope,31-45,F,Yes,Medically important,Not recovered,Physician,Pune
+AE-26886,2026-09-13,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,31-45,M,No,,Not recovered,Physician,Pune
+AE-26887,2026-06-15,Lomarex,Osteoarthritis pain,Nausea ,46-60,M,No,,Recovered,Physician,Pune
+AE-26888,2026-02-09,Felbrona,Respiratory tract infection,tummy ache,61-75,M,No,,Recovering,Nurse,Other
+AE-26889,2026-08-26,Velunex,Hypertension,dizziness,Unknown,M,No,,Recovered,Patient,Other
+AE-26890,2025-11-27,Velunex,Hypertension,Peripheral oedema,31-45,F,No,,Recovering,Pharmacist,Belagavi
+AE-26891,2026-01-14,Lomarex,Osteoarthritis pain,fluid retention,61-75,F,No,,Recovered,Patient,Belagavi
+AE-26892,2026-10-19,Dapralin,Type 2 diabetes,queasy,18-30,M,No,,Not recovered,Physician,Other
+AE-26893,2026-10-01,Felbrona,Respiratory tract infection,Urticaria,46-60,M,No,,Recovered,Physician,Other
+AE-26894,2026-05-14,Velunex,Hypertension,ankle swelling,75+,M,No,,Recovering,Pharmacist,Pune
+AE-26895,2026-10-02,Kymzora,Type 2 diabetes,Diarrhoea,18-30,M,No,,Recovering,Nurse,Nashik
+AE-26896,2025-12-27,Kymzora,Type 2 diabetes,indigestion,61-75,F,No,,Recovered,Physician,Pune
+AE-26897,2025-12-12,Ostiva,Depression,sleepy,61-75,M,No,,Recovering,Physician,Other
+AE-26898,2026-08-27,Kymzora,Type 2 diabetes,acidity,31-45,F,No,,Recovered,Patient,Belagavi
+AE-26899,2026-02-05,Ostiva,Depression,headache,46-60,F,No,,Recovered,Nurse,Kolhapur
+AE-26900,2025-12-02,Kymzora,Type 2 diabetes,Decreased Appetite,61-75,F,No,,Recovered,Physician,Dharwad
+AE-26901,2026-01-06,Kymzora,Type 2 diabetes,constipation,31-45,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26902,2026-08-12,Ostiva,Depression,giddiness,Unknown,F,No,,Recovering,Nurse,Pune
+AE-26903,2026-03-17,Felbrona,Respiratory tract infection,Hypersensitivity,18-30,F,No,,Recovering,Pharmacist,Dharwad
+AE-26904,2026-10-06,Corathin,Hypercholesterolaemia,HEADACHE,61-75,F,No,,Recovered,Physician,Pune
+AE-26905,2026-03-25,Dapralin,Type 2 diabetes,Dizziness,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-26906,2026-04-30,Dapralin,Type 2 diabetes,Hypotension,46-60,F,No,,Not recovered,Patient,Pune
+AE-26907,2026-05-01,Velunex,Hypertension,Fatigue,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-26908,2025-12-09,Corathin,Hypercholesterolaemia,Arthralgia,61-75,M,No,,Unknown,Pharmacist,Kolhapur
+AE-26909,2026-10-25,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,46-60,Unknown,Yes,Life-threatening,Unknown,Patient,Pune
+AE-26910,2026-08-01,Kymzora,Type 2 diabetes,Vomitting,61-75,F,No,,Recovered,Patient,Dharwad
+AE-26911,2026-04-24,Felbrona,Respiratory tract infection,abd pain,Unknown,F,No,,Recovering,Pharmacist,Nashik
+AE-26912,2026-09-28,Ostiva,Depression,could not sleep,31-45,F,No,,Recovered,Physician,Pune
+AE-26913,2026-02-26,Lomarex,Osteoarthritis pain,blood in stool,46-60,F,Yes,Hospitalisation,Unknown,Pharmacist,Nashik
+AE-26914,2026-04-28,Lomarex,Osteoarthritis pain,Rash,75+,M,No,,Recovering,Nurse,Nashik
+AE-26915,2026-02-18,Felbrona,Respiratory tract infection,Abdominal pain,46-60,F,No,,Recovering,Pharmacist,Kolhapur
+AE-26916,2026-02-21,Dapralin,Type 2 diabetes,diarrhoea,31-45,M,No,,Unknown,Physician,Other
+AE-26917,2026-06-12,Kymzora,Type 2 diabetes,Diarrhoea,46-60,M,No,,Recovered,Patient,Belagavi
+AE-26918,2026-04-30,Lomarex,Osteoarthritis pain,Abdominal pain,61-75,M,No,,Recovering,Pharmacist,Pune
+AE-26919,2026-10-15,Kymzora,Type 2 diabetes,hypoglycaemia,46-60,M,Yes,Medically important,Recovered,Patient,Belagavi
+AE-26920,2026-09-24,Lomarex,Osteoarthritis pain,Constipation,31-45,F,No,,Recovered,Patient,Kolhapur
+AE-26921,2026-05-26,Velunex,Hypertension,Headache,31-45,M,No,,Unknown,Patient,Pune
+AE-26922,2026-01-17,Felbrona,Respiratory tract infection,Hypersensitivity,61-75,F,No,,Recovering,Pharmacist,Nashik
+AE-26923,2026-10-10,Tesorin,Allergic rhinitis,sleepy,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-26924,2025-12-28,Kymzora,Type 2 diabetes,face went red,61-75,M,No,,Recovering,Physician,Other
+AE-26925,2026-02-03,Corathin,Hypercholesterolaemia,Rhabdomyolysis,61-75,F,Yes,Life-threatening,Recovered,Patient,Kolhapur
+AE-26926,2026-02-22,Dapralin,Type 2 diabetes,Nausea ,46-60,F,Yes,Medically important,Recovering,Nurse,Belagavi
+AE-26927,2026-07-31,Velunex,Hypertension,light headed,61-75,F,No,,Not recovered,Physician,Pune
+AE-26928,2026-10-16,Velunex,Hypertension,Flushing,75+,M,No,,Recovered,Nurse,Kolhapur
+AE-26929,2026-09-13,Velunex,Hypertension,Fatigue,61-75,M,Yes,Medically important,Recovered,Nurse,Nashik
+AE-26930,2026-06-28,Felbrona,Respiratory tract infection,skin rash,18-30,M,No,,Recovering,Physician,Pune
+AE-26931,2026-02-14,Velunex,Hypertension,Hypotension,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-26932,2026-02-15,Ostiva,Depression,Somnolence,46-60,F,No,,Unknown,Patient,Nashik
+AE-26933,2025-11-11,Ostiva,Depression,Insomnia,61-75,M,No,,Recovered,Pharmacist,Other
+AE-26934,2025-12-28,Velunex,Hypertension,Peripheral oedema,61-75,F,No,,Recovering,Pharmacist,Other
+AE-26935,2026-02-09,Dapralin,Type 2 diabetes,Hypoglycaemia,46-60,F,No,,Recovering,Nurse,Other
+AE-26936,2026-04-20,Kymzora,Type 2 diabetes,constipation,31-45,M,No,,Unknown,Pharmacist,Dharwad
+AE-26937,2026-08-21,Kymzora,Type 2 diabetes,Hypoglycemia,31-45,F,No,,Recovering,Patient,Dharwad
+AE-26938,2026-04-07,Tesorin,Allergic rhinitis,Head ache,46-60,M,No,,Not recovered,Pharmacist,Pune
+AE-26939,2026-01-03,Kymzora,Type 2 diabetes,Headache,61-75,F,No,,Not recovered,Patient,Belagavi
+AE-26940,2026-09-08,Kymzora,Type 2 diabetes,loss of appetite,46-60,F,No,,Recovered,Nurse,Pune
+AE-26941,2026-06-14,Lomarex,Osteoarthritis pain,muscle pain,61-75,F,No,,Recovering,Physician,Belagavi
+AE-26942,2025-12-05,Velunex,Hypertension,Fatigue,18-30,F,No,,Unknown,Patient,Nashik
+AE-26943,2026-02-07,Ostiva,Depression,Headache,31-45,F,No,,Recovering,Patient,Pune
+AE-26944,2026-07-08,Kymzora,Type 2 diabetes,vomiting,46-60,F,No,,Recovered,Physician,Pune
+AE-26945,2026-06-24,Kymzora,Type 2 diabetes,Hypoglycaemia,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-26946,2026-09-01,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,31-45,F,Yes,Hospitalisation,Recovering,Nurse,Other
+AE-26947,2026-06-18,Corathin,Hypercholesterolaemia,muscle aches,61-75,F,No,,Recovered,Pharmacist,Other
+AE-26948,2026-08-01,Ostiva,Depression,Somnolence ,46-60,F,No,,Recovering,Physician,Belagavi
+AE-26949,2026-02-14,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,61-75,M,Yes,Medically important,Recovering,Pharmacist,Belagavi
+AE-26950,2026-03-17,Dapralin,Type 2 diabetes,gained weight,61-75,F,No,,Not recovered,Pharmacist,Pune
+AE-26951,2026-04-30,Tesorin,Allergic rhinitis,mouth dryness,18-30,F,No,,Recovered,Physician,Belagavi
+AE-26952,2026-03-04,Velunex,Hypertension,ankle swelling,46-60,F,No,,Recovering,Physician,Pune
+AE-26953,2026-06-05,Lomarex,Osteoarthritis pain,tummy ache,75+,F,Yes,Hospitalisation,Recovering,Physician,Other
+AE-26954,2026-05-06,Velunex,Hypertension,Flushing,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-26955,2025-12-19,Kymzora,Type 2 diabetes,diarrhoea,Unknown,F,No,,Recovered,Physician,Pune
+AE-26956,2026-03-21,Corathin,Hypercholesterolaemia,queasy,46-60,F,No,,Recovering,Pharmacist,Nashik
+AE-26957,2026-08-13,Corathin,Hypercholesterolaemia,Headache,61-75,M,No,,Recovering,Nurse,Belagavi
+AE-26958,2025-11-20,Ostiva,Depression,Hyponatremia,61-75,F,No,,Recovering,Patient,Other
+AE-26959,2026-07-31,Dapralin,Type 2 diabetes,dizziness,31-45,F,No,,Recovered,Physician,Dharwad
+AE-26960,2026-06-05,Velunex,Hypertension,Flushing,18-30,M,No,,Recovered,Pharmacist,Kolhapur
+AE-26961,2026-08-20,Ostiva,Depression,redness at injection site,46-60,F,No,,Recovered,Pharmacist,Other
+AE-26962,2026-08-13,Dapralin,Type 2 diabetes,Decreased appetite,61-75,F,No,,Recovered,Patient,Pune
+AE-26963,2026-06-06,Dapralin,Type 2 diabetes,hypoglycaemia,46-60,F,No,,Not recovered,Patient,Nashik
+AE-26964,2026-03-16,Velunex,Hypertension,Dizzy,61-75,F,No,,Unknown,Nurse,Dharwad
+AE-26965,2026-03-01,Corathin,Hypercholesterolaemia,rhabdomyolysis,61-75,F,Yes,Life-threatening,Recovered,Patient,Pune
+AE-26966,2026-03-28,Kymzora,Type 2 diabetes,Constipated,18-30,F,No,,Recovered,Patient,Dharwad
+AE-26967,2026-02-24,Kymzora,Type 2 diabetes,Nausea,61-75,M,No,,Unknown,Physician,Pune
+AE-26968,2026-03-19,Corathin,Hypercholesterolaemia,HEADACHE,31-45,M,Yes,Life-threatening,Recovering,Nurse,Pune
+AE-26969,2026-10-02,Dapralin,Type 2 diabetes,rash,61-75,F,No,,Unknown,Patient,Nashik
+AE-26970,2026-01-19,Felbrona,Respiratory tract infection,Urticaria,75+,M,No,,Recovered,Physician,Pune
+AE-26971,2026-08-27,Ostiva,Depression,Hyponatremia,Unknown,M,No,,Recovered,Patient,Pune
+AE-26972,2026-10-17,Velunex,Hypertension,face went red,31-45,F,No,,Not recovered,Nurse,Dharwad
+AE-26973,2026-05-05,Velunex,Hypertension,Hypotension,Unknown,F,No,,Not recovered,Physician,Nashik
+AE-26974,2026-09-03,Kymzora,Type 2 diabetes,Hypoglycaemia,31-45,F,No,,Recovered,Physician,Dharwad
+AE-26975,2026-01-06,Velunex,Hypertension,tiredness,46-60,M,No,,Unknown,Physician,Other
+AE-26976,2026-05-29,Velunex,Hypertension,low BP,46-60,F,Yes,Medically important,Not recovered,Patient,Dharwad
+AE-26977,2025-12-08,Felbrona,Respiratory tract infection,Nausea,61-75,F,No,,Recovered,Pharmacist,Belagavi
+AE-26978,2026-04-28,Corathin,Hypercholesterolaemia,Nausea,61-75,Unknown,No,,Recovered,Pharmacist,Nashik
+AE-26979,2026-09-13,Felbrona,Respiratory tract infection,Urticaria,61-75,F,No,,Recovered,Physician,Nashik
+AE-26980,2026-03-17,Ostiva,Depression,could not sleep,61-75,M,No,,Recovering,Patient,Belagavi
+AE-26981,2026-06-27,Dapralin,Type 2 diabetes,Dizziness,46-60,M,No,,Not recovered,Patient,Belagavi
+AE-26982,2026-05-16,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,18-30,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-26983,2026-05-08,Velunex,Hypertension,loss of consciousness,61-75,M,Yes,Medically important,Recovered,Physician,Other
+AE-26984,2026-01-19,Corathin,Hypercholesterolaemia,constipation,31-45,F,No,,Not recovered,Physician,Other
+AE-26985,2025-12-31,Corathin,Hypercholesterolaemia,Head ache,46-60,F,No,,Recovering,Patient,Pune
+AE-26986,2026-04-13,Tesorin,Allergic rhinitis,metallic taste,31-45,M,No,,Recovered,Pharmacist,Other
+AE-26987,2026-05-26,Lomarex,Osteoarthritis pain,Nausea,46-60,F,No,,Recovering,Pharmacist,Pune
+AE-26988,2025-12-19,Corathin,Hypercholesterolaemia,Arthralgia,46-60,M,No,,Unknown,Pharmacist,Other
+AE-26989,2026-08-16,Kymzora,Type 2 diabetes,Diarrhoea,46-60,M,No,,Unknown,Pharmacist,Belagavi
+AE-26990,2026-08-11,Tesorin,Allergic rhinitis,Somnolence ,46-60,F,No,,Recovered,Patient,Other
+AE-26991,2025-12-04,Felbrona,Respiratory tract infection,allergic reaction,18-30,F,No,,Recovering,Physician,Kolhapur
+AE-26992,2025-11-07,Ostiva,Depression,felt like vomiting,31-45,M,No,,Recovered,Physician,Belagavi
+AE-26993,2025-11-24,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,75+,F,No,,Recovered,Nurse,Nashik
+AE-26994,2026-09-05,Tesorin,Allergic rhinitis,headache,61-75,F,No,,Recovered,Physician,Pune
+AE-26995,2026-08-18,Corathin,Hypercholesterolaemia,head pain,46-60,F,No,,Not recovered,Patient,Pune
+AE-26996,2025-12-08,Kymzora,Type 2 diabetes,injection site pain,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-26997,2025-11-06,Felbrona,Respiratory tract infection,Abdominal pain,31-45,F,No,,Recovered,Patient,Kolhapur
+AE-26998,2025-11-13,Lomarex,Osteoarthritis pain,Nausea,61-75,M,No,,Recovering,Pharmacist,Kolhapur
+AE-26999,2026-09-27,Dapralin,Type 2 diabetes,Dizziness,18-30,M,No,,Recovering,Physician,Nashik
+AE-27000,2025-11-05,Velunex,Hypertension,blood pressure low,18-30,F,No,,Recovered,Nurse,Pune
+AE-27001,2025-12-07,Kymzora,Type 2 diabetes,Hypoglycaemia,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-27002,2026-08-03,Corathin,Hypercholesterolaemia,pruritus,61-75,F,No,,Recovered,Nurse,Kolhapur
+AE-27003,2025-12-01,Lomarex,Osteoarthritis pain,swelling,18-30,M,No,,Recovered,Physician,Belagavi
+AE-27004,2026-10-20,Lomarex,Osteoarthritis pain,Headache,46-60,M,No,,Recovered,Patient,Other
+AE-27005,2026-06-24,Dapralin,Type 2 diabetes,Dizziness,46-60,M,No,,Unknown,Pharmacist,Nashik
+AE-27006,2026-10-29,Felbrona,Respiratory tract infection,allergy,46-60,M,No,,Unknown,Pharmacist,Pune
+AE-27007,2025-11-13,Lomarex,Osteoarthritis pain,Rash,61-75,F,No,,Recovered,Patient,Nashik
+AE-27008,2026-07-14,Felbrona,Respiratory tract infection,Diarrhea,75+,M,No,,Recovered,Physician,Pune
+AE-27009,2025-12-25,Velunex,Hypertension,Head ache,46-60,F,No,,Unknown,Nurse,Pune
+AE-27010,2026-07-20,Velunex,Hypertension,muscle pain,31-45,F,Yes,Life-threatening,Recovered,Physician,Pune
+AE-27011,2025-11-28,Corathin,Hypercholesterolaemia,constipation,46-60,M,No,,Recovered,Nurse,Kolhapur
+AE-27012,2026-10-06,Velunex,Hypertension,fatigue,75+,M,No,,Recovered,Physician,Pune
+AE-27013,2025-12-20,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,46-60,M,Yes,Hospitalisation,Unknown,Nurse,Pune
+AE-27014,2026-10-14,Ostiva,Depression,Dry Mouth,31-45,F,No,,Recovering,Pharmacist,Pune
+AE-27015,2025-11-15,Corathin,Hypercholesterolaemia,Abdominal pain,Unknown,F,No,,Unknown,Patient,Pune
+AE-27016,2025-11-09,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,F,No,,Recovered,Patient,Pune
+AE-27017,2026-06-23,Velunex,Hypertension,Palpitations,46-60,F,No,,Recovered,Physician,Dharwad
+AE-27018,2026-08-05,Dapralin,Type 2 diabetes,raised liver enzymes,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27019,2026-01-21,Kymzora,Type 2 diabetes,diarrhoea,46-60,M,No,,Recovered,Pharmacist,Dharwad
+AE-27020,2026-07-04,Kymzora,Type 2 diabetes,Pancreatitis,61-75,M,Yes,Life-threatening,Recovered,Physician,Nashik
+AE-27021,2025-12-05,Ostiva,Depression,constipation,Unknown,M,No,,Recovered,Physician,Belagavi
+AE-27022,2026-10-20,Velunex,Hypertension,Peripheral oedema,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-27023,2026-03-04,Dapralin,Type 2 diabetes,hypoglycaemia,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-27024,2025-11-17,Kymzora,Type 2 diabetes,Nausea,61-75,F,No,,Recovered,Physician,Other
+AE-27025,2026-05-07,Lomarex,Osteoarthritis pain,Edema,46-60,F,No,,Recovered,Pharmacist,Other
+AE-27026,2026-10-12,Felbrona,Respiratory tract infection,Arthralgia,46-60,F,Yes,Hospitalisation,Unknown,Physician,Pune
+AE-27027,2026-07-20,Velunex,Hypertension,fatigue,61-75,F,No,,Recovering,Pharmacist,Belagavi
+AE-27028,2025-12-07,Lomarex,Osteoarthritis pain,Decreased Appetite,46-60,M,No,,Not recovered,Physician,Dharwad
+AE-27029,2025-11-10,Ostiva,Depression,Dizziness,18-30,M,No,,Recovering,Nurse,Belagavi
+AE-27030,2026-09-09,Lomarex,Osteoarthritis pain,stomach pain,46-60,M,No,,Recovered,Physician,Belagavi
+AE-27031,2026-09-15,Felbrona,Respiratory tract infection,Abdominal pain,18-30,M,No,,Unknown,Nurse,Dharwad
+AE-27032,2026-08-26,Kymzora,Type 2 diabetes,low sugar,31-45,M,No,,Recovering,Physician,Dharwad
+AE-27033,2026-04-14,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Recovered,Patient,Dharwad
+AE-27034,2025-12-04,Velunex,Hypertension,Peripheral oedema,75+,M,No,,Unknown,Physician,Kolhapur
+AE-27035,2026-07-28,Velunex,Hypertension,metallic taste,31-45,F,No,,Recovered,Physician,Other
+AE-27036,2026-07-24,Kymzora,Type 2 diabetes,heartburn,61-75,F,No,,Recovered,Patient,Other
+AE-27037,2025-12-19,Corathin,Hypercholesterolaemia,Vomiting,61-75,M,No,,Recovering,Nurse,Pune
+AE-27038,2026-07-03,Velunex,Hypertension,heart racing,61-75,M,No,,Recovered,Pharmacist,Nashik
+AE-27039,2026-08-20,Kymzora,Type 2 diabetes,Diarrhoea,18-30,M,No,,Recovering,Physician,Kolhapur
+AE-27040,2026-08-05,Kymzora,Type 2 diabetes,hypoglycaemia,31-45,M,Yes,Hospitalisation,Recovered,Physician,Other
+AE-27041,2026-02-08,Corathin,Hypercholesterolaemia,muscle breakdown,61-75,M,Yes,Life-threatening,Recovering,Physician,Nashik
+AE-27042,2026-08-05,Ostiva,Depression,sleeplessness,31-45,M,No,,Recovered,Physician,Other
+AE-27043,2026-10-17,Kymzora,Type 2 diabetes,Injection site reaction,31-45,F,No,,Recovered,Pharmacist,Nashik
+AE-27044,2026-04-29,Dapralin,Type 2 diabetes,Weight increased,31-45,F,No,,Recovering,Patient,Nashik
+AE-27045,2026-03-11,Felbrona,Respiratory tract infection,Taste disturbance,61-75,F,No,,Recovered,Pharmacist,Dharwad
+AE-27046,2026-02-28,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,18-30,F,Yes,Hospitalisation,Recovered,Nurse,Kolhapur
+AE-27047,2026-08-30,Lomarex,Osteoarthritis pain,Dyspepsia,46-60,Unknown,No,,Recovering,Pharmacist,Kolhapur
+AE-27048,2026-02-18,Tesorin,Allergic rhinitis,weakness,75+,M,No,,Recovering,Patient,Nashik
+AE-27049,2026-02-22,Kymzora,Type 2 diabetes,Vomiting,31-45,M,No,,Unknown,Pharmacist,Other
+AE-27050,2026-07-12,Velunex,Hypertension,Flushing,18-30,M,No,,Recovered,Pharmacist,Nashik
+AE-27051,2026-01-04,Tesorin,Allergic rhinitis,Fatigue,61-75,F,No,,Recovered,Physician,Dharwad
+AE-27052,2025-12-11,Velunex,Hypertension,HEADACHE,31-45,F,Yes,Hospitalisation,Recovered,Patient,Dharwad
+AE-27053,2026-02-13,Tesorin,Allergic rhinitis,mouth dryness,Unknown,F,No,,Recovered,Physician,Belagavi
+AE-27054,2026-02-08,Lomarex,Osteoarthritis pain,indigestion,46-60,F,No,,Recovered,Physician,Belagavi
+AE-27055,2026-10-17,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,31-45,M,Yes,Medically important,Unknown,Pharmacist,Other
+AE-27056,2025-12-14,Dapralin,Type 2 diabetes,Weight increased,Unknown,F,No,,Recovered,Physician,Pune
+AE-27057,2026-05-17,Kymzora,Type 2 diabetes,Constipation,75+,F,No,,Recovered,Physician,Pune
+AE-27058,2026-09-02,Velunex,Hypertension,face went red,46-60,M,No,,Recovered,Patient,Other
+AE-27059,2025-12-31,Kymzora,Type 2 diabetes,pancreatitis,61-75,F,Yes,Life-threatening,Recovered,Physician,Pune
+AE-27060,2025-12-02,Felbrona,Respiratory tract infection,Diarrhoea,31-45,F,No,,Recovered,Physician,Pune
+AE-27061,2026-02-03,Felbrona,Respiratory tract infection,swollen feet,18-30,F,No,,Recovered,Pharmacist,Dharwad
+AE-27062,2026-09-03,Velunex,Hypertension,skin rash,31-45,F,No,,Unknown,Pharmacist,Pune
+AE-27063,2026-06-23,Kymzora,Type 2 diabetes,itching,46-60,F,No,,Recovered,Physician,Pune
+AE-27064,2026-02-17,Felbrona,Respiratory tract infection,Rash ,75+,F,Yes,Life-threatening,Not recovered,Pharmacist,Pune
+AE-27065,2026-09-02,Tesorin,Allergic rhinitis,felt like vomiting,46-60,M,No,,Unknown,Physician,Pune
+AE-27066,2026-04-12,Ostiva,Depression,Insomnia,18-30,M,Yes,Life-threatening,Recovering,Physician,Pune
+AE-27067,2026-02-06,Velunex,Hypertension,Dizziness,18-30,F,No,,Unknown,Pharmacist,Pune
+AE-27068,2025-11-16,Lomarex,Osteoarthritis pain,Rash,46-60,F,No,,Recovered,Physician,Pune
+AE-27069,2025-11-11,Ostiva,Depression,Sexual dysfunction,46-60,F,No,,Recovering,Pharmacist,Nashik
+AE-27070,2026-05-09,Dapralin,Type 2 diabetes,weight gain,31-45,F,No,,Unknown,Pharmacist,Nashik
+AE-27071,2025-11-21,Dapralin,Type 2 diabetes,Dizziness,61-75,M,No,,Recovered,Pharmacist,Kolhapur
+AE-27072,2026-08-11,Velunex,Hypertension,Hypotension,75+,M,No,,Recovered,Pharmacist,Dharwad
+AE-27073,2025-11-19,Dapralin,Type 2 diabetes,light headed,46-60,F,No,,Recovering,Pharmacist,Nashik
+AE-27074,2026-05-29,Felbrona,Respiratory tract infection,Hepatic enzyme increased,61-75,F,No,,Recovering,Pharmacist,Belagavi
+AE-27075,2026-01-29,Felbrona,Respiratory tract infection,Diarrhoea,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-27076,2026-10-28,Tesorin,Allergic rhinitis,Dry Mouth,31-45,F,Yes,Life-threatening,Recovering,Pharmacist,Pune
+AE-27077,2026-04-22,Ostiva,Depression,reduced libido,61-75,F,No,,Recovered,Patient,Kolhapur
+AE-27078,2026-09-13,Corathin,Hypercholesterolaemia,Constipation,61-75,M,No,,Recovering,Pharmacist,Other
+AE-27079,2026-05-18,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,75+,M,Yes,Medically important,Recovered,Physician,Other
+AE-27080,2026-04-18,Ostiva,Depression,Sexual dysfunction,Unknown,M,No,,Recovered,Physician,Other
+AE-27081,2026-08-29,Corathin,Hypercholesterolaemia,Rhabdomyolysis,18-30,F,Yes,Hospitalisation,Recovering,Physician,Belagavi
+AE-27082,2026-01-13,Felbrona,Respiratory tract infection,Headache,61-75,F,No,,Recovered,Physician,Kolhapur
+AE-27083,2025-11-26,Corathin,Hypercholesterolaemia,muscle aches,61-75,F,No,,Not recovered,Patient,Other
+AE-27084,2026-04-16,Corathin,Hypercholesterolaemia,raised liver enzymes,31-45,M,No,,Recovering,Physician,Other
+AE-27085,2026-08-20,Ostiva,Depression,Headache,46-60,M,No,,Not recovered,Pharmacist,Dharwad
+AE-27086,2026-04-27,Felbrona,Respiratory tract infection,nausea,75+,M,No,,Recovering,Pharmacist,Pune
+AE-27087,2026-05-05,Corathin,Hypercholesterolaemia,Somnolence,61-75,F,No,,Unknown,Pharmacist,Pune
+AE-27088,2026-10-12,Velunex,Hypertension,Peripheral oedema,46-60,F,No,,Recovered,Physician,Dharwad
+AE-27089,2026-09-19,Ostiva,Depression,Headache,46-60,F,Yes,Hospitalisation,Recovering,Patient,Dharwad
+AE-27090,2025-11-22,Dapralin,Type 2 diabetes,Nausea ,31-45,F,No,,Recovering,Patient,Other
+AE-27091,2026-09-09,Velunex,Hypertension,Dyspepsia,61-75,F,No,,Recovered,Physician,Belagavi
+AE-27092,2026-10-18,Ostiva,Depression,headache,75+,M,Yes,Medically important,Unknown,Physician,Pune
+AE-27093,2026-07-13,Ostiva,Depression,Insomnia,18-30,M,No,,Recovering,Physician,Pune
+AE-27094,2026-09-03,Lomarex,Osteoarthritis pain,Dyspepsia,61-75,M,No,,Recovered,Physician,Pune
+AE-27095,2025-12-09,Corathin,Hypercholesterolaemia,Dizzy,75+,F,No,,Recovering,Pharmacist,Belagavi
+AE-27096,2026-01-16,Ostiva,Depression,sleepy,18-30,Unknown,No,,Not recovered,Patient,Other
+AE-27097,2026-10-19,Kymzora,Type 2 diabetes,Nausea,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-27098,2025-12-16,Lomarex,Osteoarthritis pain,Hypertension,Unknown,F,No,,Unknown,Pharmacist,Belagavi
+AE-27099,2026-08-25,Corathin,Hypercholesterolaemia,Myalgia,46-60,M,No,,Not recovered,Patient,Pune
+AE-27100,2026-09-15,Dapralin,Type 2 diabetes,Constipation,46-60,F,No,,Not recovered,Patient,Other
+AE-27101,2026-02-10,Velunex,Hypertension,Syncope,61-75,M,Yes,Medically important,Not recovered,Physician,Nashik
+AE-27102,2026-06-25,Corathin,Hypercholesterolaemia,Constipated,46-60,F,No,,Recovering,Pharmacist,Kolhapur
+AE-27103,2026-03-02,Corathin,Hypercholesterolaemia,muscle breakdown,31-45,Unknown,Yes,Medically important,Recovering,Physician,Pune
+AE-27104,2026-01-07,Kymzora,Type 2 diabetes,Injection site reaction,31-45,F,No,,Recovering,Physician,Pune
+AE-27105,2026-04-21,Velunex,Hypertension,fatigue,Unknown,F,Yes,Medically important,Not recovered,Pharmacist,Pune
+AE-27106,2026-06-02,Ostiva,Depression,Insomnia,46-60,F,No,,Not recovered,Pharmacist,Dharwad
+AE-27107,2026-05-06,Ostiva,Depression,Insomnia,75+,M,No,,Recovered,Patient,Other
+AE-27108,2025-12-31,Corathin,Hypercholesterolaemia,pancreatitis,75+,M,Yes,Medically important,Recovered,Patient,Dharwad
+AE-27109,2025-12-27,Ostiva,Depression,sleepy,61-75,M,No,,Recovered,Pharmacist,Other
+AE-27110,2026-10-03,Felbrona,Respiratory tract infection,Urticaria,46-60,F,No,,Recovering,Physician,Pune
+AE-27111,2025-12-04,Dapralin,Type 2 diabetes,Diarrhoea,18-30,M,No,,Unknown,Physician,Dharwad
+AE-27112,2026-01-01,Ostiva,Depression,Hyponatraemia,46-60,M,No,,Recovered,Pharmacist,Pune
+AE-27113,2026-08-10,Dapralin,Type 2 diabetes,Dizziness,31-45,M,No,,Recovered,Patient,Nashik
+AE-27114,2026-03-22,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,46-60,M,Yes,Hospitalisation,Not recovered,Patient,Kolhapur
+AE-27115,2026-08-13,Kymzora,Type 2 diabetes,hives,31-45,F,No,,Unknown,Pharmacist,Kolhapur
+AE-27116,2026-05-08,Kymzora,Type 2 diabetes,Diarrhea,31-45,M,Yes,Hospitalisation,Fatal,Pharmacist,Kolhapur
+AE-27117,2026-05-01,Kymzora,Type 2 diabetes,vomiting,46-60,M,No,,Recovering,Nurse,Other
+AE-27118,2026-01-20,Dapralin,Type 2 diabetes,Rash,46-60,M,No,,Recovered,Physician,Pune
+AE-27119,2026-07-17,Dapralin,Type 2 diabetes,itching,61-75,F,No,,Not recovered,Physician,Kolhapur
+AE-27120,2025-11-20,Ostiva,Depression,Somnolence,75+,M,No,,Recovered,Patient,Pune
+AE-27121,2026-09-26,Kymzora,Type 2 diabetes,hypoglycaemia,75+,F,No,,Not recovered,Pharmacist,Pune
+AE-27122,2026-10-03,Kymzora,Type 2 diabetes,Nausea,46-60,F,No,,Recovered,Pharmacist,Belagavi
+AE-27123,2026-01-05,Kymzora,Type 2 diabetes,Nausea,61-75,M,No,,Recovering,Pharmacist,Pune
+AE-27124,2025-11-12,Dapralin,Type 2 diabetes,skin rash,31-45,F,No,,Unknown,Physician,Belagavi
+AE-27125,2026-10-13,Lomarex,Osteoarthritis pain,Dyspepsia,31-45,M,No,,Recovered,Physician,Other
+AE-27126,2025-12-02,Tesorin,Allergic rhinitis,Palpitations,46-60,F,No,,Recovered,Nurse,Other
+AE-27127,2026-09-10,Lomarex,Osteoarthritis pain,Abdominal pain,61-75,M,Yes,Medically important,Recovered,Physician,Kolhapur
+AE-27128,2026-09-02,Felbrona,Respiratory tract infection,itchy bumps,18-30,F,No,,Recovered,Pharmacist,Pune
+AE-27129,2026-07-13,Dapralin,Type 2 diabetes,Hyponatremia,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27130,2026-03-03,Dapralin,Type 2 diabetes,rash,61-75,M,No,,Recovering,Physician,Kolhapur
+AE-27131,2026-09-10,Kymzora,Type 2 diabetes,loose stools,31-45,M,No,,Unknown,Patient,Pune
+AE-27132,2026-05-10,Corathin,Hypercholesterolaemia,Constipated,61-75,Unknown,No,,Unknown,Pharmacist,Nashik
+AE-27133,2026-03-22,Kymzora,Type 2 diabetes,indigestion,61-75,F,No,,Recovered,Pharmacist,Dharwad
+AE-27134,2026-01-29,Lomarex,Osteoarthritis pain,Hypertension,46-60,M,No,,Unknown,Patient,Kolhapur
+AE-27135,2026-10-18,Velunex,Hypertension,Hypotension,31-45,F,No,,Recovered,Patient,Pune
+AE-27136,2026-02-14,Lomarex,Osteoarthritis pain,blood in stool,61-75,F,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-27137,2026-05-19,Lomarex,Osteoarthritis pain,Pruritus,31-45,F,No,,Recovering,Physician,Pune
+AE-27138,2025-11-09,Lomarex,Osteoarthritis pain,Hypertension,31-45,F,No,,Recovered,Physician,Pune
+AE-27139,2025-11-21,Tesorin,Allergic rhinitis,Headache,61-75,M,No,,Recovering,Patient,Nashik
+AE-27140,2026-06-15,Corathin,Hypercholesterolaemia,Constipated,46-60,F,No,,Recovering,Patient,Belagavi
+AE-27141,2026-06-08,Kymzora,Type 2 diabetes,Dyspepsia,46-60,F,No,,Recovered,Physician,Dharwad
+AE-27142,2026-10-16,Kymzora,Type 2 diabetes,Dyspepsia,46-60,F,No,,Recovering,Nurse,Kolhapur
+AE-27143,2026-02-26,Dapralin,Type 2 diabetes,Rash,31-45,M,No,,Recovered,Pharmacist,Kolhapur
+AE-27144,2026-06-26,Velunex,Hypertension,swollen feet,61-75,F,No,,Recovered,Patient,Nashik
+AE-27145,2026-09-12,Velunex,Hypertension,Dizzy,61-75,F,Yes,Hospitalisation,Recovering,Patient,Belagavi
+AE-27146,2026-06-08,Lomarex,Osteoarthritis pain,Dyspepsia,46-60,M,No,,Recovered,Patient,Nashik
+AE-27147,2025-11-21,Lomarex,Osteoarthritis pain,Arthralgia,46-60,M,No,,Recovering,Physician,Nashik
+AE-27148,2026-02-01,Kymzora,Type 2 diabetes,itchy bumps,75+,F,No,,Unknown,Physician,Belagavi
+AE-27149,2026-01-16,Kymzora,Type 2 diabetes,Dyspepsia,46-60,M,No,,Unknown,Patient,Kolhapur
+AE-27150,2026-05-14,Lomarex,Osteoarthritis pain,blood in stool,61-75,M,Yes,Hospitalisation,Recovering,Physician,Belagavi
+AE-27151,2026-07-25,Kymzora,Type 2 diabetes,Nausea,46-60,M,No,,Not recovered,Physician,Dharwad
+AE-27152,2026-01-10,Lomarex,Osteoarthritis pain,fast heartbeat,46-60,Unknown,No,,Recovered,Physician,Pune
+AE-27153,2026-06-04,Lomarex,Osteoarthritis pain,Vomitting,Unknown,F,No,,Recovered,Patient,Pune
+AE-27154,2026-01-10,Lomarex,Osteoarthritis pain,Gastrointestinal haemorrhage,31-45,M,Yes,Hospitalisation,Not recovered,Patient,Pune
+AE-27155,2026-08-04,Kymzora,Type 2 diabetes,emesis,31-45,F,No,,Recovered,Nurse,Pune
+AE-27156,2026-04-24,Ostiva,Depression,low sodium,18-30,F,No,,Recovered,Physician,Pune
+AE-27157,2026-04-22,Velunex,Hypertension,heart racing,46-60,F,No,,Recovered,Pharmacist,Other
+AE-27158,2025-12-08,Ostiva,Depression,Sexual dysfunction,61-75,F,No,,Recovered,Physician,Other
+AE-27159,2026-08-24,Kymzora,Type 2 diabetes,Hypoglycaemia,46-60,F,No,,Recovered,Nurse,Other
+AE-27160,2026-01-19,Lomarex,Osteoarthritis pain,Hypertension,61-75,F,Yes,Hospitalisation,Recovered,Pharmacist,Belagavi
+AE-27161,2026-04-01,Lomarex,Osteoarthritis pain,Edema,31-45,M,No,,Recovered,Pharmacist,Other
+AE-27162,2026-07-05,Felbrona,Respiratory tract infection,metallic taste,46-60,M,No,,Recovering,Pharmacist,Nashik
+AE-27163,2026-10-02,Dapralin,Type 2 diabetes,Rash,46-60,F,No,,Recovered,Physician,Other
+AE-27164,2026-01-13,Lomarex,Osteoarthritis pain,Nausea,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27165,2025-11-24,Kymzora,Type 2 diabetes,Taste disturbance,18-30,M,No,,Not recovered,Physician,Pune
+AE-27166,2026-02-13,Ostiva,Depression,Dry mouth,31-45,M,No,,Recovered,Patient,Pune
+AE-27167,2026-04-20,Lomarex,Osteoarthritis pain,GI bleed,46-60,M,Yes,Medically important,Recovering,Patient,Pune
+AE-27168,2026-04-06,Lomarex,Osteoarthritis pain,Diarrhoea,61-75,F,No,,Recovered,Physician,Belagavi
+AE-27169,2026-10-22,Lomarex,Osteoarthritis pain,Hypertension,75+,F,No,,Recovering,Physician,Belagavi
+AE-27170,2026-01-24,Felbrona,Respiratory tract infection,Decreased Appetite,46-60,F,No,,Recovered,Nurse,Belagavi
+AE-27171,2026-05-18,Velunex,Hypertension,acidity,61-75,F,No,,Not recovered,Physician,Other
+AE-27172,2026-03-27,Lomarex,Osteoarthritis pain,rash,46-60,F,No,,Recovered,Physician,Pune
+AE-27173,2026-09-18,Kymzora,Type 2 diabetes,Decreased appetite,61-75,F,Yes,Hospitalisation,Unknown,Pharmacist,Kolhapur
+AE-27174,2025-11-02,Corathin,Hypercholesterolaemia,Arthralgia,31-45,F,No,,Recovering,Pharmacist,Other
+AE-27175,2026-08-07,Ostiva,Depression,sleeplessness,46-60,F,No,,Unknown,Patient,Nashik
+AE-27176,2026-04-29,Lomarex,Osteoarthritis pain,high BP,Unknown,M,No,,Recovering,Physician,Nashik
+AE-27177,2026-06-20,Velunex,Hypertension,Hypotension,46-60,M,No,,Recovering,Patient,Pune
+AE-27178,2026-07-08,Lomarex,Osteoarthritis pain,Hypertension,46-60,F,No,,Recovered,Physician,Pune
+AE-27179,2025-11-27,Ostiva,Depression,tummy ache,46-60,F,No,,Recovering,Pharmacist,Belagavi
+AE-27180,2026-04-17,Lomarex,Osteoarthritis pain,fluid retention,31-45,M,No,,Not recovered,Patient,Belagavi
+AE-27181,2026-03-13,Corathin,Hypercholesterolaemia,ALT increased,46-60,M,No,,Recovering,Patient,Pune
+AE-27182,2025-12-18,Dapralin,Type 2 diabetes,Constipated,31-45,F,No,,Not recovered,Physician,Other
+AE-27183,2025-12-23,Kymzora,Type 2 diabetes,Nausea,46-60,F,No,,Unknown,Nurse,Other
+AE-27184,2026-07-30,Ostiva,Depression,Dizzy,31-45,F,No,,Recovered,Patient,Other
+AE-27185,2025-12-14,Kymzora,Type 2 diabetes,constipation,31-45,M,No,,Unknown,Physician,Pune
+AE-27186,2026-09-23,Ostiva,Depression,drowsiness,31-45,F,No,,Unknown,Patient,Dharwad
+AE-27187,2026-10-18,Velunex,Hypertension,Palpitations,31-45,M,No,,Unknown,Pharmacist,Belagavi
+AE-27188,2026-04-22,Felbrona,Respiratory tract infection,Diarrhoea,18-30,F,No,,Recovering,Patient,Kolhapur
+AE-27189,2026-01-13,Ostiva,Depression,Gastrointestinal haemorrhage,31-45,M,Yes,Medically important,Recovered,Patient,Dharwad
+AE-27190,2026-08-10,Lomarex,Osteoarthritis pain,Rash,61-75,M,No,,Unknown,Nurse,Pune
+AE-27191,2025-11-11,Lomarex,Osteoarthritis pain,BP increased,46-60,M,No,,Recovering,Patient,Belagavi
+AE-27192,2026-10-06,Corathin,Hypercholesterolaemia,muscle pain,18-30,F,No,,Recovering,Physician,Other
+AE-27193,2026-03-15,Velunex,Hypertension,fainted,46-60,M,Yes,Medically important,Recovered,Patient,Pune
+AE-27194,2026-05-06,Dapralin,Type 2 diabetes,hot flush,61-75,M,No,,Recovering,Physician,Kolhapur
+AE-27195,2026-06-15,Corathin,Hypercholesterolaemia,Headache,31-45,F,No,,Not recovered,Patient,Pune
+AE-27196,2026-02-06,Kymzora,Type 2 diabetes,Constipation,75+,F,No,,Unknown,Patient,Belagavi
+AE-27197,2026-01-10,Felbrona,Respiratory tract infection,Hypersensitivity,61-75,F,No,,Recovered,Physician,Kolhapur
+AE-27198,2026-07-02,Lomarex,Osteoarthritis pain,Hypertension,75+,F,No,,Unknown,Physician,Nashik
+AE-27199,2026-07-31,Tesorin,Allergic rhinitis,drowsiness,46-60,M,No,,Recovering,Physician,Pune
+AE-27200,2026-08-19,Felbrona,Respiratory tract infection,Myalgia,61-75,F,No,,Recovering,Patient,Belagavi
+AE-27201,2026-03-11,Velunex,Hypertension,tiredness,61-75,F,No,,Recovered,Physician,Dharwad
+AE-27202,2026-07-02,Kymzora,Type 2 diabetes,queasy,Unknown,M,No,,Recovered,Physician,Other
+AE-27203,2026-01-07,Velunex,Hypertension,weakness,75+,Unknown,No,,Recovered,Physician,Pune
+AE-27204,2026-02-11,Felbrona,Respiratory tract infection,red spots on skin,61-75,M,No,,Recovered,Pharmacist,Other
+AE-27205,2026-05-29,Lomarex,Osteoarthritis pain,Constipation,46-60,M,No,,Unknown,Physician,Pune
+AE-27206,2026-06-23,Kymzora,Type 2 diabetes,Pancreatitis,46-60,F,Yes,Hospitalisation,Recovered,Physician,Other
+AE-27207,2026-03-30,Tesorin,Allergic rhinitis,Somnolence ,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-27208,2026-03-24,Velunex,Hypertension,Peripheral edema,Unknown,F,No,,Recovered,Physician,Pune
+AE-27209,2026-05-01,Felbrona,Respiratory tract infection,allergic reaction,75+,M,No,,Recovered,Pharmacist,Belagavi
+AE-27210,2026-05-02,Felbrona,Respiratory tract infection,stomach pain,31-45,F,No,,Recovered,Pharmacist,Nashik
+AE-27211,2026-09-05,Kymzora,Type 2 diabetes,injection site pain,46-60,M,No,,Recovered,Pharmacist,Other
+AE-27212,2026-08-15,Felbrona,Respiratory tract infection,Nausea ,31-45,F,No,,Unknown,Physician,Kolhapur
+AE-27213,2025-12-06,Dapralin,Type 2 diabetes,queasy,18-30,F,No,,Recovered,Physician,Belagavi
+AE-27214,2026-01-02,Lomarex,Osteoarthritis pain,Gastrointestinal hemorrhage,31-45,M,Yes,Hospitalisation,Recovered,Pharmacist,Dharwad
+AE-27215,2026-04-12,Ostiva,Depression,Dizzy,31-45,F,No,,Recovered,Pharmacist,Other
+AE-27216,2026-04-08,Corathin,Hypercholesterolaemia,Nausea,31-45,F,No,,Recovering,Patient,Kolhapur
+AE-27217,2026-02-18,Tesorin,Allergic rhinitis,Fatigue,46-60,F,No,,Recovering,Patient,Pune
+AE-27218,2025-11-05,Dapralin,Type 2 diabetes,weight gain,Unknown,M,No,,Recovered,Physician,Nashik
+AE-27219,2026-03-23,Kymzora,Type 2 diabetes,Decreased appetite,31-45,M,No,,Unknown,Pharmacist,Other
+AE-27220,2026-03-06,Velunex,Hypertension,Gastrointestinal haemorrhage,46-60,F,Yes,Hospitalisation,Recovering,Physician,Kolhapur
+AE-27221,2026-06-01,Velunex,Hypertension,rash,31-45,F,No,,Not recovered,Patient,Pune
+AE-27222,2026-09-02,Corathin,Hypercholesterolaemia,Hepatic enzyme increased,18-30,M,No,,Recovered,Physician,Other
+AE-27223,2026-02-22,Velunex,Hypertension,Hyponatremia,46-60,M,No,,Unknown,Physician,Other
+AE-27224,2026-05-03,Felbrona,Respiratory tract infection,metallic taste,46-60,F,No,,Not recovered,Pharmacist,Pune
+AE-27225,2026-08-31,Dapralin,Type 2 diabetes,Dizziness,75+,M,No,,Recovered,Nurse,Pune
+AE-27226,2025-12-19,Corathin,Hypercholesterolaemia,swelling,46-60,F,No,,Recovering,Pharmacist,Kolhapur
+AE-27227,2026-08-27,Kymzora,Type 2 diabetes,Hypoglycaemia,Unknown,F,No,,Not recovered,Pharmacist,Dharwad
+AE-27228,2026-09-17,Kymzora,Type 2 diabetes,Nausea,61-75,F,Yes,Hospitalisation,Recovered,Pharmacist,Nashik
+AE-27229,2026-09-18,Kymzora,Type 2 diabetes,Constipation,61-75,M,Yes,Life-threatening,Recovered,Pharmacist,Pune
+AE-27230,2026-09-27,Kymzora,Type 2 diabetes,Vomiting,46-60,F,No,,Recovering,Patient,Other
+AE-27231,2026-09-16,Ostiva,Depression,sleeplessness,18-30,M,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-27232,2025-11-16,Kymzora,Type 2 diabetes,Injection site reaction,46-60,F,No,,Recovered,Patient,Other
+AE-27233,2026-04-04,Ostiva,Depression,felt like vomiting,31-45,F,Yes,Hospitalisation,Recovering,Pharmacist,Kolhapur
+AE-27234,2025-11-12,Corathin,Hypercholesterolaemia,Anaphylactic reaction,18-30,F,Yes,Medically important,Recovered,Patient,Pune
+AE-27235,2026-02-28,Felbrona,Respiratory tract infection,tummy ache,61-75,F,Yes,Medically important,Recovering,Physician,Pune
+AE-27236,2026-08-27,Kymzora,Type 2 diabetes,Constipation,46-60,M,No,,Recovered,Patient,Kolhapur
+AE-27237,2025-12-28,Ostiva,Depression,sleepy,46-60,F,No,,Recovered,Nurse,Pune
+AE-27238,2026-04-16,Ostiva,Depression,Myalgia,61-75,F,No,,Recovered,Physician,Pune
+AE-27239,2025-12-25,Ostiva,Depression,Nausea,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-27240,2026-02-16,Ostiva,Depression,Insomnia,61-75,F,No,,Recovering,Nurse,Kolhapur
+AE-27241,2025-11-18,Ostiva,Depression,felt like vomiting,18-30,F,Yes,Hospitalisation,Recovering,Patient,Other
+AE-27242,2025-11-13,Velunex,Hypertension,Palpitations,31-45,F,No,,Recovering,Physician,Nashik
+AE-27243,2026-09-07,Corathin,Hypercholesterolaemia,Rhabdomyolysis,31-45,M,Yes,Medically important,Recovered,Patient,Other
+AE-27244,2026-08-29,Velunex,Hypertension,Peripheral oedema,75+,F,No,,Recovering,Patient,Pune
+AE-27245,2025-11-22,Corathin,Hypercholesterolaemia,Nausea,18-30,F,No,,Recovered,Physician,Other
+AE-27246,2026-02-18,Felbrona,Respiratory tract infection,metallic taste,61-75,F,No,,Not recovered,Pharmacist,Nashik
+AE-27247,2025-11-14,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,M,No,,Recovering,Pharmacist,Pune
+AE-27248,2026-05-23,Corathin,Hypercholesterolaemia,felt like vomiting,46-60,F,No,,Recovered,Pharmacist,Dharwad
+AE-27249,2025-11-01,Kymzora,Type 2 diabetes,Injection site reaction,18-30,F,No,,Unknown,Physician,Belagavi
+AE-27250,2026-03-23,Velunex,Hypertension,Flushing,61-75,F,No,,Unknown,Nurse,Belagavi
+AE-27251,2026-03-03,Dapralin,Type 2 diabetes,Hyponatraemia,46-60,F,No,,Unknown,Physician,Other
+AE-27252,2026-07-12,Ostiva,Depression,constipation,46-60,F,No,,Recovered,Patient,Kolhapur
+AE-27253,2026-03-04,Kymzora,Type 2 diabetes,Pancreatitis,31-45,F,Yes,Medically important,Recovered,Physician,Pune
+AE-27254,2026-01-24,Kymzora,Type 2 diabetes,Hypoglycaemia,46-60,M,No,,Recovered,Patient,Dharwad
+AE-27255,2025-12-24,Kymzora,Type 2 diabetes,heartburn,31-45,M,No,,Recovered,Physician,Nashik
+AE-27256,2026-08-10,Kymzora,Type 2 diabetes,Dyspepsia,46-60,M,No,,Recovered,Nurse,Kolhapur
+AE-27257,2026-10-13,Corathin,Hypercholesterolaemia,acidity,46-60,F,No,,Recovering,Nurse,Other
+AE-27258,2025-11-04,Corathin,Hypercholesterolaemia,raised liver enzymes,61-75,M,Yes,Life-threatening,Recovered,Physician,Belagavi
+AE-27259,2025-12-16,Kymzora,Type 2 diabetes,Diarrhoea,46-60,M,No,,Recovered,Patient,Pune
+AE-27260,2026-10-11,Corathin,Hypercholesterolaemia,pancreatitis,31-45,F,Yes,Medically important,Recovering,Patient,Kolhapur
+AE-27261,2026-09-27,Lomarex,Osteoarthritis pain,fluid retention,31-45,F,No,,Not recovered,Patient,Pune
+AE-27262,2026-04-06,Corathin,Hypercholesterolaemia,gained weight,18-30,M,No,,Recovered,Physician,Kolhapur
+AE-27263,2026-05-05,Kymzora,Type 2 diabetes,Pancreatitis,Unknown,F,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-27264,2026-08-20,Dapralin,Type 2 diabetes,Palpitations,31-45,M,No,,Unknown,Pharmacist,Other
+AE-27265,2025-11-27,Tesorin,Allergic rhinitis,HEADACHE,46-60,M,No,,Recovered,Physician,Nashik
+AE-27266,2025-12-31,Velunex,Hypertension,tiredness,61-75,F,No,,Recovering,Patient,Pune
+AE-27267,2026-09-23,Corathin,Hypercholesterolaemia,HEADACHE,61-75,M,No,,Recovered,Patient,Dharwad
+AE-27268,2026-10-10,Felbrona,Respiratory tract infection,Taste disturbance,46-60,F,No,,Unknown,Pharmacist,Nashik
+AE-27269,2026-07-08,Lomarex,Osteoarthritis pain,Dyspepsia,75+,M,No,,Recovered,Pharmacist,Belagavi
+AE-27270,2026-03-27,Velunex,Hypertension,Fatigue,46-60,F,No,,Recovered,Pharmacist,Belagavi
+AE-27271,2026-04-13,Tesorin,Allergic rhinitis,sleepy,46-60,F,Yes,Hospitalisation,Not recovered,Patient,Nashik
+AE-27272,2026-08-18,Dapralin,Type 2 diabetes,Dizziness,46-60,F,No,,Recovering,Physician,Other
+AE-27273,2026-10-26,Velunex,Hypertension,headache,46-60,M,Yes,Hospitalisation,Recovered,Nurse,Pune
+AE-27274,2026-05-21,Lomarex,Osteoarthritis pain,Injection site reaction,46-60,F,No,,Recovering,Physician,Pune
+AE-27275,2026-07-28,Kymzora,Type 2 diabetes,Injection site reaction,18-30,F,Yes,Hospitalisation,Recovering,Nurse,Pune
+AE-27276,2026-07-08,Ostiva,Depression,Head ache,46-60,F,No,,Recovered,Physician,Belagavi
+AE-27277,2026-10-03,Corathin,Hypercholesterolaemia,Myalgia,75+,F,No,,Recovering,Nurse,Belagavi
+AE-27278,2026-01-28,Corathin,Hypercholesterolaemia,Rhabdomyolysis,18-30,M,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-27279,2026-05-24,Tesorin,Allergic rhinitis,Somnolence,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-27280,2026-04-28,Lomarex,Osteoarthritis pain,Abdominal pain,46-60,F,No,,Not recovered,Pharmacist,Pune
+AE-27281,2026-01-26,Felbrona,Respiratory tract infection,Taste disturbance,46-60,M,No,,Recovered,Physician,Kolhapur
+AE-27282,2026-03-03,Velunex,Hypertension,Syncope,18-30,Unknown,Yes,Medically important,Not recovered,Nurse,Dharwad
+AE-27283,2026-03-15,Felbrona,Respiratory tract infection,Nausea,46-60,M,No,,Recovering,Physician,Dharwad
+AE-27284,2026-02-12,Corathin,Hypercholesterolaemia,body pain,Unknown,F,No,,Recovering,Physician,Pune
+AE-27285,2026-02-05,Kymzora,Type 2 diabetes,diarrhoea,31-45,F,No,,Recovering,Nurse,Other
+AE-27286,2026-07-16,Velunex,Hypertension,Anaphylactic shock,61-75,F,Yes,Hospitalisation,Unknown,Patient,Pune
+AE-27287,2026-02-15,Dapralin,Type 2 diabetes,Rash,31-45,M,No,,Recovered,Patient,Belagavi
+AE-27288,2026-01-22,Ostiva,Depression,sexual problems,31-45,M,Yes,Hospitalisation,Unknown,Physician,Belagavi
+AE-27289,2026-08-14,Kymzora,Type 2 diabetes,Dyspepsia ,31-45,M,Yes,Hospitalisation,Not recovered,Patient,Nashik
+AE-27290,2025-11-15,Corathin,Hypercholesterolaemia,Rhabdomyolysis,46-60,F,Yes,Life-threatening,Recovered,Pharmacist,Pune
+AE-27291,2026-10-27,Kymzora,Type 2 diabetes,PANCREATITIS,46-60,M,Yes,Life-threatening,Recovered,Physician,Pune
+AE-27292,2026-07-30,Felbrona,Respiratory tract infection,Insomnia,31-45,M,No,,Unknown,Pharmacist,Nashik
+AE-27293,2026-06-24,Velunex,Hypertension,Dizziness,46-60,M,No,,Recovered,Patient,Nashik
+AE-27294,2026-09-05,Velunex,Hypertension,Flushing,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27295,2026-03-27,Corathin,Hypercholesterolaemia,joint pain,61-75,M,No,,Recovered,Patient,Pune
+AE-27296,2026-04-30,Ostiva,Depression,sexual problems,61-75,M,No,,Recovering,Pharmacist,Nashik
+AE-27297,2026-01-24,Corathin,Hypercholesterolaemia,Constipation,46-60,F,No,,Recovering,Patient,Pune
+AE-27298,2026-03-02,Corathin,Hypercholesterolaemia,Headache,31-45,F,No,,Not recovered,Pharmacist,Other
+AE-27299,2026-03-26,Ostiva,Depression,Somnolence,46-60,F,No,,Recovered,Physician,Pune
+AE-27300,2026-04-29,Ostiva,Depression,Nausea,18-30,M,Yes,Hospitalisation,Recovered,Pharmacist,Nashik
+AE-27301,2026-05-11,Lomarex,Osteoarthritis pain,indigestion,75+,F,No,,Unknown,Pharmacist,Dharwad
+AE-27302,2026-10-05,Velunex,Hypertension,Tired,18-30,M,Yes,Hospitalisation,Recovered,Pharmacist,Other
+AE-27303,2026-08-03,Kymzora,Type 2 diabetes,Vomiting,18-30,M,No,,Recovered,Patient,Nashik
+AE-27304,2026-10-12,Velunex,Hypertension,swollen feet,46-60,F,No,,Recovering,Physician,Pune
+AE-27305,2026-09-25,Dapralin,Type 2 diabetes,hypoglycaemia,31-45,F,No,,Recovered,Physician,Other
+AE-27306,2025-11-19,Tesorin,Allergic rhinitis,Dry mouth,46-60,M,No,,Recovering,Patient,Kolhapur
+AE-27307,2026-05-16,Lomarex,Osteoarthritis pain,BP increased,61-75,M,No,,Recovered,Nurse,Dharwad
+AE-27308,2026-07-17,Lomarex,Osteoarthritis pain,Dyspepsia,61-75,M,No,,Recovered,Pharmacist,Dharwad
+AE-27309,2026-04-26,Velunex,Hypertension,Tired,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-27310,2025-11-13,Lomarex,Osteoarthritis pain,abd pain,46-60,M,No,,Not recovered,Physician,Pune
+AE-27311,2026-03-23,Velunex,Hypertension,Headache,46-60,F,No,,Recovered,Nurse,Pune
+AE-27312,2026-05-18,Dapralin,Type 2 diabetes,giddiness,61-75,M,No,,Recovered,Nurse,Kolhapur
+AE-27313,2025-12-09,Dapralin,Type 2 diabetes,Dizziness,46-60,F,No,,Recovered,Patient,Belagavi
+AE-27314,2025-12-13,Velunex,Hypertension,low BP,46-60,F,No,,Recovered,Physician,Pune
+AE-27315,2026-04-28,Felbrona,Respiratory tract infection,Rash ,Unknown,M,Yes,Hospitalisation,Recovered,Nurse,Belagavi
+AE-27316,2026-09-28,Corathin,Hypercholesterolaemia,Headache,61-75,F,No,,Recovered,Nurse,Pune
+AE-27317,2026-05-22,Dapralin,Type 2 diabetes,skin rash,46-60,M,No,,Recovered,Patient,Kolhapur
+AE-27318,2026-08-03,Velunex,Hypertension,Dizzy,18-30,F,No,,Recovered,Patient,Kolhapur
+AE-27319,2026-09-01,Dapralin,Type 2 diabetes,pruritus,46-60,F,No,,Recovered,Nurse,Dharwad
+AE-27320,2025-11-28,Felbrona,Respiratory tract infection,allergy,61-75,M,No,,Recovering,Patient,Dharwad
+AE-27321,2026-01-28,Velunex,Hypertension,giddiness,46-60,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-27322,2026-05-20,Kymzora,Type 2 diabetes,Decreased appetite,31-45,F,Yes,Hospitalisation,Recovered,Patient,Other
+AE-27323,2026-05-03,Kymzora,Type 2 diabetes,Insomnia,61-75,F,Yes,Hospitalisation,Recovered,Nurse,Belagavi
+AE-27324,2026-05-03,Kymzora,Type 2 diabetes,Dyspepsia,46-60,F,No,,Recovering,Patient,Other
+AE-27325,2026-03-31,Felbrona,Respiratory tract infection,Dry mouth,46-60,F,No,,Recovered,Physician,Pune
+AE-27326,2025-11-04,Kymzora,Type 2 diabetes,Dyspepsia,61-75,M,No,,Unknown,Pharmacist,Dharwad
+AE-27327,2025-11-27,Dapralin,Type 2 diabetes,Syncope,61-75,F,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-27328,2026-01-30,Corathin,Hypercholesterolaemia,Constipation,46-60,M,No,,Not recovered,Physician,Nashik
+AE-27329,2026-10-06,Felbrona,Respiratory tract infection,Hypersensitivity,46-60,M,No,,Recovering,Physician,Belagavi
+AE-27330,2026-05-08,Kymzora,Type 2 diabetes,Injection site reaction,18-30,F,No,,Unknown,Physician,Other
+AE-27331,2026-07-27,Kymzora,Type 2 diabetes,injection site pain,46-60,Unknown,No,,Recovering,Physician,Belagavi
+AE-27332,2026-04-27,Tesorin,Allergic rhinitis,dry mouth,46-60,F,No,,Unknown,Physician,Other
+AE-27333,2026-08-06,Felbrona,Respiratory tract infection,Diarrhoea,75+,F,No,,Unknown,Pharmacist,Kolhapur
+AE-27334,2026-04-01,Dapralin,Type 2 diabetes,Hypertension,75+,M,No,,Recovering,Patient,Pune
+AE-27335,2025-11-08,Felbrona,Respiratory tract infection,hives,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27336,2026-01-02,Kymzora,Type 2 diabetes,Diarrhoea,61-75,F,No,,Recovering,Patient,Pune
+AE-27337,2026-07-17,Lomarex,Osteoarthritis pain,swelling,61-75,M,No,,Unknown,Physician,Dharwad
+AE-27338,2025-11-02,Corathin,Hypercholesterolaemia,Syncope,46-60,M,Yes,Medically important,Recovered,Physician,Nashik
+AE-27339,2026-03-12,Felbrona,Respiratory tract infection,hives,31-45,F,No,,Not recovered,Pharmacist,Belagavi
+AE-27340,2026-06-21,Dapralin,Type 2 diabetes,dizziness,46-60,F,No,,Not recovered,Patient,Pune
+AE-27341,2026-10-30,Lomarex,Osteoarthritis pain,indigestion,46-60,M,No,,Recovered,Physician,Nashik
+AE-27342,2026-08-23,Kymzora,Type 2 diabetes,felt like vomiting,18-30,M,No,,Recovered,Pharmacist,Nashik
+AE-27343,2026-10-19,Felbrona,Respiratory tract infection,Taste disturbance,31-45,M,Yes,Hospitalisation,Recovering,Nurse,Kolhapur
+AE-27344,2026-04-23,Corathin,Hypercholesterolaemia,HEADACHE,46-60,M,No,,Recovered,Patient,Belagavi
+AE-27345,2026-02-16,Velunex,Hypertension,dizziness,46-60,F,No,,Recovered,Physician,Pune
+AE-27346,2026-06-09,Kymzora,Type 2 diabetes,Vomiting,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-27347,2026-10-24,Lomarex,Osteoarthritis pain,fluid retention,46-60,F,No,,Recovering,Physician,Other
+AE-27348,2026-10-22,Velunex,Hypertension,ankle swelling,61-75,M,No,,Recovering,Pharmacist,Pune
+AE-27349,2026-01-24,Ostiva,Depression,Insomnia,Unknown,F,No,,Recovering,Physician,Belagavi
+AE-27350,2026-04-04,Lomarex,Osteoarthritis pain,skin rash,18-30,F,Yes,Hospitalisation,Not recovered,Patient,Other
+AE-27351,2026-03-01,Dapralin,Type 2 diabetes,giddiness,46-60,F,Yes,Medically important,Not recovered,Pharmacist,Pune
+AE-27352,2026-01-23,Corathin,Hypercholesterolaemia,Arthralgia,46-60,F,No,,Not recovered,Physician,Dharwad
+AE-27353,2026-05-11,Ostiva,Depression,Dizziness,31-45,F,No,,Recovering,Physician,Other
+AE-27354,2026-02-02,Felbrona,Respiratory tract infection,Taste disturbance,61-75,Unknown,No,,Unknown,Patient,Pune
+AE-27355,2025-11-05,Velunex,Hypertension,hot flush,18-30,F,No,,Recovered,Pharmacist,Nashik
+AE-27356,2026-05-10,Dapralin,Type 2 diabetes,Hypoglycaemia,31-45,Unknown,No,,Unknown,Patient,Belagavi
+AE-27357,2026-10-21,Velunex,Hypertension,Anaphylactic shock,46-60,M,Yes,Life-threatening,Not recovered,Pharmacist,Nashik
+AE-27358,2026-09-09,Tesorin,Allergic rhinitis,headache,46-60,F,No,,Recovered,Physician,Belagavi
+AE-27359,2026-05-08,Ostiva,Depression,Hyponatraemia,46-60,M,No,,Recovering,Pharmacist,Nashik
+AE-27360,2026-10-30,Tesorin,Allergic rhinitis,Headache,46-60,F,No,,Recovering,Physician,Pune
+AE-27361,2026-09-23,Felbrona,Respiratory tract infection,Nausea ,46-60,M,No,,Recovered,Nurse,Other
+AE-27362,2026-09-09,Felbrona,Respiratory tract infection,Peripheral oedema,46-60,M,No,,Not recovered,Patient,Pune
+AE-27363,2026-02-02,Velunex,Hypertension,Dizziness,61-75,F,No,,Recovered,Patient,Nashik
+AE-27364,2026-09-18,Corathin,Hypercholesterolaemia,palpitations,61-75,M,No,,Recovered,Physician,Kolhapur
+AE-27365,2025-12-02,Felbrona,Respiratory tract infection,felt like vomiting,46-60,F,No,,Recovering,Pharmacist,Pune
+AE-27366,2025-11-26,Ostiva,Depression,loss of consciousness,61-75,F,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-27367,2026-07-04,Dapralin,Type 2 diabetes,Hypotension,31-45,F,No,,Unknown,Pharmacist,Nashik
+AE-27368,2026-06-13,Velunex,Hypertension,blood pressure low,61-75,F,No,,Recovered,Pharmacist,Nashik
+AE-27369,2026-02-17,Lomarex,Osteoarthritis pain,insomnia,75+,Unknown,No,,Unknown,Pharmacist,Nashik
+AE-27370,2025-11-08,Felbrona,Respiratory tract infection,red spots on skin,18-30,F,No,,Recovered,Nurse,Pune
+AE-27371,2026-06-02,Kymzora,Type 2 diabetes,hypoglycaemia,31-45,F,No,,Recovering,Physician,Belagavi
+AE-27372,2026-09-23,Dapralin,Type 2 diabetes,rash,75+,M,No,,Recovered,Physician,Nashik
+AE-27373,2026-09-27,Ostiva,Depression,low sodium,46-60,F,No,,Not recovered,Patient,Nashik
+AE-27374,2025-12-22,Dapralin,Type 2 diabetes,Weight increased,61-75,M,No,,Not recovered,Patient,Nashik
+AE-27375,2026-05-13,Tesorin,Allergic rhinitis,Somnolence ,46-60,M,No,,Unknown,Pharmacist,Other
+AE-27376,2026-04-16,Lomarex,Osteoarthritis pain,low sugar,75+,F,No,,Recovering,Physician,Other
+AE-27377,2026-08-04,Ostiva,Depression,Hyponatraemia,46-60,F,No,,Recovered,Physician,Pune
+AE-27378,2026-08-30,Kymzora,Type 2 diabetes,Decreased appetite,46-60,M,No,,Recovered,Physician,Other
+AE-27379,2026-04-30,Felbrona,Respiratory tract infection,bad taste in mouth,18-30,M,No,,Unknown,Pharmacist,Dharwad
+AE-27380,2026-05-14,Kymzora,Type 2 diabetes,Dyspepsia,46-60,M,No,,Recovered,Physician,Pune
+AE-27381,2026-03-11,Kymzora,Type 2 diabetes,acidity,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-27382,2026-02-24,Velunex,Hypertension,Hypotension,46-60,M,No,,Recovered,Patient,Pune
+AE-27383,2025-12-16,Dapralin,Type 2 diabetes,Hypoglycaemia,61-75,F,No,,Recovered,Nurse,Kolhapur
+AE-27384,2025-12-21,Felbrona,Respiratory tract infection,Nausea,61-75,M,No,,Recovering,Patient,Other
+AE-27385,2026-03-20,Felbrona,Respiratory tract infection,Fatigue,61-75,M,No,,Recovered,Physician,Belagavi
+AE-27386,2026-08-26,Corathin,Hypercholesterolaemia,body pain,46-60,F,No,,Recovered,Nurse,Pune
+AE-27387,2026-01-04,Tesorin,Allergic rhinitis,Dry mouth,31-45,M,No,,Unknown,Pharmacist,Pune
+AE-27388,2025-12-13,Velunex,Hypertension,face went red,46-60,F,No,,Not recovered,Pharmacist,Dharwad
+AE-27389,2026-03-19,Corathin,Hypercholesterolaemia,constipation,61-75,F,No,,Recovered,Physician,Dharwad
+AE-27390,2025-12-28,Ostiva,Depression,Somnolence,46-60,M,Yes,Hospitalisation,Not recovered,Physician,Other
+AE-27391,2026-04-03,Ostiva,Depression,Hypoglycaemia,46-60,F,No,,Recovered,Physician,Other
+AE-27392,2026-10-07,Dapralin,Type 2 diabetes,muscle breakdown,46-60,F,Yes,Life-threatening,Unknown,Pharmacist,Pune
+AE-27393,2026-01-27,Dapralin,Type 2 diabetes,NAUSEA,18-30,M,No,,Recovering,Physician,Pune
+AE-27394,2026-05-21,Dapralin,Type 2 diabetes,HEADACHE,18-30,M,No,,Recovered,Physician,Other
+AE-27395,2026-03-23,Corathin,Hypercholesterolaemia,Constipated,61-75,M,No,,Unknown,Physician,Kolhapur
+AE-27396,2025-12-05,Velunex,Hypertension,Peripheral oedema,75+,M,No,,Recovering,Physician,Kolhapur
+AE-27397,2026-08-06,Tesorin,Allergic rhinitis,mouth dryness,75+,F,No,,Recovering,Pharmacist,Nashik
+AE-27398,2026-04-04,Lomarex,Osteoarthritis pain,blood in stool,46-60,F,Yes,Hospitalisation,Recovered,Patient,Pune
+AE-27399,2026-01-09,Velunex,Hypertension,head pain,46-60,M,No,,Recovered,Physician,Nashik
+AE-27400,2025-12-04,Tesorin,Allergic rhinitis,tiredness,18-30,F,No,,Recovered,Pharmacist,Other
+AE-27401,2026-06-05,Dapralin,Type 2 diabetes,muscle breakdown,61-75,M,Yes,Hospitalisation,Recovering,Physician,Other
+AE-27402,2026-09-03,Tesorin,Allergic rhinitis,Somnolence,46-60,F,No,,Recovered,Physician,Nashik
+AE-27403,2026-06-02,Dapralin,Type 2 diabetes,Hypoglycaemia,61-75,F,Yes,Medically important,Recovered,Pharmacist,Nashik
+AE-27404,2026-01-21,Dapralin,Type 2 diabetes,sugar dropped,31-45,F,No,,Recovered,Pharmacist,Pune
+AE-27405,2026-06-24,Felbrona,Respiratory tract infection,bad taste in mouth,31-45,F,No,,Not recovered,Physician,Kolhapur
+AE-27406,2025-11-18,Felbrona,Respiratory tract infection,loose stools,18-30,F,No,,Recovered,Nurse,Dharwad
+AE-27407,2026-02-05,Corathin,Hypercholesterolaemia,nausea,31-45,M,No,,Recovered,Patient,Kolhapur
+AE-27408,2026-05-03,Ostiva,Depression,giddiness,75+,M,Yes,Medically important,Recovering,Pharmacist,Other
+AE-27409,2025-11-24,Ostiva,Depression,low sodium,18-30,M,Yes,Medically important,Recovering,Physician,Dharwad
+AE-27410,2026-01-16,Corathin,Hypercholesterolaemia,Hypoglycemia,61-75,F,No,,Recovered,Physician,Other
+AE-27411,2026-01-19,Kymzora,Type 2 diabetes,Injection Site Reaction,31-45,F,No,,Recovering,Physician,Other
+AE-27412,2026-01-30,Kymzora,Type 2 diabetes,Diarrhea,61-75,M,No,,Recovered,Physician,Pune
+AE-27413,2026-03-11,Ostiva,Depression,Head ache,61-75,M,No,,Recovered,Pharmacist,Pune
+AE-27414,2026-02-27,Ostiva,Depression,sexual problems,31-45,F,No,,Recovered,Pharmacist,Other
+AE-27415,2025-11-02,Tesorin,Allergic rhinitis,Diarrhea,31-45,F,No,,Recovered,Physician,Pune
+AE-27416,2026-03-23,Kymzora,Type 2 diabetes,Constipation,46-60,M,Yes,Hospitalisation,Recovering,Physician,Other
+AE-27417,2026-07-28,Ostiva,Depression,Sexual dysfunction,75+,F,No,,Recovered,Pharmacist,Other
+AE-27418,2026-07-10,Kymzora,Type 2 diabetes,Dizzy,18-30,M,No,,Recovered,Physician,Belagavi
+AE-27419,2025-12-28,Corathin,Hypercholesterolaemia,constipation,18-30,M,No,,Recovering,Physician,Pune
+AE-27420,2026-10-07,Dapralin,Type 2 diabetes,hypoglycaemia,31-45,F,No,,Recovering,Patient,Belagavi
+AE-27421,2026-09-27,Dapralin,Type 2 diabetes,sugar dropped,31-45,M,No,,Recovering,Physician,Pune
+AE-27422,2026-01-03,Lomarex,Osteoarthritis pain,swelling,75+,Unknown,No,,Recovered,Pharmacist,Pune
+AE-27423,2026-04-22,Kymzora,Type 2 diabetes,acidity,46-60,M,No,,Recovered,Patient,Belagavi
+AE-27424,2026-07-03,Ostiva,Depression,head pain,61-75,M,No,,Recovered,Patient,Pune
+AE-27425,2026-02-14,Kymzora,Type 2 diabetes,Dyspepsia,46-60,M,No,,Recovered,Patient,Dharwad
+AE-27426,2026-04-07,Kymzora,Type 2 diabetes,Diarrhoea,61-75,F,No,,Recovered,Patient,Kolhapur
+AE-27427,2026-08-06,Corathin,Hypercholesterolaemia,muscle pain,46-60,M,No,,Recovered,Physician,Pune
+AE-27428,2026-10-26,Felbrona,Respiratory tract infection,low sodium,18-30,M,No,,Recovered,Physician,Pune
+AE-27429,2025-12-11,Ostiva,Depression,fatigue,46-60,F,No,,Not recovered,Pharmacist,Pune
+AE-27430,2026-08-09,Dapralin,Type 2 diabetes,Nausea,46-60,M,No,,Recovered,Patient,Pune
+AE-27431,2026-07-12,Kymzora,Type 2 diabetes,Hypoglycaemia,18-30,M,No,,Not recovered,Patient,Kolhapur
+AE-27432,2026-07-01,Dapralin,Type 2 diabetes,Weight increased,46-60,M,No,,Recovering,Pharmacist,Pune
+AE-27433,2026-10-18,Dapralin,Type 2 diabetes,Dizzy,46-60,F,No,,Recovered,Physician,Dharwad
+AE-27434,2026-07-15,Corathin,Hypercholesterolaemia,body pain,46-60,M,No,,Recovered,Physician,Dharwad
+AE-27435,2026-05-05,Tesorin,Allergic rhinitis,Dry mouth,46-60,F,No,,Recovered,Physician,Pune
+AE-27436,2026-10-07,Tesorin,Allergic rhinitis,head pain,18-30,M,No,,Recovered,Pharmacist,Other
+AE-27437,2026-03-24,Ostiva,Depression,Dizziness,46-60,F,No,,Recovering,Physician,Other
+AE-27438,2026-01-01,Velunex,Hypertension,swollen feet,18-30,M,No,,Recovering,Patient,Pune
+AE-27439,2026-02-17,Kymzora,Type 2 diabetes,loose stools,46-60,F,No,,Unknown,Patient,Dharwad
+AE-27440,2026-01-20,Felbrona,Respiratory tract infection,Abdominal pain,61-75,F,No,,Unknown,Nurse,Dharwad
+AE-27441,2026-03-06,Velunex,Hypertension,Hypotension,18-30,F,No,,Unknown,Patient,Pune
+AE-27442,2026-05-20,Tesorin,Allergic rhinitis,Hypotension,46-60,F,No,,Recovered,Pharmacist,Pune
+AE-27443,2026-09-08,Ostiva,Depression,Fatigue,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-27444,2026-08-04,Corathin,Hypercholesterolaemia,felt like vomiting,18-30,M,No,,Recovered,Physician,Dharwad
+AE-27445,2026-01-27,Tesorin,Allergic rhinitis,Dry mouth,18-30,M,No,,Recovered,Pharmacist,Belagavi
+AE-27446,2026-08-18,Corathin,Hypercholesterolaemia,body pain,46-60,F,Yes,Life-threatening,Recovering,Pharmacist,Nashik
+AE-27447,2026-05-06,Ostiva,Depression,reduced libido,31-45,F,Yes,Life-threatening,Recovered,Pharmacist,Pune
+AE-27448,2026-04-10,Felbrona,Respiratory tract infection,Abdominal pain,46-60,Unknown,No,,Not recovered,Patient,Nashik
+AE-27449,2026-01-22,Ostiva,Depression,Hyponatraemia,46-60,F,Yes,Hospitalisation,Recovering,Physician,Other
+AE-27450,2026-01-24,Kymzora,Type 2 diabetes,Hypoglycaemia,61-75,F,No,,Recovered,Physician,Dharwad
+AE-27451,2026-09-09,Kymzora,Type 2 diabetes,pancreatitis,61-75,M,Yes,Life-threatening,Recovered,Nurse,Nashik
+AE-27452,2026-07-17,Corathin,Hypercholesterolaemia,muscle pain,46-60,Unknown,No,,Not recovered,Patient,Other
+AE-27453,2025-11-12,Tesorin,Allergic rhinitis,Tired,46-60,M,No,,Unknown,Nurse,Pune
+AE-27454,2026-07-20,Felbrona,Respiratory tract infection,Rash,46-60,M,No,,Not recovered,Pharmacist,Dharwad
+AE-27455,2026-03-11,Corathin,Hypercholesterolaemia,Headache,31-45,F,No,,Not recovered,Patient,Other
+AE-27456,2026-06-20,Kymzora,Type 2 diabetes,Dyspepsia ,31-45,M,No,,Recovering,Physician,Other
+AE-27457,2026-06-14,Lomarex,Osteoarthritis pain,Rash,61-75,M,No,,Not recovered,Patient,Other
+AE-27458,2026-02-14,Velunex,Hypertension,Flushing,61-75,F,No,,Recovering,Patient,Pune
+AE-27459,2026-01-17,Kymzora,Type 2 diabetes,Rash ,31-45,Unknown,No,,Unknown,Nurse,Other
+AE-27460,2025-12-04,Corathin,Hypercholesterolaemia,Head ache,46-60,M,No,,Unknown,Pharmacist,Belagavi
+AE-27461,2026-01-02,Kymzora,Type 2 diabetes,sleeplessness,31-45,M,No,,Recovering,Pharmacist,Other
+AE-27462,2026-03-07,Velunex,Hypertension,Dizziness,31-45,M,No,,Recovered,Pharmacist,Belagavi
+AE-27463,2026-02-11,Felbrona,Respiratory tract infection,abd pain,46-60,F,No,,Not recovered,Nurse,Pune
+AE-27464,2026-06-15,Felbrona,Respiratory tract infection,low sodium,61-75,F,No,,Recovering,Physician,Dharwad
+AE-27465,2026-08-05,Kymzora,Type 2 diabetes,injection site pain,75+,F,Yes,Life-threatening,Not recovered,Patient,Nashik
+AE-27466,2026-05-26,Kymzora,Type 2 diabetes,Hypotension,18-30,M,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-27467,2026-07-16,Velunex,Hypertension,felt like vomiting,31-45,M,No,,Recovered,Patient,Dharwad
+AE-27468,2026-10-03,Lomarex,Osteoarthritis pain,felt like vomiting,46-60,M,No,,Recovered,Pharmacist,Dharwad
+AE-27469,2026-02-23,Velunex,Hypertension,Hypoglycemia,46-60,M,No,,Unknown,Pharmacist,Pune
+AE-27470,2026-05-31,Felbrona,Respiratory tract infection,tummy ache,61-75,F,No,,Recovered,Pharmacist,Kolhapur
+AE-27471,2026-10-07,Dapralin,Type 2 diabetes,Hypoglycemia,46-60,F,No,,Recovered,Physician,Other
+AE-27472,2026-06-05,Velunex,Hypertension,Peripheral oedema,31-45,F,No,,Recovered,Physician,Kolhapur
+AE-27473,2025-12-10,Corathin,Hypercholesterolaemia,Myalgia,46-60,M,No,,Recovered,Physician,Kolhapur
+AE-27474,2025-11-22,Kymzora,Type 2 diabetes,body pain,31-45,M,No,,Recovered,Pharmacist,Pune
+AE-27475,2025-12-13,Kymzora,Type 2 diabetes,Weight increased,18-30,M,No,,Unknown,Physician,Pune
+AE-27476,2026-06-05,Felbrona,Respiratory tract infection,Diarrhoea,61-75,F,No,,Recovering,Patient,Pune
+AE-27477,2026-01-21,Tesorin,Allergic rhinitis,dry mouth,46-60,M,No,,Recovered,Patient,Other
+AE-27478,2026-10-05,Lomarex,Osteoarthritis pain,Taste disturbance,18-30,F,No,,Recovering,Patient,Pune
+AE-27479,2026-01-27,Dapralin,Type 2 diabetes,Nausea ,31-45,F,No,,Recovered,Patient,Belagavi
+AE-27480,2025-11-12,Lomarex,Osteoarthritis pain,Hypertension,61-75,F,No,,Recovered,Nurse,Pune
+AE-27481,2025-11-11,Ostiva,Depression,Insomnia,46-60,M,No,,Recovering,Patient,Other
+AE-27482,2026-04-04,Dapralin,Type 2 diabetes,Nausea,18-30,M,No,,Recovered,Pharmacist,Other
+AE-27483,2026-07-06,Tesorin,Allergic rhinitis,Dry mouth,75+,F,No,,Recovered,Patient,Kolhapur
+AE-27484,2026-08-27,Velunex,Hypertension,Hypotension,46-60,M,No,,Recovered,Physician,Belagavi
+AE-27485,2026-04-30,Velunex,Hypertension,nausea,18-30,F,No,,Recovering,Physician,Other
+AE-27486,2026-09-12,Kymzora,Type 2 diabetes,Anaphylactic reaction,18-30,M,Yes,Medically important,Unknown,Nurse,Kolhapur
+AE-27487,2025-12-07,Ostiva,Depression,Headache,61-75,M,Yes,Life-threatening,Not recovered,Physician,Kolhapur
+AE-27488,2026-03-15,Lomarex,Osteoarthritis pain,Nausea,61-75,M,No,,Recovering,Pharmacist,Other
+AE-27489,2026-07-17,Kymzora,Type 2 diabetes,PANCREATITIS,18-30,M,Yes,Hospitalisation,Recovered,Pharmacist,Other
+AE-27490,2025-11-21,Velunex,Hypertension,fatigue,46-60,Unknown,No,,Unknown,Pharmacist,Other
+AE-27491,2026-01-10,Corathin,Hypercholesterolaemia,muscle pain,31-45,F,No,,Recovering,Pharmacist,Pune
+AE-27492,2025-12-27,Lomarex,Osteoarthritis pain,skin rash,46-60,M,Yes,Life-threatening,Recovering,Patient,Pune
+AE-27493,2026-07-19,Felbrona,Respiratory tract infection,Nausea,31-45,F,No,,Recovered,Physician,Belagavi
+AE-27494,2026-01-12,Velunex,Hypertension,ankle swelling,31-45,F,No,,Recovered,Physician,Pune
+AE-27495,2026-04-13,Dapralin,Type 2 diabetes,Rash,31-45,M,No,,Recovering,Patient,Belagavi
+AE-27496,2025-12-20,Kymzora,Type 2 diabetes,Injection site reaction,31-45,M,No,,Recovered,Physician,Pune
+AE-27497,2026-03-14,Kymzora,Type 2 diabetes,low sodium,46-60,F,No,,Recovered,Physician,Kolhapur
+AE-27498,2026-09-19,Velunex,Hypertension,swollen feet,61-75,F,No,,Not recovered,Physician,Pune
+AE-27499,2026-08-04,Ostiva,Depression,Sexual dysfunction,18-30,F,No,,Unknown,Nurse,Other
+AE-27500,2026-09-09,Lomarex,Osteoarthritis pain,NAUSEA,31-45,M,No,,Recovering,Patient,Other
+AE-27501,2026-07-11,Lomarex,Osteoarthritis pain,Oedema,46-60,M,No,,Recovered,Pharmacist,Pune
+AE-27502,2026-06-03,Velunex,Hypertension,hot flush,61-75,F,No,,Recovered,Physician,Other
+AE-27503,2026-04-20,Tesorin,Allergic rhinitis,Somnolence,61-75,F,No,,Not recovered,Physician,Dharwad
+AE-27504,2025-12-11,Velunex,Hypertension,heart racing,46-60,M,No,,Recovered,Physician,Pune
+AE-27505,2026-08-11,Kymzora,Type 2 diabetes,acidity,46-60,F,No,,Recovering,Pharmacist,Pune
+AE-27506,2026-07-11,Velunex,Hypertension,low BP,18-30,F,No,,Unknown,Patient,Pune
+AE-27507,2026-10-26,Ostiva,Depression,Headache,61-75,F,No,,Recovering,Physician,Other
+AE-27508,2025-12-25,Kymzora,Type 2 diabetes,heartburn,61-75,F,No,,Recovering,Physician,Other
+AE-27509,2026-01-11,Corathin,Hypercholesterolaemia,felt like vomiting,31-45,M,No,,Recovered,Nurse,Kolhapur
+AE-27510,2026-02-15,Felbrona,Respiratory tract infection,NAUSEA,Unknown,M,No,,Recovering,Patient,Kolhapur
+AE-27511,2025-11-08,Felbrona,Respiratory tract infection,NAUSEA,31-45,M,No,,Recovered,Patient,Belagavi
+AE-27512,2026-08-06,Corathin,Hypercholesterolaemia,head pain,46-60,F,No,,Recovered,Pharmacist,Nashik
+AE-27513,2026-06-27,Lomarex,Osteoarthritis pain,fluid retention,46-60,M,No,,Recovering,Pharmacist,Belagavi
+AE-27514,2026-08-15,Lomarex,Osteoarthritis pain,Nausea,18-30,F,No,,Not recovered,Pharmacist,Pune
+AE-27515,2026-09-18,Velunex,Hypertension,Headache,46-60,M,No,,Recovered,Patient,Dharwad
+AE-27516,2026-10-03,Felbrona,Respiratory tract infection,PANCREATITIS,31-45,F,Yes,Hospitalisation,Recovered,Physician,Kolhapur
+AE-27517,2026-07-03,Dapralin,Type 2 diabetes,Nausea,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-27518,2026-03-14,Corathin,Hypercholesterolaemia,Nausea,31-45,M,Yes,Medically important,Recovered,Physician,Nashik
+AE-27519,2026-06-22,Tesorin,Allergic rhinitis,Somnolence ,31-45,F,No,,Recovered,Pharmacist,Dharwad
+AE-27520,2026-07-11,Corathin,Hypercholesterolaemia,Constipation,61-75,Unknown,No,,Recovered,Physician,Other
+AE-27521,2026-09-02,Felbrona,Respiratory tract infection,allergic reaction,31-45,M,Yes,Hospitalisation,Recovering,Patient,Nashik
+AE-27522,2025-11-22,Dapralin,Type 2 diabetes,Hypoglycaemia,31-45,F,No,,Recovered,Patient,Kolhapur
+AE-27523,2026-08-27,Kymzora,Type 2 diabetes,Acute pancreatitis,18-30,M,Yes,Medically important,Recovered,Physician,Pune
+AE-27524,2026-05-18,Lomarex,Osteoarthritis pain,Oedema,Unknown,F,Yes,Medically important,Recovering,Pharmacist,Nashik
+AE-27525,2026-04-18,Tesorin,Allergic rhinitis,Head ache,Unknown,F,No,,Not recovered,Physician,Belagavi
+AE-27526,2026-06-06,Kymzora,Type 2 diabetes,Decreased appetite,75+,F,No,,Recovering,Pharmacist,Pune
+AE-27527,2026-05-17,Lomarex,Osteoarthritis pain,abd pain,61-75,M,Yes,Medically important,Recovered,Pharmacist,Pune
+AE-27528,2026-09-18,Velunex,Hypertension,Palpitations,31-45,M,No,,Recovering,Nurse,Belagavi
+AE-27529,2026-10-17,Kymzora,Type 2 diabetes,fast heartbeat,46-60,M,No,,Recovered,Nurse,Nashik
+AE-27530,2026-10-12,Kymzora,Type 2 diabetes,GI bleed,61-75,F,Yes,Medically important,Recovered,Patient,Nashik
+AE-27531,2026-02-13,Tesorin,Allergic rhinitis,Headache,18-30,M,No,,Recovered,Nurse,Belagavi
+AE-27532,2026-03-25,Dapralin,Type 2 diabetes,Nausea,46-60,M,No,,Recovered,Nurse,Other
+AE-27533,2025-11-18,Corathin,Hypercholesterolaemia,raised liver enzymes,18-30,M,No,,Recovered,Patient,Kolhapur
+AE-27534,2025-11-10,Corathin,Hypercholesterolaemia,Hypoglycaemia,46-60,F,No,,Recovered,Nurse,Belagavi
+AE-27535,2026-03-12,Dapralin,Type 2 diabetes,gained weight,61-75,F,No,,Recovered,Patient,Pune
+AE-27536,2026-05-31,Tesorin,Allergic rhinitis,dizziness,46-60,F,No,,Not recovered,Patient,Dharwad
+AE-27537,2026-06-22,Dapralin,Type 2 diabetes,Nausea,Unknown,Unknown,No,,Unknown,Patient,Nashik
+AE-27538,2025-11-19,Lomarex,Osteoarthritis pain,Dyspepsia,46-60,F,No,,Recovered,Physician,Nashik
+AE-27539,2026-02-18,Kymzora,Type 2 diabetes,Hypoglycaemia,75+,F,Yes,Hospitalisation,Recovered,Physician,Pune
+AE-27540,2026-05-30,Tesorin,Allergic rhinitis,Dry mouth,31-45,M,No,,Recovered,Physician,Other
+AE-27541,2026-04-22,Felbrona,Respiratory tract infection,loose motions,61-75,F,No,,Unknown,Patient,Other
+AE-27542,2026-04-07,Velunex,Hypertension,Hypotension,31-45,F,No,,Recovered,Patient,Pune
+AE-27543,2026-10-17,Felbrona,Respiratory tract infection,Urticaria,Unknown,M,No,,Recovered,Pharmacist,Other
+AE-27544,2026-09-27,Ostiva,Depression,Hyponatraemia,46-60,M,No,,Recovered,Pharmacist,Pune
+AE-27545,2025-12-21,Felbrona,Respiratory tract infection,Taste disturbance,Unknown,M,No,,Recovered,Physician,Pune
+AE-27546,2026-04-30,Velunex,Hypertension,Fatigue,46-60,F,No,,Recovering,Physician,Other
+AE-27547,2025-12-12,Corathin,Hypercholesterolaemia,Headache,46-60,M,No,,Recovered,Pharmacist,Nashik
+AE-27548,2026-01-30,Kymzora,Type 2 diabetes,Vomitting,18-30,F,No,,Recovering,Physician,Dharwad
+AE-27549,2026-07-19,Kymzora,Type 2 diabetes,Dyspepsia,61-75,M,No,,Unknown,Nurse,Pune
+AE-27550,2026-03-09,Kymzora,Type 2 diabetes,Diarrhoea,31-45,F,No,,Not recovered,Physician,Dharwad
+AE-27551,2026-02-24,Kymzora,Type 2 diabetes,emesis,46-60,F,Yes,Hospitalisation,Not recovered,Patient,Belagavi
+AE-27552,2026-03-27,Ostiva,Depression,dizziness,75+,Unknown,No,,Recovered,Pharmacist,Other
+AE-27553,2026-10-05,Corathin,Hypercholesterolaemia,Constipated,75+,M,No,,Unknown,Physician,Pune
+AE-27554,2026-02-09,Kymzora,Type 2 diabetes,constipation,18-30,F,No,,Not recovered,Patient,Kolhapur
+AE-27555,2026-06-10,Corathin,Hypercholesterolaemia,NAUSEA,31-45,M,No,,Recovering,Patient,Nashik
+AE-27556,2026-09-05,Felbrona,Respiratory tract infection,Acute pancreatitis,31-45,M,Yes,Hospitalisation,Not recovered,Pharmacist,Other
+AE-27557,2026-04-24,Lomarex,Osteoarthritis pain,NAUSEA,31-45,F,No,,Recovered,Physician,Other
+AE-27558,2026-05-02,Felbrona,Respiratory tract infection,abd pain,31-45,F,No,,Unknown,Physician,Belagavi
+AE-27559,2025-11-08,Kymzora,Type 2 diabetes,constipation,61-75,F,No,,Recovered,Physician,Other
+AE-27560,2026-05-12,Felbrona,Respiratory tract infection,skin rash,31-45,F,No,,Recovering,Patient,Other
+AE-27561,2026-10-21,Kymzora,Type 2 diabetes,raised liver enzymes,31-45,M,No,,Recovered,Patient,Pune
+AE-27562,2025-12-15,Ostiva,Depression,hypoglycaemia,Unknown,M,No,,Recovering,Pharmacist,Kolhapur
+AE-27563,2026-03-25,Velunex,Hypertension,swollen feet,31-45,F,Yes,Hospitalisation,Recovered,Pharmacist,Pune
+AE-27564,2026-05-08,Kymzora,Type 2 diabetes,Palpitations,61-75,M,No,,Recovering,Nurse,Other
+AE-27565,2026-06-21,Tesorin,Allergic rhinitis,weakness,Unknown,F,No,,Unknown,Patient,Nashik
+AE-27566,2026-02-14,Kymzora,Type 2 diabetes,Hypoglycaemia,75+,F,No,,Recovered,Pharmacist,Dharwad
+AE-27567,2025-12-21,Kymzora,Type 2 diabetes,constipation,Unknown,M,No,,Recovering,Pharmacist,Pune
+AE-27568,2026-09-19,Velunex,Hypertension,Edema,18-30,F,No,,Recovered,Nurse,Kolhapur
+AE-27569,2026-05-01,Felbrona,Respiratory tract infection,Nausea,61-75,M,No,,Recovered,Pharmacist,Pune
+AE-27570,2026-04-23,Felbrona,Respiratory tract infection,dry mouth,46-60,F,No,,Recovered,Pharmacist,Other
+AE-27571,2026-08-23,Corathin,Hypercholesterolaemia,Constipation,46-60,M,No,,Recovered,Physician,Kolhapur
+AE-27572,2026-01-10,Tesorin,Allergic rhinitis,Fatigue,31-45,M,No,,Recovering,Physician,Belagavi
+AE-27573,2026-09-30,Kymzora,Type 2 diabetes,swollen feet,46-60,M,No,,Recovered,Patient,Pune
+AE-27574,2026-01-27,Tesorin,Allergic rhinitis,Somnolence ,46-60,F,No,,Unknown,Physician,Pune
+AE-27575,2026-02-02,Lomarex,Osteoarthritis pain,Injection Site Reaction,61-75,M,No,,Unknown,Pharmacist,Belagavi
+AE-27576,2026-06-13,Felbrona,Respiratory tract infection,Taste disturbance,18-30,F,No,,Recovered,Physician,Other
+AE-27577,2026-02-24,Lomarex,Osteoarthritis pain,BP increased,46-60,F,No,,Recovered,Pharmacist,Nashik
+AE-27578,2025-12-30,Kymzora,Type 2 diabetes,acidity,61-75,F,Yes,Hospitalisation,Recovered,Patient,Nashik
+AE-27579,2026-03-19,Corathin,Hypercholesterolaemia,Constipated,61-75,M,No,,Recovered,Nurse,Nashik
+AE-27580,2025-12-25,Tesorin,Allergic rhinitis,LFT abnormal,61-75,F,No,,Recovering,Physician,Other
+AE-27581,2025-12-18,Lomarex,Osteoarthritis pain,Rash,46-60,M,No,,Recovering,Pharmacist,Belagavi
+AE-27582,2025-11-27,Felbrona,Respiratory tract infection,fainted,Unknown,M,Yes,Medically important,Unknown,Patient,Nashik
+AE-27583,2026-03-03,Lomarex,Osteoarthritis pain,acidity,18-30,M,Yes,Life-threatening,Recovered,Patient,Pune
+AE-27584,2026-04-24,Tesorin,Allergic rhinitis,Headache,31-45,M,No,,Recovering,Nurse,Pune
+AE-27585,2026-01-16,Kymzora,Type 2 diabetes,Dyspepsia,61-75,F,No,,Recovered,Pharmacist,Pune
+AE-27586,2026-08-21,Felbrona,Respiratory tract infection,ankle swelling,46-60,M,Yes,Medically important,Recovered,Physician,Belagavi
+AE-27587,2026-08-13,Corathin,Hypercholesterolaemia,Headache,31-45,M,No,,Recovered,Physician,Kolhapur
+AE-27588,2026-10-01,Ostiva,Depression,Dizziness,18-30,F,No,,Recovered,Patient,Nashik
+AE-27589,2026-08-03,Lomarex,Osteoarthritis pain,Oedema,Unknown,F,No,,Recovered,Pharmacist,Pune
+AE-27590,2026-08-16,Dapralin,Type 2 diabetes,Weight increased,61-75,F,No,,Recovering,Pharmacist,Pune
+AE-27591,2025-11-09,Ostiva,Depression,giddiness,18-30,M,No,,Recovered,Pharmacist,Other
+AE-27592,2025-12-02,Kymzora,Type 2 diabetes,Decreased appetite,31-45,M,No,,Recovered,Nurse,Kolhapur
+AE-27593,2026-03-23,Lomarex,Osteoarthritis pain,Rash ,Unknown,F,No,,Recovered,Nurse,Other
+AE-27594,2026-04-23,Kymzora,Type 2 diabetes,Constipated,46-60,F,No,,Unknown,Patient,Pune
+AE-27595,2026-02-13,Kymzora,Type 2 diabetes,Vomiting,61-75,F,No,,Recovering,Pharmacist,Nashik
+AE-27596,2026-02-11,Corathin,Hypercholesterolaemia,constipation,Unknown,F,No,,Recovered,Pharmacist,Belagavi
+AE-27597,2026-04-29,Velunex,Hypertension,Head ache,75+,F,No,,Recovered,Physician,Other
+AE-27598,2026-07-17,Kymzora,Type 2 diabetes,emesis,46-60,F,No,,Recovering,Pharmacist,Dharwad
+AE-27599,2026-01-21,Velunex,Hypertension,Dizziness,18-30,F,No,,Unknown,Physician,Pune

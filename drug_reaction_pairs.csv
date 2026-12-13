@@ -1,0 +1,213 @@
+product,reaction,listed,reports,serious,serious_pct,prr
+Velunex,Peripheral oedema,Listed,37,1,2.7,52.67
+Corathin,Constipation,Listed,34,2,5.88,7.93
+Kymzora,Hypoglycaemia,Listed,34,4,11.76,4.59
+Dapralin,Dizziness,Listed,33,4,12.12,5.07
+Kymzora,Dyspepsia,Listed,33,4,12.12,4.58
+Lomarex,Gastrointestinal haemorrhage,Listed,33,33,100.0,52.3
+Velunex,Dizziness,Listed,33,2,6.06,3.55
+Velunex,Fatigue,Listed,33,4,12.12,6.26
+Lomarex,Hypertension,Listed,31,5,16.13,39.3
+Dapralin,Weight increased,Listed,30,2,6.67,61.07
+Lomarex,Dyspepsia,Listed,30,4,13.33,5.0
+Dapralin,Rash,Listed,29,2,6.9,4.72
+Kymzora,Diarrhoea,Listed,29,3,10.34,5.03
+Felbrona,Taste disturbance,Listed,28,2,7.14,24.36
+Ostiva,Insomnia,Listed,28,5,17.86,29.44
+Corathin,Myalgia,Listed,27,1,3.7,20.3
+Felbrona,Hypersensitivity,Listed,27,1,3.7,37.59
+Velunex,Hypotension,Listed,27,2,7.41,30.75
+Dapralin,Hypoglycaemia,Listed,26,1,3.85,4.81
+Dapralin,Nausea,Listed,26,3,11.54,1.84
+Kymzora,Nausea,Listed,26,2,7.69,1.1
+Lomarex,Rash,Listed,26,3,11.54,3.11
+Ostiva,Sexual dysfunction,Listed,26,2,7.69,72.9
+Corathin,Headache,Listed,25,4,16.0,2.29
+Felbrona,Abdominal pain,Listed,25,1,4.0,6.44
+Kymzora,Injection site reaction,Listed,25,3,12.0,15.19
+Kymzora,Vomiting,Listed,25,1,4.0,15.19
+Lomarex,Nausea,Listed,25,2,8.0,1.37
+Lomarex,Oedema,Listed,25,1,4.0,31.7
+Ostiva,Somnolence,Listed,25,2,8.0,8.41
+Tesorin,Headache,Listed,25,3,12.0,4.24
+Velunex,Headache,Listed,24,2,8.33,1.82
+Corathin,Hepatic enzyme increased,Listed,23,2,8.7,22.23
+Corathin,Nausea,Listed,23,2,8.7,1.32
+Lomarex,Abdominal pain,Listed,23,3,13.04,5.03
+Tesorin,Dry mouth,Listed,23,3,13.04,48.14
+Tesorin,Somnolence,Listed,23,2,8.7,10.7
+Corathin,Arthralgia,Listed,22,1,4.55,21.27
+Felbrona,Nausea,Listed,22,3,13.64,1.29
+Kymzora,Decreased appetite,Listed,22,3,13.64,15.28
+Velunex,Palpitations,Listed,22,1,4.55,13.92
+Corathin,Rhabdomyolysis,Listed,21,21,100.0,20.3
+Felbrona,Diarrhoea,Listed,21,2,9.52,4.06
+Kymzora,Constipation,Listed,21,2,9.52,2.43
+Ostiva,Headache,Listed,21,3,14.29,2.26
+Tesorin,Fatigue,Listed,21,2,9.52,6.28
+Velunex,Flushing,Listed,21,0,0.0,17.08
+Felbrona,Rash,Listed,20,5,25.0,2.36
+Kymzora,Pancreatitis,Unlisted,20,20,100.0,9.72
+Ostiva,Hyponatraemia,Listed,20,2,10.0,14.02
+Felbrona,Urticaria,Listed,18,0,0.0,25.06
+Ostiva,Nausea,Listed,16,3,18.75,1.08
+Ostiva,Dizziness,Listed,15,1,6.67,1.78
+Velunex,Syncope,Unlisted,12,12,100.0,9.76
+Corathin,Pruritus,Unlisted,4,0,0.0,3.38
+Corathin,Hypoglycaemia,Unlisted,3,0,0.0,0.3
+Corathin,Pancreatitis,Unlisted,3,3,100.0,0.75
+Dapralin,Hyponatraemia,Unlisted,3,0,0.0,0.84
+Dapralin,Pruritus,Unlisted,3,0,0.0,2.71
+Felbrona,Decreased appetite,Unlisted,3,0,0.0,0.8
+Felbrona,Dry mouth,Unlisted,3,1,33.33,0.8
+Felbrona,Fatigue,Unlisted,3,0,0.0,0.35
+Felbrona,Hypertension,Unlisted,3,0,0.0,0.63
+Felbrona,Hyponatraemia,Unlisted,3,0,0.0,0.72
+Felbrona,Pancreatitis,Unlisted,3,3,100.0,0.77
+Felbrona,Peripheral oedema,Unlisted,3,1,33.33,0.55
+Kymzora,Palpitations,Unlisted,3,0,0.0,0.52
+Kymzora,Urticaria,Unlisted,3,0,0.0,0.73
+Lomarex,Insomnia,Unlisted,3,0,0.0,0.58
+Ostiva,Constipation,Unlisted,3,0,0.0,0.42
+Ostiva,Fatigue,Unlisted,3,0,0.0,0.42
+Velunex,Rash,Unlisted,3,0,0.0,0.22
+Velunex,Vomiting,Unlisted,3,0,0.0,0.57
+Corathin,Somnolence,Unlisted,2,0,0.0,0.28
+Dapralin,Arthralgia,Unlisted,2,0,0.0,0.6
+Dapralin,Constipation,Unlisted,2,0,0.0,0.27
+Dapralin,Decreased appetite,Unlisted,2,0,0.0,0.6
+Dapralin,Diarrhoea,Unlisted,2,0,0.0,0.3
+Dapralin,Hypotension,Unlisted,2,0,0.0,0.54
+Dapralin,Oedema,Unlisted,2,0,0.0,0.58
+Dapralin,Rhabdomyolysis,Unlisted,2,2,100.0,0.63
+Dapralin,Vomiting,Unlisted,2,0,0.0,0.53
+Felbrona,Arthralgia,Unlisted,2,1,50.0,0.52
+Felbrona,Hepatic enzyme increased,Unlisted,2,0,0.0,0.5
+Felbrona,Palpitations,Unlisted,2,0,0.0,0.48
+Felbrona,Rhabdomyolysis,Unlisted,2,2,100.0,0.54
+Kymzora,Flushing,Unlisted,2,0,0.0,0.37
+Kymzora,Hepatic enzyme increased,Unlisted,2,0,0.0,0.35
+Kymzora,Hypersensitivity,Unlisted,2,0,0.0,0.32
+Kymzora,Hyponatraemia,Unlisted,2,0,0.0,0.32
+Kymzora,Insomnia,Unlisted,2,1,50.0,0.29
+Kymzora,Rhabdomyolysis,Unlisted,2,2,100.0,0.37
+Kymzora,Sexual dysfunction,Unlisted,2,0,0.0,0.36
+Kymzora,Taste disturbance,Unlisted,2,0,0.0,0.29
+Kymzora,Weight increased,Unlisted,2,1,50.0,0.3
+Lomarex,Constipation,Unlisted,2,0,0.0,0.21
+Lomarex,Diarrhoea,Unlisted,2,1,50.0,0.23
+Lomarex,Hypoglycaemia,Unlisted,2,0,0.0,0.19
+Lomarex,Injection site reaction,Unlisted,2,0,0.0,0.41
+Lomarex,Pruritus,Unlisted,2,0,0.0,1.27
+Ostiva,Dry mouth,Unlisted,2,0,0.0,0.62
+Ostiva,Hypoglycaemia,Unlisted,2,0,0.0,0.25
+Ostiva,Myalgia,Unlisted,2,0,0.0,0.49
+Tesorin,Diarrhoea,Unlisted,2,0,0.0,0.46
+Tesorin,Flushing,Unlisted,2,0,0.0,0.97
+Tesorin,Injection site reaction,Unlisted,2,0,0.0,0.81
+Tesorin,Myalgia,Unlisted,2,0,0.0,0.74
+Tesorin,Taste disturbance,Unlisted,2,0,0.0,0.74
+Velunex,Anaphylactic reaction,Unlisted,2,2,100.0,2.28
+Velunex,Dyspepsia,Unlisted,2,0,0.0,0.17
+Velunex,Hypersensitivity,Unlisted,2,0,0.0,0.38
+Velunex,Hyponatraemia,Unlisted,2,0,0.0,0.38
+Velunex,Myalgia,Unlisted,2,2,100.0,0.33
+Velunex,Nausea,Unlisted,2,0,0.0,0.08
+Velunex,Pancreatitis,Unlisted,2,2,100.0,0.41
+Velunex,Taste disturbance,Unlisted,2,0,0.0,0.33
+Corathin,Abdominal pain,Unlisted,1,0,0.0,0.13
+Corathin,Anaphylactic reaction,Unlisted,1,1,100.0,1.13
+Corathin,Diarrhoea,Unlisted,1,0,0.0,0.12
+Corathin,Dizziness,Unlisted,1,0,0.0,0.08
+Corathin,Dry mouth,Unlisted,1,0,0.0,0.24
+Corathin,Dyspepsia,Unlisted,1,0,0.0,0.1
+Corathin,Fatigue,Unlisted,1,0,0.0,0.11
+Corathin,Flushing,Unlisted,1,0,0.0,0.25
+Corathin,Gastrointestinal haemorrhage,Unlisted,1,1,100.0,0.19
+Corathin,Hypertension,Unlisted,1,0,0.0,0.19
+Corathin,Hypotension,Unlisted,1,0,0.0,0.22
+Corathin,Injection site reaction,Unlisted,1,0,0.0,0.21
+Corathin,Insomnia,Unlisted,1,0,0.0,0.19
+Corathin,Oedema,Unlisted,1,0,0.0,0.23
+Corathin,Palpitations,Unlisted,1,0,0.0,0.23
+Corathin,Syncope,Unlisted,1,1,100.0,0.38
+Corathin,Taste disturbance,Unlisted,1,0,0.0,0.19
+Corathin,Vomiting,Unlisted,1,0,0.0,0.21
+Corathin,Weight increased,Unlisted,1,0,0.0,0.21
+Dapralin,Anaphylactic reaction,Unlisted,1,1,100.0,1.36
+Dapralin,Flushing,Unlisted,1,0,0.0,0.3
+Dapralin,Headache,Unlisted,1,0,0.0,0.08
+Dapralin,Hepatic enzyme increased,Unlisted,1,0,0.0,0.28
+Dapralin,Hypertension,Unlisted,1,0,0.0,0.23
+Dapralin,Insomnia,Unlisted,1,0,0.0,0.23
+Dapralin,Palpitations,Unlisted,1,0,0.0,0.27
+Dapralin,Pancreatitis,Unlisted,1,1,100.0,0.28
+Dapralin,Syncope,Unlisted,1,1,100.0,0.45
+Felbrona,Anaphylactic reaction,Unlisted,1,1,100.0,1.16
+Felbrona,Dizziness,Unlisted,1,0,0.0,0.08
+Felbrona,Dyspepsia,Unlisted,1,0,0.0,0.1
+Felbrona,Headache,Unlisted,1,0,0.0,0.07
+Felbrona,Hypoglycaemia,Unlisted,1,0,0.0,0.1
+Felbrona,Injection site reaction,Unlisted,1,0,0.0,0.22
+Felbrona,Insomnia,Unlisted,1,0,0.0,0.2
+Felbrona,Myalgia,Unlisted,1,0,0.0,0.2
+Felbrona,Syncope,Unlisted,1,1,100.0,0.39
+Felbrona,Vomiting,Unlisted,1,0,0.0,0.22
+Felbrona,Weight increased,Unlisted,1,0,0.0,0.21
+Kymzora,Abdominal pain,Unlisted,1,0,0.0,0.1
+Kymzora,Anaphylactic reaction,Unlisted,1,1,100.0,0.81
+Kymzora,Arthralgia,Unlisted,1,0,0.0,0.17
+Kymzora,Dizziness,Unlisted,1,0,0.0,0.06
+Kymzora,Fatigue,Unlisted,1,0,0.0,0.08
+Kymzora,Gastrointestinal haemorrhage,Unlisted,1,1,100.0,0.14
+Kymzora,Headache,Unlisted,1,0,0.0,0.05
+Kymzora,Hypotension,Unlisted,1,1,100.0,0.16
+Kymzora,Myalgia,Unlisted,1,0,0.0,0.14
+Kymzora,Oedema,Unlisted,1,0,0.0,0.17
+Kymzora,Peripheral oedema,Unlisted,1,0,0.0,0.12
+Kymzora,Pruritus,Unlisted,1,0,0.0,0.44
+Kymzora,Rash,Unlisted,1,0,0.0,0.06
+Kymzora,Syncope,Unlisted,1,1,100.0,0.27
+Lomarex,Arthralgia,Unlisted,1,0,0.0,0.23
+Lomarex,Decreased appetite,Unlisted,1,0,0.0,0.23
+Lomarex,Dizziness,Unlisted,1,1,100.0,0.07
+Lomarex,Fatigue,Unlisted,1,0,0.0,0.1
+Lomarex,Headache,Unlisted,1,0,0.0,0.06
+Lomarex,Hepatic enzyme increased,Unlisted,1,0,0.0,0.22
+Lomarex,Hyponatraemia,Unlisted,1,0,0.0,0.2
+Lomarex,Myalgia,Unlisted,1,0,0.0,0.18
+Lomarex,Palpitations,Unlisted,1,0,0.0,0.21
+Lomarex,Syncope,Unlisted,1,1,100.0,0.35
+Lomarex,Taste disturbance,Unlisted,1,0,0.0,0.18
+Lomarex,Vomiting,Unlisted,1,0,0.0,0.2
+Ostiva,Abdominal pain,Unlisted,1,0,0.0,0.16
+Ostiva,Flushing,Unlisted,1,0,0.0,0.31
+Ostiva,Gastrointestinal haemorrhage,Unlisted,1,1,100.0,0.23
+Ostiva,Hypersensitivity,Unlisted,1,0,0.0,0.27
+Ostiva,Injection site reaction,Unlisted,1,0,0.0,0.26
+Ostiva,Pruritus,Unlisted,1,0,0.0,0.76
+Ostiva,Syncope,Unlisted,1,1,100.0,0.47
+Tesorin,Abdominal pain,Unlisted,1,0,0.0,0.25
+Tesorin,Anaphylactic reaction,Unlisted,1,1,100.0,2.09
+Tesorin,Constipation,Unlisted,1,0,0.0,0.2
+Tesorin,Dizziness,Unlisted,1,0,0.0,0.15
+Tesorin,Dyspepsia,Unlisted,1,0,0.0,0.19
+Tesorin,Hepatic enzyme increased,Unlisted,1,0,0.0,0.43
+Tesorin,Hypoglycaemia,Unlisted,1,0,0.0,0.18
+Tesorin,Hyponatraemia,Unlisted,1,0,0.0,0.41
+Tesorin,Hypotension,Unlisted,1,0,0.0,0.41
+Tesorin,Nausea,Unlisted,1,0,0.0,0.09
+Tesorin,Palpitations,Unlisted,1,0,0.0,0.42
+Tesorin,Pancreatitis,Unlisted,1,1,100.0,0.43
+Tesorin,Pruritus,Unlisted,1,0,0.0,1.14
+Tesorin,Rhabdomyolysis,Unlisted,1,1,100.0,0.47
+Tesorin,Syncope,Unlisted,1,1,100.0,0.7
+Tesorin,Urticaria,Unlisted,1,0,0.0,0.57
+Velunex,Arthralgia,Unlisted,1,0,0.0,0.2
+Velunex,Decreased appetite,Unlisted,1,1,100.0,0.2
+Velunex,Gastrointestinal haemorrhage,Unlisted,1,1,100.0,0.16
+Velunex,Hypoglycaemia,Unlisted,1,0,0.0,0.08
+Velunex,Injection site reaction,Unlisted,1,0,0.0,0.18
+Velunex,Oedema,Unlisted,1,0,0.0,0.2
+Velunex,Sexual dysfunction,Unlisted,1,0,0.0,0.2
+Velunex,Urticaria,Unlisted,1,0,0.0,0.26
